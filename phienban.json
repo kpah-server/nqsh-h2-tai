@@ -136,12 +136,12 @@
     "ngay": "2026-12-07 20:11"
   },
   "ios_pk": {
-    "ban": 41,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/NQSH-H2-PK-41.ipa",
-    "sha256": "743091f3b71c0f7a7934afc57365787589859ce5fc96dc7ebdc9327c0754e368",
-    "kichThuoc": 20497728,
-    "ghiChu": "Tu lam nhiem vu tan thu: sua dung khi toi NPC, tu qua thoai mo dau, khong phai bam OK",
-    "ngay": "2026-11-20 22:22"
+    "ban": 42,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/NQSH-H2-PK-42.ipa",
+    "sha256": "b8057f44a76602169cf2a5ca1923f58826f7be8796f4d8da49f41ab59751051e",
+    "kichThuoc": 20528578,
+    "ghiChu": "Bảo mật kết nối mới (bắt tay v2). Giữ kết nối khi ẩn app, tự vào lại khi mở app. Sửa lỗi mạng.",
+    "ngay": "2026-12-07 20:18"
   },
   "ios_ditieu": {
     "ban": 15,
