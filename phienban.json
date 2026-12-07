@@ -72,12 +72,12 @@
     "ngay": "2026-12-07 19:52"
   },
   "android_pk": {
-    "ban": 1502,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/NQSH-H2-PK-1502.apk",
-    "sha256": "7e3670d074faf71e6b118358b16e2996d5fc53c658b5b2fbf5661e31d54c3adb",
-    "kichThuoc": 1443507,
-    "ghiChu": "Sua tu dang nhap lai khi mat ket noi + nhat ky mang gui server de tra loi",
-    "ngay": "2026-11-25 22:14"
+    "ban": 1503,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/NQSH-H2-PK-1503.apk",
+    "sha256": "43df4da6948d1a27adab2d279212fe35d59278800e8e75a354bda665bfdbd0d9",
+    "kichThuoc": 1448347,
+    "ghiChu": "Bảo mật kết nối mới (bắt tay v2). Giữ kết nối khi ẩn app, tự vào lại khi mở app. Sửa lỗi mạng.",
+    "ngay": "2026-12-07 19:52"
   },
   "android_ditieu": {
     "ban": 1467,
