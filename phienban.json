@@ -56,12 +56,12 @@
     "ngay": "2026-11-05 11:46"
   },
   "android_chedo": {
-    "ban": 1502,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/NQSH-H2-CheDo-1502.apk",
-    "sha256": "cf3dce2abf504587638b3329cbd6cfbd66318012b119b60932724c413fd5e9b1",
-    "kichThuoc": 1427579,
-    "ghiChu": "Sua tu dang nhap lai khi mat ket noi + nhat ky mang gui server de tra loi",
-    "ngay": "2026-11-25 22:12"
+    "ban": 1503,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/NQSH-H2-CheDo-1503.apk",
+    "sha256": "321a48f70791473359aeb679f7e4c121b1c46e6374ad812ae71ae6b3c10adfc6",
+    "kichThuoc": 1432031,
+    "ghiChu": "Bảo mật kết nối mới (bắt tay v2). Giữ kết nối khi ẩn app, tự vào lại khi mở app. Sửa lỗi mạng.",
+    "ngay": "2026-12-07 19:51"
   },
   "android_up": {
     "ban": 1502,
