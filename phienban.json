@@ -121,13 +121,13 @@
     "ngay": "2026-11-05 11:51"
   },
   "pc_up": {
-    "ban": 90,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/NQSH-H2-Up-PC-90.zip",
-    "sha256": "adad093343b0ef1e6bcd61eb6a4c5823c5083dd8d4f81b5b63567de51552d177",
-    "kichThuoc": 37638359,
-    "ghiChu": "Bao mat ket noi: kiem toan ven tung goi tin (bat tay v3)",
-    "ngay": "2026-12-07 22:18",
-    "ky": "KAl8oeyYW4xodASwG95ISnVTAH8VgAzWx/J+wKEuB/CkMSEwqXpmYmrpFDkcYBeBQ0O15s05gYLMuNHf0JNe33dqPlKIY+E6NugmKVW180gCBsaI/C9/YAU0RZQjUG43vW82K2K28ghMIVzW87+nn5NLPLhYrC2b2M9+CYVZQD/V6oN9mTZR4KCSZaeKsueRFIaWxSTyu4asS69TXlTB3dh8dL/vSCQn4Xbn3/ZOA/Uu37tNe6koDIemJtHhTphiIsfCB92MV64IGfPKuQVYlvAqbiMkT1k7VDmUPVY9LdcQRmCEQ3E3VhnrsQQ5u6jcW297v94Nzz+4TRdl67V4bg=="
+    "ban": 91,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/NQSH-H2-Up-PC-91.zip",
+    "sha256": "69148eae69283609a1d1abef8f932818b96e463769aacb1377142344e361710b",
+    "kichThuoc": 37640258,
+    "ghiChu": "Bao mat: ma hoa mat khau da luu tren may",
+    "ngay": "2026-12-08 00:55",
+    "ky": "bU/IOkX92Hk2ejrPUxVLeYUlzmxpboCatk0qwmCbTYLE7Lh6NLQXnvdoKVZxfUKmnUbWIDhH4hRk+Rkeks81as7HcUMciPjPGSV7kYc7fD/CG9YGzpRbI3PuNWtvCooqTgea/y0GmOdL5Dlh0mg1oxaNK5/P9q4ANXHFEmr65Jxyi1zSNjV/NwM4mO1f8NHFRblYZn5bIIwW+B059C1l5+1EEpIAudl9e+5TOEvPtrX2bnavvjlkY39fJovHdbE0wMRKzQ+AeA9EamYp/apZg7tJflnW5F/J0jFHT2wHE5RiiqqIIBUoaCLYDY1peXijcxIievNfZHWCRKM/hna5LQ=="
   },
   "ios_chedo": {
     "ban": 43,
