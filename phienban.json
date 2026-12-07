@@ -60,12 +60,13 @@
     "ngay": "2026-11-05 11:46"
   },
   "android_chedo": {
-    "ban": 1503,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/NQSH-H2-CheDo-1503.apk",
-    "sha256": "321a48f70791473359aeb679f7e4c121b1c46e6374ad812ae71ae6b3c10adfc6",
-    "kichThuoc": 1432031,
-    "ghiChu": "Bảo mật kết nối mới (bắt tay v2). Giữ kết nối khi ẩn app, tự vào lại khi mở app. Sửa lỗi mạng.",
-    "ngay": "2026-12-07 19:51"
+    "ban": 1504,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/NQSH-H2-CheDo-1504.apk",
+    "sha256": "efd79498714a9df0834a2388184d78ddd851bd38b1c8fe5b628dd10f3f8e3d92",
+    "kichThuoc": 1434031,
+    "ghiChu": "Bao mat ket noi: kiem toan ven tung goi tin (bat tay v3)",
+    "ngay": "2026-12-07 22:15",
+    "ky": "hq0+SaD4pvsI7A2cM+Zxz7j0vEZ7wANGD1Xh3bHxGYKugBhQNJIasWfLCnyDVFVJgU6+ut6s19XdcqspuCmOZgZvJHhme1sX3CoMoBFC25ILR9QLs/Cg9otJrdI5ouOAiIo1v5kxKlIwJUClu59RqY9UuIj0lxKScCqO2tDiHUuOnLS/UcweNpRqkL3m4h/8iMTY4we7x1xwHMsV63RdKHZ8uowZBiHo5YkFbBf1EuzWgxxACVao90+wgwxQkWy8tfYsePgjCELjL+VOyn62glRz8bU7cQZ83MbTxv22tOQAOGADtmOXSF8/3tVgTFV+DotZ/MAn+m0F8wwwzuUGQg=="
   },
   "android_up": {
     "ban": 1503,
