@@ -1,11 +1,11 @@
 {
   "jar": {
-    "ban": 1152,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/NQSH-H2-CheDo-v1152.jar",
-    "sha256": "bc16de89d55cafd36ca440e1ef61fe1a0581d36c78c2c0d492bd632652b27a8a",
-    "kichThuoc": 1256705,
-    "ghiChu": "Sua tu dang nhap lai khi mat ket noi + nhat ky mang gui server de tra loi",
-    "ngay": "2026-11-25 22:11"
+    "ban": 10000,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/NQSH-H2-CheDo-v10000.jar",
+    "sha256": "6c6e587f4c4685504f0e449e07fed83798e568f530a38c3c2af15927f38fd67d",
+    "kichThuoc": 1259584,
+    "ghiChu": "Bảo mật kết nối mới (bắt tay v2). Giữ kết nối khi ẩn app, tự vào lại khi mở app. Sửa lỗi mạng.",
+    "ngay": "2026-12-07 19:48"
   },
   "android": {
     "ban": 1446,
@@ -24,12 +24,12 @@
     "ngay": "2026-10-23 11:47"
   },
   "jar_chedo": {
-    "ban": 1152,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/NQSH-H2-CheDo-v1152.jar",
-    "sha256": "bc16de89d55cafd36ca440e1ef61fe1a0581d36c78c2c0d492bd632652b27a8a",
-    "kichThuoc": 1256705,
-    "ghiChu": "Sua tu dang nhap lai khi mat ket noi + nhat ky mang gui server de tra loi",
-    "ngay": "2026-11-25 22:11"
+    "ban": 10000,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/NQSH-H2-CheDo-v10000.jar",
+    "sha256": "6c6e587f4c4685504f0e449e07fed83798e568f530a38c3c2af15927f38fd67d",
+    "kichThuoc": 1259584,
+    "ghiChu": "Bảo mật kết nối mới (bắt tay v2). Giữ kết nối khi ẩn app, tự vào lại khi mở app. Sửa lỗi mạng.",
+    "ngay": "2026-12-07 19:48"
   },
   "jar_up": {
     "ban": 1152,
