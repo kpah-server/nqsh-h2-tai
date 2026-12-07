@@ -43,12 +43,13 @@
     "ky": "QDIYp5kTTh3QAsldWXBEzmhO7zoBcuNh0PGatvv6KUvJ+EseRHitHnbDmX4n3pdUDtNqdxxa0RJSoV+7m7E+HXealIVJrnGoqyN/o9tLz8rLzZji/VouQEZBgILf6z60tM7+rlj4CjfUGsM6hPOdGSmliHhLwrbXznGSB5tu+sk1rVkU4kuRXwrVdc45Da4YI0ce3MVLe1cHMQVZiAh6iXJ+oQ71aVsRAGPTzxoYNZDJxBmpkQpsQ62fa3EKvNczCdsjEh9klIIuagxRQ9D8HOaEK1cO+RuQZFuYDbNa05Sq11rBQtyhfP6k3v7B6Sfqke0E+OObDjkjEHVRUrms/Q=="
   },
   "jar_pk": {
-    "ban": 10000,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/NQSH-H2-PK-v10000.jar",
-    "sha256": "1f05adab9555da9c242002a348f6333b4935b9a14b295969f53dafe67f86e9f6",
-    "kichThuoc": 1259583,
-    "ghiChu": "Bảo mật kết nối mới (bắt tay v2). Giữ kết nối khi ẩn app, tự vào lại khi mở app. Sửa lỗi mạng.",
-    "ngay": "2026-12-07 19:48"
+    "ban": 10002,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/NQSH-H2-PK-v10002.jar",
+    "sha256": "5fccafc2d3c7304387b98ff90ffa03b2eccf911394fe8a6257adc509279bcd1a",
+    "kichThuoc": 1261993,
+    "ghiChu": "Bao mat ket noi: kiem toan ven tung goi tin (bat tay v3)",
+    "ngay": "2026-12-07 22:13",
+    "ky": "f1pUetXNknJs2HcWUAHvuAEfKByvOK31+EQXUIIGwFDOq422pauB/5zEtcaDUtUwaszHFACj+tL/9cNzZXW9n+uMris4RLi8f6mdHz099S5e/esOlmJLjYQGr/T/3cXtSn+8hkIjCONRQR2Akkc2Ii2Wwp1MxcM4rlfz8elQF5KLL/7MMK8PpkG9uIWBXRgL/an7+B90H2+EjY0BN2qlY5ezwwmL3aE0Cl3VOMmUBzQcC2vKbMNuMSGtwtgSeDFCw18bwXgMKrZwmAArnFHM0C2adElqc1Deui3NeJ6qdv0Zg+Ftgl5ej3RhDqe+7mDUUErzOOFarlSwR9V9DJ/RjA=="
   },
   "jar_ditieu": {
     "ban": 1049,
