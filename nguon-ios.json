@@ -43,12 +43,12 @@
       "category": "games",
       "versions": [
         {
-          "version": "42",
-          "buildVersion": "42",
-          "date": "2026-12-07T20:11:00Z",
-          "localizedDescription": "Bảo mật kết nối mới (bắt tay v2). Giữ kết nối khi ẩn app, tự vào lại khi mở app. Sửa lỗi mạng.",
-          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/NQSH-H2-Up-42.ipa",
-          "size": 20528573,
+          "version": "43",
+          "buildVersion": "43",
+          "date": "2026-12-07T22:55:00Z",
+          "localizedDescription": "Bao mat ket noi: kiem toan ven tung goi tin (bat tay v3)",
+          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/NQSH-H2-Up-43.ipa",
+          "size": 20529397,
           "minOSVersion": "15.0"
         }
       ],
