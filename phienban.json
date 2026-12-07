@@ -96,12 +96,12 @@
     "ngay": "2026-12-07 19:53"
   },
   "pc_pk": {
-    "ban": 88,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/NQSH-H2-PK-PC-88.zip",
-    "sha256": "5fe600f8bec8e957071398446b87d6087769fab348c707afe6370dde5fefc70f",
-    "kichThuoc": 37634373,
-    "ghiChu": "Sua tu dang nhap lai khi mat ket noi + nhat ky mang gui server de tra loi",
-    "ngay": "2026-11-25 22:18"
+    "ban": 89,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/NQSH-H2-PK-PC-89.zip",
+    "sha256": "ca71199adf40271ff58ce09454a374bd94dfd36f5b2c58f023bb57b7050a1669",
+    "kichThuoc": 37637458,
+    "ghiChu": "Bảo mật kết nối mới (bắt tay v2). Giữ kết nối khi ẩn app, tự vào lại khi mở app. Sửa lỗi mạng.",
+    "ngay": "2026-12-07 19:54"
   },
   "pc_ditieu": {
     "ban": 47,
