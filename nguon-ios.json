@@ -68,12 +68,12 @@
       "category": "games",
       "versions": [
         {
-          "version": "43",
-          "buildVersion": "43",
-          "date": "2026-12-08T00:31:00Z",
-          "localizedDescription": "Bao mat ket noi: kiem toan ven tung goi tin (bat tay v3)",
-          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/NQSH-H2-PK-43.ipa",
-          "size": 20529405,
+          "version": "44",
+          "buildVersion": "44",
+          "date": "2026-12-08T01:18:00Z",
+          "localizedDescription": "Bao mat: ma hoa mat khau da luu tren may",
+          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/NQSH-H2-PK-44.ipa",
+          "size": 20532044,
           "minOSVersion": "15.0"
         }
       ],
