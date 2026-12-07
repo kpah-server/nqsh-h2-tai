@@ -130,13 +130,13 @@
     "ky": "bU/IOkX92Hk2ejrPUxVLeYUlzmxpboCatk0qwmCbTYLE7Lh6NLQXnvdoKVZxfUKmnUbWIDhH4hRk+Rkeks81as7HcUMciPjPGSV7kYc7fD/CG9YGzpRbI3PuNWtvCooqTgea/y0GmOdL5Dlh0mg1oxaNK5/P9q4ANXHFEmr65Jxyi1zSNjV/NwM4mO1f8NHFRblYZn5bIIwW+B059C1l5+1EEpIAudl9e+5TOEvPtrX2bnavvjlkY39fJovHdbE0wMRKzQ+AeA9EamYp/apZg7tJflnW5F/J0jFHT2wHE5RiiqqIIBUoaCLYDY1peXijcxIievNfZHWCRKM/hna5LQ=="
   },
   "ios_chedo": {
-    "ban": 43,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/NQSH-H2-CheDo-43.ipa",
-    "sha256": "9d673662510b1113370c0903c7710350817244087f2df0da59461e7e4142fd73",
-    "kichThuoc": 20529446,
-    "ghiChu": "Bao mat ket noi: kiem toan ven tung goi tin (bat tay v3)",
-    "ngay": "2026-12-07 22:48",
-    "ky": "esIlDdpEFCDUbiGS2QzALK32ESwjY7N0ohmpC3HR+eLB2sBmMoq4totXN4GBgZXxKsCIyCBCzYUG5q3FGjR7JhMzmK9nWGH6SCjzUCbelKtQHWlmkHNCr0LNvZF3TTYINYymvJCwaltuD4ncnVU7dfW3th1wlsat3ftQ9YhJVqJqZuJ9BR5OsuWiVPT/e4Vfb52/9LG9MsXP76ypxIJewcepe34/xVXpoFg68kY7DQRr16HOAmM4C0a9jSYh6z3FcnApUarnICVKzmtL7Wid7zqkQuI76X3oUVfHIqKy1EbkZYFukcTvGor0uHN1w89I6eiXMiWJWPLN28ceM094cA=="
+    "ban": 44,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/NQSH-H2-CheDo-44.ipa",
+    "sha256": "e6a87be6d4ac0937879807a65fad267a1361691942764074391790f6753b991e",
+    "kichThuoc": 20532077,
+    "ghiChu": "Bao mat: ma hoa mat khau da luu tren may",
+    "ngay": "2026-12-08 01:06",
+    "ky": "RZuW3BUPgxKmJigqK9JM2/oQL5orhTfuBjwf6V4EVlKofN4r6eTOu3435xcc0uUIM5BV9bngjvJE1moPfYs0JuQyNH8NKKYfl4Mlc93iYVbTpMOkeLYh3HYcSthrF+g/Rymk1uH4d2nlCq8IOof5gyy3BUrT1ES3a+j9NOwSN83Qo9UVIZSO6D3EDKwYTDqeTLufN9OEBxJb0Uphyc6QC+4wdNPxIOAj1l9SDw695Y3Su5Pe4t52m0mkE1OCkOBXHRJt9llB3WRffLueKoTjg7a+7lS5JFOibYknCxR+wa+QQX9Fm3eVYam9Kroml14vD+nbWApWmcfvUZwA8GH5Cg=="
   },
   "ios_up": {
     "ban": 43,
