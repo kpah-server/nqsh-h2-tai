@@ -88,12 +88,12 @@
     "ngay": "2026-11-05 11:48"
   },
   "pc_chedo": {
-    "ban": 86,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/NQSH-H2-CheDo-PC-86.zip",
-    "sha256": "0d2beb7336446ce5e5e3fb809e458d9d55928d14524eb6becab2b47de63d5286",
-    "kichThuoc": 37635166,
-    "ghiChu": "Sua tu dang nhap lai khi mat ket noi + nhat ky mang gui server de tra loi",
-    "ngay": "2026-11-25 22:15"
+    "ban": 89,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/NQSH-H2-CheDo-PC-89.zip",
+    "sha256": "bb1b5adf90b41fdd969897b0fddd3bd0659367b1bdc2defec0a6d70ed11922b4",
+    "kichThuoc": 37638251,
+    "ghiChu": "Bảo mật kết nối mới (bắt tay v2). Giữ kết nối khi ẩn app, tự vào lại khi mở app. Sửa lỗi mạng.",
+    "ngay": "2026-12-07 19:53"
   },
   "pc_pk": {
     "ban": 88,
