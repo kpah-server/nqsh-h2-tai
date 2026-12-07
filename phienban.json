@@ -60,13 +60,13 @@
     "ngay": "2026-11-05 11:46"
   },
   "android_chedo": {
-    "ban": 1504,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/NQSH-H2-CheDo-1504.apk",
-    "sha256": "efd79498714a9df0834a2388184d78ddd851bd38b1c8fe5b628dd10f3f8e3d92",
-    "kichThuoc": 1434031,
-    "ghiChu": "Bao mat ket noi: kiem toan ven tung goi tin (bat tay v3)",
-    "ngay": "2026-12-07 22:15",
-    "ky": "hq0+SaD4pvsI7A2cM+Zxz7j0vEZ7wANGD1Xh3bHxGYKugBhQNJIasWfLCnyDVFVJgU6+ut6s19XdcqspuCmOZgZvJHhme1sX3CoMoBFC25ILR9QLs/Cg9otJrdI5ouOAiIo1v5kxKlIwJUClu59RqY9UuIj0lxKScCqO2tDiHUuOnLS/UcweNpRqkL3m4h/8iMTY4we7x1xwHMsV63RdKHZ8uowZBiHo5YkFbBf1EuzWgxxACVao90+wgwxQkWy8tfYsePgjCELjL+VOyn62glRz8bU7cQZ83MbTxv22tOQAOGADtmOXSF8/3tVgTFV+DotZ/MAn+m0F8wwwzuUGQg=="
+    "ban": 1505,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/NQSH-H2-CheDo-1505.apk",
+    "sha256": "d3d92fb4bad1257be6dfeb15cf514614dac3a9c2ed75aafd29ef5d6f26df6a37",
+    "kichThuoc": 1435383,
+    "ghiChu": "Bao mat: ma hoa mat khau da luu tren may",
+    "ngay": "2026-12-08 00:53",
+    "ky": "o5rKHrBimDCdyQL0sj6T15k6JW1dxubG7nQhD66wUzFYt5rok0QqB7gLyj+3u7JVqMMKautDRu502c9VPkgJUOk+n/SXrRSd4x68rbh1PPRYGk4poOJ/IemWVPPhi95Ta6VXwrvIqRDhHK35eZOnORPKtdDcOLdRkQkkN4ISHqtqwqlkJLMFFmSEGofFAtQIOvffHC+pjr7zaToUDxDLrGUvQrq1OaGJjR/pWCj/8NGc5PcsbmiiVq+svYdjDDLu2KiSOwuj3uaAPt72y635Ibr/hVEYNCk5tstj97hsqpB+s43dcQQ6ECZUfEp5LwO2pjWeb2TdZMZMBmGE5bRyUg=="
   },
   "android_up": {
     "ban": 1504,
