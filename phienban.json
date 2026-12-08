@@ -81,13 +81,13 @@
     "ky": "RjIFY6RH5i3Lg7htf3WJdZB3MD8riPmeJcdbSRCuHv+gUUw/92b4JXrxScNMMAInSISWEA3o0HRre9O0d+7Hh725p+Rsc50jYwMvX61vyXJ0/OXKaRcFqGj+aal1dNQW6w6gi/WmQVm0f8uAGVQktRzsHFWJuPNrBo7R+fb4CgH2FME34byP6sfvxnOQ0UWOTO0qCNXaY7+NGLV/MsTJO4XrgvGueVhOOgDj0yz5FZ/RdKmmaAe4Q2ceOKJK8BuRMsAeDMBNZa4OhagaUOdeWXXLvOqOLktmCbW1dc+nFpP3CvYwHXeYpJB+hUC8pFowpoyYoEsYAKDQ2FFv3+yQ8Q=="
   },
   "android_pk": {
-    "ban": 1505,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/NQSH-H2-PK-1505.apk",
-    "sha256": "4953f6d7fcbccef03bc5615f0dbe4890fc1aa6a8ceb9cb80850a60065325e473",
-    "kichThuoc": 1452167,
-    "ghiChu": "Bao mat: ma hoa mat khau da luu tren may",
-    "ngay": "2026-12-08 00:54",
-    "ky": "Sj9JlI6vjyFlZlQFbq/lqKT8wiVio4zzSrInu88Vo16ALAjqDllFPM0/cr2zS6uQVY2cRjwEuHh7YjUaYHKFZKjseOX/KQ/XlNEI4WaqbPwhfwmsrRskde/wHY9OQhhtmZw4uAW5VkV6Cu6ZySwvJ63us2J9u9W+bFYs0jk4WxXtTjr3iV/ajij+1JJH3yNFucB6LIbKwliMIi2Of86pWueiF0yJV4wzvpm/vk7f7b64Qic2eDsDGpBBSZz2Eli+a1yjaivVGSxiPscB9k2Gw2nmwTyTQITHKDNU+sh01x6U8V+3ftYVr0W1q3o2GMiFAVFxqXO3CDjSlO3668VFhg=="
+    "ban": 1506,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/NQSH-H2-PK-1506.apk",
+    "sha256": "97ce88e3705092f6d101b059815fc457fb0b57125f2b86264a799dffbdaefe32",
+    "kichThuoc": 1453255,
+    "ghiChu": "Bao mat: chi cap nhat ban co chu ky hop le",
+    "ngay": "2026-12-08 08:11",
+    "ky": "NBuNaXhZiYjW4cNKrArrW8meb+wu39OUdLTpNPyIBLwWMbnzB6GY0Cs/PbBh6Bu1e1pG+oLnDlsSPMwCEBXMbxS9mradgEslQY2GXr6QJhMPb032bgXCkmYVmcDAOBBKQvT0kHDR4g+JiTxOAi0JUSpnuwo8LqT4FXAsMjmJKGlJV8Ov14kydWqx4IWWqRi2PlRxlzyKx1v+xu8SrCp3jbuMeF7VglZlPLBImvwGpbob7jV4A6k7r6dg3F0Ae1dsKYMDb5nhJPIx099sl1hWfXlNx4Egnr0nLa+QijGF+sTt1N4wXCvwJpbbFAfMhHYL/yq53QwNXkkzI6t4ff5MEA=="
   },
   "android_ditieu": {
     "ban": 1467,
