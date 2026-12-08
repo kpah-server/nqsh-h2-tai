@@ -14,7 +14,8 @@
     "sha256": "87e289b97cc946c8d0ad8e0e3873f106264b7a7dc6e150a66021614efffbbaf0",
     "kichThuoc": 1428543,
     "ghiChu": "Sửa treo game khi qua cổng sang map khác, mua nguyên liệu số lượng lớn bị ngắt kết nối, lỗi nhặt ngọc/giao dịch/ép đồ thú",
-    "ngay": "2026-10-23 18:29"
+    "ngay": "2026-10-23 18:29",
+    "ky": "wpd+sBRu3XOuGxIuCA9ex6SxovpJJfhSYmciNxzP3/jaU1BoupTvggWdMzDsBx1Yyb7f9jVdT0ucl3nNLeGW7As8WbBiS+pD7uqlBsiDCG0TRE7p/3Uc86G04OiHeHy0oWuuyBS08KLqbvjvud92Wy3v7Eotckq8Mkmi2lbLMEpSAwpDxdwfwAEWBpFQAqOV2z6+uKHwagLAU0/Z92+b+crzEwWveYKEQKyHiZVW9bR8Ua0dr6UEPCZblBlfArrWosQV3zWr2Zp4dqGgSCq4gTlySoxsQdVpi26LlIYxeNwHblwclw2di/X33Nno04I1gDefBcyzcaMR5YcyqR22Kg=="
   },
   "pc": {
     "ban": 25,
@@ -22,7 +23,8 @@
     "sha256": "5545476ea3a83f289b2c1802ba6930cc576e80e0814c7dd8a9f2dce3ff4849e2",
     "kichThuoc": 30241665,
     "ghiChu": "Sửa lỗi: mua nguyên liệu số lượng lớn bị ngắt kết nối, vận tiêu/auto up, màn chọn nhân vật",
-    "ngay": "2026-10-23 11:47"
+    "ngay": "2026-10-23 11:47",
+    "ky": "GFFA+o/TSkO+PXUphiKhEWFjM2ptRdWWNApk1d7kIGeM74be5zQh7V0dz7w4KaS1lUX8C0lR1bieqXTnnPWHw2poQrtSWlHHmgRXiXaqOfm7u45scB+sa6Ry/g69tR0LHhBOH73JKqMrW+KIX/WUtw03949IPISc2OkgytNXe+tF6WU8py0Lhaq7EKfEjyn2+zWqquhp4NUIDpUZV/ekwOf+pvhnXFQ8S7WAN9sKV6zRv6ctfeFF95kgo1DprS4jGz7tA1i/pJUoJTpYGk6EQhVnHaLi1rJF39YMz0ohJEU5a5eKZ+6gwzZMpSyF/c3o8UnvvDkzlVOEt6+HkQq4Dw=="
   },
   "jar_chedo": {
     "ban": 10004,
@@ -57,7 +59,8 @@
     "sha256": "e3ef28d7462501f2a3726c6d60ee0aaa58e0e2c06e9e20f6147947988197e9db",
     "kichThuoc": 1232474,
     "ghiChu": "Ban PK: auto click moi, len thanh, di tieu bao loi, ten+ID, nut trai/phai + Menu #, doi tiem nang, doi thu kem do, hanh trang 1 dai 11 cot",
-    "ngay": "2026-11-05 11:46"
+    "ngay": "2026-11-05 11:46",
+    "ky": "p/rVZkXynG+DzG/6F+8XonZTy8Nw5iwFHvZR0/VzodVEOpzqUt/e6K7hETxCVX2bLooaf2VoJHLB2s725Fk7YMl5Y8XKfk5IczmIzMjcDGsYvdEtnClZsQdwddF1NAGZe88i4YDBtAgqyurGsCdOmQHFjUy8OnzrwgfH7Ts10k8Hi5u+G5sPFEqAHVGxJZA78PSMxtb9O+vDDIEHnd4JLWynU97A0r6jIk3AMo+WkCfTtrnNvzyIu2TQgYnbJzKo3a2akbx/vHE6zRrcwS85HdSwn0B+vOu4QWJn1II+CiiPjcNZvm+sQee/UgQ8XPnfAtUdm+xW63pVp9EV0JlbhQ=="
   },
   "android_chedo": {
     "ban": 1505,
@@ -92,7 +95,8 @@
     "sha256": "7cf8d2533f2d8355d8d6c65663fbbbe009cadc440137fb1c73e8489596181ac0",
     "kichThuoc": 1427431,
     "ghiChu": "Ban PK: auto click moi, len thanh, di tieu bao loi, ten+ID, nut trai/phai + Menu #, doi tiem nang, doi thu kem do, hanh trang 1 dai 11 cot",
-    "ngay": "2026-11-05 11:48"
+    "ngay": "2026-11-05 11:48",
+    "ky": "qbUWbnvnRvMHrtyTNo3tz1uULF+cajacI9bCPcPhq/rn2qDu/1WmfR1v1+HNeFku+trPRagR3V7bUNbAoMy1CbcfJ+3LggrHMaSAlorfIFxGmFqJga76BomLo98YRtl/r0EvGMS2yAb6uDc3Xnw00zmwJ78Z1g547A+m3GBfk9oewqQ0c4Xs7+r3QhKn1vbO0+Ju52/b16KvhMAYyELZnzeGpfGbb5flDXHgrZjrhmgh9d3lMLejJOHSAeAF+VZoifRHVUFsofpzCtKSpab+nXBODpIHk1d4LqF+VrvOnIdplKg1+Eo8GnzDNs4BS3ZR28tB0gx74sDvstD0sbXRVA=="
   },
   "pc_chedo": {
     "ban": 91,
@@ -118,7 +122,8 @@
     "sha256": "8175c3febb77482c330852e5fdc484b2932341ac90c4de7eebb5a87b67462443",
     "kichThuoc": 37623032,
     "ghiChu": "Ban PK: auto click moi, len thanh, di tieu bao loi, ten+ID, nut trai/phai + Menu #, doi tiem nang, doi thu kem do, hanh trang 1 dai 11 cot",
-    "ngay": "2026-11-05 11:51"
+    "ngay": "2026-11-05 11:51",
+    "ky": "eBFHp7YXtiOJBDdIdzFYcd+fVn0Q/8mnvx3phlFhIW8Nj3xrLGwtZTUEsn9uE9qxFrd5y70O89WPSguPzGCS65crLQRvO+l1Wg206zKttTcde6Y1nhcJ0/r6J2aTJrLttXzYZnR6nOC/WUvX79RxCW4sPdUrqRMKOftyyhwaucT6YiDjeuTQ/lI9jihs0qEW9Aw6QdM4hZZdHIquIEN8rgJvGaueLqirHYG8yyjDq0rIh1lCkcdw9q6UehP/hOCydetQpwjEXlX+st1FQItBU1Aqi3MDHPSxxZpRrxes65/a60LBXkz/YVzdeTaH6pXq9quD7PPWXnvS4dckbeTn3A=="
   },
   "pc_up": {
     "ban": 91,
@@ -162,6 +167,7 @@
     "sha256": "ec60838954fa36265a5d06708b52c1410ccfbf56dacece1b8747ea5f8b1d7539",
     "kichThuoc": 20425961,
     "ghiChu": "Ban PK: auto click moi, len thanh, di tieu bao loi, ten+ID, nut trai/phai + Menu #, doi tiem nang, doi thu kem do, hanh trang 1 dai 11 cot",
-    "ngay": "2026-11-05 12:17"
+    "ngay": "2026-11-05 12:17",
+    "ky": "oqhFxqIM4ibuzCSoGGBD4uU8ilzEAxaFzyXcV+hVy2XhE/IfdsJoScLvn8Po/hSDf7XOOWBMbW7DJt/N7wOx49c1i71W9S1IU+7eIPl4zDw/Qu+dUxVmPsu0+b39Tu9I3o4fZJWelB4n5Hapv/2Baq7Avy1q0QBj3zjGYjlkkk6IziZ0eSld3celpnCMyIvMXnapi8dskr4StfUQ1GK1ErXlNBuvrIT/djIM6elYBNTyDPUaqXQZx9zteGYK0u26P90RTK4O6Sr8kRdrAQ192LXRvSHrYrY9TXDDpUNidoFy+8i0y148KiGd3TkTguiXOAO2QhyXFpZ8VpiKX3s5mg=="
   }
 }
