@@ -126,13 +126,13 @@
     "ky": "eBFHp7YXtiOJBDdIdzFYcd+fVn0Q/8mnvx3phlFhIW8Nj3xrLGwtZTUEsn9uE9qxFrd5y70O89WPSguPzGCS65crLQRvO+l1Wg206zKttTcde6Y1nhcJ0/r6J2aTJrLttXzYZnR6nOC/WUvX79RxCW4sPdUrqRMKOftyyhwaucT6YiDjeuTQ/lI9jihs0qEW9Aw6QdM4hZZdHIquIEN8rgJvGaueLqirHYG8yyjDq0rIh1lCkcdw9q6UehP/hOCydetQpwjEXlX+st1FQItBU1Aqi3MDHPSxxZpRrxes65/a60LBXkz/YVzdeTaH6pXq9quD7PPWXnvS4dckbeTn3A=="
   },
   "pc_up": {
-    "ban": 91,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/NQSH-H2-Up-PC-91.zip",
-    "sha256": "69148eae69283609a1d1abef8f932818b96e463769aacb1377142344e361710b",
-    "kichThuoc": 37640258,
-    "ghiChu": "Bao mat: ma hoa mat khau da luu tren may",
-    "ngay": "2026-12-08 00:55",
-    "ky": "bU/IOkX92Hk2ejrPUxVLeYUlzmxpboCatk0qwmCbTYLE7Lh6NLQXnvdoKVZxfUKmnUbWIDhH4hRk+Rkeks81as7HcUMciPjPGSV7kYc7fD/CG9YGzpRbI3PuNWtvCooqTgea/y0GmOdL5Dlh0mg1oxaNK5/P9q4ANXHFEmr65Jxyi1zSNjV/NwM4mO1f8NHFRblYZn5bIIwW+B059C1l5+1EEpIAudl9e+5TOEvPtrX2bnavvjlkY39fJovHdbE0wMRKzQ+AeA9EamYp/apZg7tJflnW5F/J0jFHT2wHE5RiiqqIIBUoaCLYDY1peXijcxIievNfZHWCRKM/hna5LQ=="
+    "ban": 92,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/NQSH-H2-Up-PC-92.zip",
+    "sha256": "21a00792d2e48baa6c88e0fb612bb1ae9520d12c98529d3821e2e4c94266fa52",
+    "kichThuoc": 37642038,
+    "ghiChu": "Bao mat: chi cap nhat ban co chu ky hop le",
+    "ngay": "2026-12-08 08:12",
+    "ky": "Em+ZNTUUnS/nnXgP5mK/zk6d4Qs+GM5gRC80Qgxcn76NnBzQbEwEefjvRjISY3J7x07FHjefHYssvNVPpYYTnXKXfcRSU8gAUoUf73f2Hezpb4S2wAk1AZg3kEHDjNDcJbLF8G3v4yGVRgxGSG9lCTHX4dOoszcn7ouqXQEgqG6getsxg4suZqr+GrcKZrdi2Ix53Jqw2csTWJZFwcYrNkmhPr/+kIS4FlEep+g67xYZu7CJJ2RWcdwRl8QSOPwMY8Zq2nnCkmJ3RS1R/eHph/STZ1dkevi8o+deRcuKUtb10l1khVNwsUF6fmpq+NsJgSGJ5br8yGaKwWPlOxpDvg=="
   },
   "ios_chedo": {
     "ban": 44,
