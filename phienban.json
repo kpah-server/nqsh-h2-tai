@@ -1,12 +1,12 @@
 {
   "jar": {
-    "ban": 10004,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/NQSH-H2-CheDo-v10004.jar",
-    "sha256": "fad974db045b3b743d59da7b5ab83151aab95b3b12d6282d934127eb097b43ab",
-    "kichThuoc": 1263358,
-    "ghiChu": "Bao mat: ma hoa mat khau da luu tren may",
-    "ngay": "2026-12-08 00:52",
-    "ky": "Iv0qsrRXutSyMO0MHswcflUTbwi2sNRW//HjV4q/HXRI6ualrUaJDC031V/2eDUYnMWiLWTd+ywdRWY6LjwMTsxh2V8jk096/FGtUj9V/IcPZ3xm/ypwUpvy6LRTPcrEnrl8RBZJWqSxE7UblPTqNWzXmjCEK2zw3oovDiQ8O3kp5R+7CSvHwBB6LZpnSiqeX3xeoMEIG5XY1JlXq8G/8Bq8tNELLRRiU5Od6/eh4oe8SW9TmQFjN6tFFTfWPoJRkFhz1IUMXAdmVWfuzod7Jajdx6TkeIczu3tmWFcZKKKYIYGz8yUJn86Pb/VoQRWJpZWvpkJC1gCRx+WLYd/elQ=="
+    "ban": 10102,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/NQSH-H2-CheDo-v10102.jar",
+    "sha256": "d9e4a07f363824ac162f5820e65946b757ee7daccb4a51c35c17d9089d056600",
+    "kichThuoc": 1280255,
+    "ghiChu": "Doi sang khiphach.fun, tu chon duong ket noi nhanh, thong ke auto up",
+    "ngay": "2026-12-13 22:45",
+    "ky": "LD37vzZs1dEauyiyetb4gmof4Oex6TmFYrRuuJtSafc6xh9GSU2jYB/QSqAMZrA+3x0VogqwFBbXOl2PVGSyJYRSywekM9F8JteFKhlXfIwbYmgJlXHaKTFGOuPXMth1kTbWYTZYTAdJGAlnpA1JOEbF9ANjH8DJV6C3LTU6UO8PBuY0LYcktxoWz4Cw/YuenxOmBtDCkgSkvvfiyziKSO+OGzJGJ14tYgTQfvqcNX3Lvo22z06W/jgHo+rFgEqD3n+eeEGJXQ5aA47fAoxBMv/+VdDtTY5wyBMkmt6WQ4l2WO0Ao6D2GXDZlEhtWGU9yUSWi5QQPWzk8P2qkf0t6A=="
   },
   "android": {
     "ban": 1446,
@@ -27,13 +27,13 @@
     "ky": "GFFA+o/TSkO+PXUphiKhEWFjM2ptRdWWNApk1d7kIGeM74be5zQh7V0dz7w4KaS1lUX8C0lR1bieqXTnnPWHw2poQrtSWlHHmgRXiXaqOfm7u45scB+sa6Ry/g69tR0LHhBOH73JKqMrW+KIX/WUtw03949IPISc2OkgytNXe+tF6WU8py0Lhaq7EKfEjyn2+zWqquhp4NUIDpUZV/ekwOf+pvhnXFQ8S7WAN9sKV6zRv6ctfeFF95kgo1DprS4jGz7tA1i/pJUoJTpYGk6EQhVnHaLi1rJF39YMz0ohJEU5a5eKZ+6gwzZMpSyF/c3o8UnvvDkzlVOEt6+HkQq4Dw=="
   },
   "jar_chedo": {
-    "ban": 10004,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/NQSH-H2-CheDo-v10004.jar",
-    "sha256": "fad974db045b3b743d59da7b5ab83151aab95b3b12d6282d934127eb097b43ab",
-    "kichThuoc": 1263358,
-    "ghiChu": "Bao mat: ma hoa mat khau da luu tren may",
-    "ngay": "2026-12-08 00:52",
-    "ky": "Ty2gfyAq33xXqMxpQoLhqQb+61x7EjV4Y1uEm8hA2T46F+RdYNyeizc928CYIrCsHNv/rz00OySYXiSE5Xz/Uhv2PLDY6Sn9RM6UO0jfjaye3XQ6TBvcSRTTjm8/vSrdu23tttSAgH8+GtIvbRVUASVbLINkG1yktwuaMHEEuBt3SyBxmwkDfY1bpm43J5p8yOcbIXMzMMT7uC+mJJ0XExjfqBv/sFjDyTtbr2uJ/NtVXin7oMEL3TIRQU1a/shLQEP8fd12wP6yzn+GlkawNmUP/R2zejJUtbLEqljMz7C7CQecCYcGyj9WxkQGPmJ1HFOhqGmVkrXbuKCzS1VFHg=="
+    "ban": 10102,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/NQSH-H2-CheDo-v10102.jar",
+    "sha256": "d9e4a07f363824ac162f5820e65946b757ee7daccb4a51c35c17d9089d056600",
+    "kichThuoc": 1280255,
+    "ghiChu": "Doi sang khiphach.fun, tu chon duong ket noi nhanh, thong ke auto up",
+    "ngay": "2026-12-13 22:45",
+    "ky": "LKAbJ8Frtowk4Miqri3GealMRgNVfbFQdKN7jeQSxndZmFXmwoh5ksedrA6LgqHy00GNda2e/H2ceGjDk7Zh2NvidDxgZNbQQu5uTtgMQLPEthxfts0HwqEXByRofHtGeyhvALitvKK/EDkWWV+KxjvNnbhvFRFLVzfmrgSSKo2kxsSLmfGVHQqG5jE9CAtvk6GCPa6Zdv7U5w5dKqCSlKXLCuyfeFvC8adMprNznSXPU559b8iaihgx+EKPca6jPQG3jG82uWDVZsfS+8W0+ffdZWhM1GmbmyeWW1j0iZUmgkZsEbPJU59LCvcydHfVCXjbT8T3n47IqUEDJqOKlQ=="
   },
   "jar_up": {
     "ban": 10004,
