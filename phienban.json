@@ -63,13 +63,13 @@
     "ky": "p/rVZkXynG+DzG/6F+8XonZTy8Nw5iwFHvZR0/VzodVEOpzqUt/e6K7hETxCVX2bLooaf2VoJHLB2s725Fk7YMl5Y8XKfk5IczmIzMjcDGsYvdEtnClZsQdwddF1NAGZe88i4YDBtAgqyurGsCdOmQHFjUy8OnzrwgfH7Ts10k8Hi5u+G5sPFEqAHVGxJZA78PSMxtb9O+vDDIEHnd4JLWynU97A0r6jIk3AMo+WkCfTtrnNvzyIu2TQgYnbJzKo3a2akbx/vHE6zRrcwS85HdSwn0B+vOu4QWJn1II+CiiPjcNZvm+sQee/UgQ8XPnfAtUdm+xW63pVp9EV0JlbhQ=="
   },
   "android_chedo": {
-    "ban": 1506,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/NQSH-H2-CheDo-1506.apk",
-    "sha256": "81bd53aeb0aab18657d102085f154caac92b4bc36a7ccde8a98d7f0ddd4b905c",
-    "kichThuoc": 1436675,
-    "ghiChu": "Bao mat: chi cap nhat ban co chu ky hop le",
-    "ngay": "2026-12-08 08:10",
-    "ky": "qKQw2wpxFOmHQeYr3wXbGKmdqjZJ7U3wbuvFCyJhv5N9T7jrpq4TIZrcG7gc5SMwbDRFWFFb5fiOHjqaMUhLIBfwbcnTnTPsMtHflKjR6x9gXSaZznCIVmxtF352NIN2gN3Hyk1+vHjkrP1hIozVz45fcU3mWdIzGJJ8ChAuL1K5x4vysIxqu20ynPUSv851X+W9Ue9xjqyS5AFSGnLlymcD2U8KkkrPG1FM6LS7hbD14sZEuZalnwkmHYxSE+1PdJOgHKmVHYqsCO9ZpZHGANuLFAIcNd0I+eutJBfmFJfhiH7i9BRppGKh+VLFcMH4pyo7QlC5BhM9nZYgX110SQ=="
+    "ban": 1507,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/NQSH-H2-CheDo-1507.apk",
+    "sha256": "10a720e54d5ddfde3825a0d64988c8d571bac670d60ab44e6a6a0d10f05c9cfd",
+    "kichThuoc": 1443383,
+    "ghiChu": "Doi sang khiphach.fun, tu chon duong ket noi nhanh, thong ke auto up",
+    "ngay": "2026-12-13 22:47",
+    "ky": "EfpYwavksaTAQqNVBq/Wss6W/JgXAOC13uPh9bh3aEPRZoDR2FirXqHZxptJ/43YqNZyHO7wq1d9YG2fV79ce1XAzuCygvodGTSZt36HnGEwV1DnL4K35OC6XX+HLXZ+e9aUpriF+c6jujFWfCXvNHhn2h4tAtBgAIg81ndi/fxn+zhcJq2AGsWsoF0yE4BU71zklHOb8ljSPmhmi7fMwt+pbp+SQ11cdMJIasLc/4sVnyPAc2T1u6WRWUcja+X9dthPx1INW0ZmF+hnIZJajd7cEkz7GTBsH9XVwW+JJ/vjeG8FyneHXHlC25uSx3liijoKGawcQON7EO9ukgnj7Q=="
   },
   "android_up": {
     "ban": 1506,
