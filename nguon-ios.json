@@ -43,12 +43,12 @@
       "category": "games",
       "versions": [
         {
-          "version": "44",
-          "buildVersion": "44",
-          "date": "2026-12-08T01:12:00Z",
-          "localizedDescription": "Bao mat: ma hoa mat khau da luu tren may",
-          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/NQSH-H2-Up-44.ipa",
-          "size": 20532035,
+          "version": "45",
+          "buildVersion": "45",
+          "date": "2026-12-13T23:01:00Z",
+          "localizedDescription": "Doi sang khiphach.fun, tu chon duong ket noi nhanh, thong ke auto up",
+          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/NQSH-H2-Up-45.ipa",
+          "size": 20605343,
           "minOSVersion": "15.0"
         }
       ],
