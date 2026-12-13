@@ -45,13 +45,13 @@
     "ky": "s7uZxvIOOHXwg+kkV+4658nGfvUizK1c01RTVOJ+SqwORjWTCOGnKQ5VI0+BSZ6AWRjlNOZ9ZnfzIULg3YSq9LLP4D5EodhN2hDs9t+Kh8FxUsywhFxiY9/gXpCOjAZrT4o0D3uCwemzJXogseuAjSOWxnlVzvUS9rcSei1EpM/M7IOHvp4aOPW4E901QhdpRejsUltpnXJuaBI0hzg0JJW66s4x25IYPqWuw14Lya7lQtjUeVw5CrdeO2gxBqWfwefaNjuXhrv97zfuqXYU4D3RuSLykquPML+aJ4586UUJ7uDEEnuuiNs0rshCGWfIvEo70PkYKDO2p3JmarGvlQ=="
   },
   "jar_pk": {
-    "ban": 10004,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/NQSH-H2-PK-v10004.jar",
-    "sha256": "3f0e8bfde58f1ce2f0f6f99c2d9859bd51d1d0020dbbe9d4d470f74d7d3b08aa",
-    "kichThuoc": 1263357,
-    "ghiChu": "Bao mat: ma hoa mat khau da luu tren may",
-    "ngay": "2026-12-08 00:52",
-    "ky": "lWSandPTEIqc+A61Dz39bw+/gxnuj30lJm3IVmPwr0Lt9Mc5T8RjTua8owfBz0F96i4L2LlTZcAg4pVzL+G1BJKO3sz2tBElH3C9tddtL4sKoREwAbN6UQtNm/15zGmGN+aztM/iRUgMNKpKdU4ugXo4kM66M2w71GsXD8GhSGQanWaL9wr6GzDPr4mu9BnHTgRlhnmLrm45HHdGFSHrWA70fMIWqLcFMqueE2awpDKf82qoXvZrJ10gioVHLRzskwurl4hIxdW4WvUtFNfFdRi2G8D9ismAlMF8HVvtMuE9gOngUa7X3RoF0RX8Q8MdyQiefLquWfmBMw8jtLP/lw=="
+    "ban": 10102,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/NQSH-H2-PK-v10102.jar",
+    "sha256": "149622e785df06fd6e552443d4fcee7d21abe27d2ac7f297df7e3ca48a5c8adf",
+    "kichThuoc": 1280252,
+    "ghiChu": "Doi sang khiphach.fun, tu chon duong ket noi nhanh, thong ke auto up",
+    "ngay": "2026-12-13 22:46",
+    "ky": "6LH1i2ihps9eh+Ez6xqsZdlDXs1YSlrDqeRr9eYq5+NEllPFA/EQSLJHVmHQaih9FVCSMIqsp6uShbsSC1/ugpW8vwRJfMge+ywu+nrU9QMa8wZ7UpEL+nL8VFTFJ7swWQ7d39GiRHLSwtl5z++Y+4H4aOpJ5iU7SFWUB7jFB160i+C7QMcdkR9yu0OGeIFfivkDepyMelhb5zbyhGW8Q0eo7atirK5H+/SxBn17ioVA4aRznSiEJGmttIK31zIlRLSRtiYPbavofYKDZoTwQW/6CRKlRT8NqO9m42SYabomJ8yT2MmqBZmz8S1KEWS/oQM6L6hAMXGA6t5Wf6ZAVA=="
   },
   "jar_ditieu": {
     "ban": 1049,
