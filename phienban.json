@@ -144,13 +144,13 @@
     "ky": "dEJTM/F0BcHHShflgtgdLEO7hyXJg33UsaCY+feaAF3FtnMXP/eYvJogFNuUYw2svgr6zm3zyAViYYIzmYcp5iuRm/isY0KNsV175Db9tTxU+BzQnfWQGGaJZVnO3kWGr78rFXWWochMsA1Yr2urmNPWKdOXGDYBXjsK2jk98gix1RxAmVpwWSjEigg04TXHsIPjPHbx5BSLiOzSDK0dlCfhjSHgt7qVcrwbjsDLsEvvS0xA7FRHECkF4dH5ao8y0nHl6YV2chvK8nIiZ+kPp+4H8UlJ7gAIZA4ADzCXOoBVYl7ye04RNub+Wh0HPVJKZQ1CLJPnf+NYQEXErSEEDA=="
   },
   "ios_up": {
-    "ban": 45,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/NQSH-H2-Up-45.ipa",
-    "sha256": "8dc07cd2eadd5f8ffaab8388ab6636f592be0f809f16791c0ede776f00a5a8d8",
-    "kichThuoc": 20605343,
-    "ghiChu": "Doi sang khiphach.fun, tu chon duong ket noi nhanh, thong ke auto up",
-    "ngay": "2026-12-13 23:01",
-    "ky": "Z5csE81IXElKP6NLCry5W2dmsBO7AEq/5aOj1CquK/13kCYlCKAf295UKfBs2a3e78zUuPW7p0WR1gFUTG/fBiqt+naL4nTSQMWQOVk4h1c/9shG5RiMKXIXn2J8eSzSUh1cE2uoxuJt2nHi3tSTM0ktIvHWYFL3bozvg29zqX1xZ3rkeCt+ef13uN5pvoTPTDgJlMSms1odOI/p/A3zVgrY4BhERVXVs/mpq/sDJVn0BM2iZ4TAQvBsB1C26ioer6fqQQrJczMlHf+CHOEBpSQa0Gyi7ru3iT6TFreyJTAaseDiGRHrHCp2WaGK8L2zIYtm3kddLMDoUfa5ALE98w=="
+    "ban": 46,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-Up-46.ipa",
+    "sha256": "fe3a04ec6486a6c69af5ce33ace57b50c7442a046ea91da86cf85f97e97961dc",
+    "kichThuoc": 20606139,
+    "ghiChu": "Sua Auto nuoi pet va Nghien bot dung som khi tui thieu nguyen lieu cua mon khac",
+    "ngay": "2026-12-15 01:04",
+    "ky": "Q5EQ75QvICjIsF5uEauqVtkDITvUV9PMs9gaTwZRrWBFS2Mv0qkfqqrnlkV2dxwJkGcAB/Nj+GiGuAWsNl8QbcIphq3uX8u61jdamYovDqdAmtMAjY+BXrROVxPJxwo+mODCAPF4hojWRWXX7WJxbAQ/8toWZTuNGxzsWnClPd9Ipr1nkysB3Hb/8Te47RFkTMMu/ue41sX4Y1bzvvXZ2al/pHwKtZswvxAu1lF4OC5xsZoOwSulQZmRy0xtvyksGo/qc0rwe4mmIfticVWcOR4AZ2pesNeDvH2xOhAgtpuJBsDdZgI+88ap0mQ6ylksQcLuTVqZPqxLaTSb9rdrZw=="
   },
   "ios_pk": {
     "ban": 45,
