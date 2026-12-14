@@ -18,12 +18,12 @@
       "category": "games",
       "versions": [
         {
-          "version": "45",
-          "buildVersion": "45",
-          "date": "2026-12-13T22:55:00Z",
-          "localizedDescription": "Doi sang khiphach.fun, tu chon duong ket noi nhanh, thong ke auto up",
-          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/NQSH-H2-CheDo-45.ipa",
-          "size": 20605385,
+          "version": "46",
+          "buildVersion": "46",
+          "date": "2026-12-15T00:53:00Z",
+          "localizedDescription": "Sua Auto nuoi pet va Nghien bot dung som khi tui thieu nguyen lieu cua mon khac",
+          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-CheDo-46.ipa",
+          "size": 20606171,
           "minOSVersion": "15.0"
         }
       ],
