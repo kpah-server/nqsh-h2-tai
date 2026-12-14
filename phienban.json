@@ -1,12 +1,12 @@
 {
   "jar": {
-    "ban": 10102,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/NQSH-H2-CheDo-v10102.jar",
-    "sha256": "d9e4a07f363824ac162f5820e65946b757ee7daccb4a51c35c17d9089d056600",
-    "kichThuoc": 1280255,
-    "ghiChu": "Doi sang khiphach.fun, tu chon duong ket noi nhanh, thong ke auto up",
-    "ngay": "2026-12-13 22:45",
-    "ky": "LD37vzZs1dEauyiyetb4gmof4Oex6TmFYrRuuJtSafc6xh9GSU2jYB/QSqAMZrA+3x0VogqwFBbXOl2PVGSyJYRSywekM9F8JteFKhlXfIwbYmgJlXHaKTFGOuPXMth1kTbWYTZYTAdJGAlnpA1JOEbF9ANjH8DJV6C3LTU6UO8PBuY0LYcktxoWz4Cw/YuenxOmBtDCkgSkvvfiyziKSO+OGzJGJ14tYgTQfvqcNX3Lvo22z06W/jgHo+rFgEqD3n+eeEGJXQ5aA47fAoxBMv/+VdDtTY5wyBMkmt6WQ4l2WO0Ao6D2GXDZlEhtWGU9yUSWi5QQPWzk8P2qkf0t6A=="
+    "ban": 10104,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10104.jar",
+    "sha256": "170924307e9736b11acd9bf25a6f57a9f61d5006f9a161918931faab97715a48",
+    "kichThuoc": 1280294,
+    "ghiChu": "Sua Auto nuoi pet va Nghien bot dung som khi tui thieu nguyen lieu cua mon khac",
+    "ngay": "2026-12-15 00:31",
+    "ky": "jyN00mZhKeeMsnABrWgQU0FfCu07nUcJ7FbZZ9ou1Xg+DuDVHUi3MkLUKUgA6SeVZMECEGN7jFfNHmdBpRxIkzpEMaVU2vyV0I66ZuuWqZusEmPrs7RSNPetrSi6JjqCCPmH/CJj/5it4yKi3tC/Yo5SqBmbvmvDTTxmQwqmi0KUtG+4VTHb0g1kotNa81MegilPtSsrn8g4Bmi8VJHcrq094iSwDMVxCuxZlDQWu3smZXdxJh0UuCPWK7viHqAPSIAT4sBN+mYH1Xqan63aXLvp17mBpavg+0BQnpZqgYKi4zntj5497i3KL2UgT5WAy74vohzMqRg6ydY+DU3G5Q=="
   },
   "android": {
     "ban": 1446,
@@ -27,13 +27,13 @@
     "ky": "GFFA+o/TSkO+PXUphiKhEWFjM2ptRdWWNApk1d7kIGeM74be5zQh7V0dz7w4KaS1lUX8C0lR1bieqXTnnPWHw2poQrtSWlHHmgRXiXaqOfm7u45scB+sa6Ry/g69tR0LHhBOH73JKqMrW+KIX/WUtw03949IPISc2OkgytNXe+tF6WU8py0Lhaq7EKfEjyn2+zWqquhp4NUIDpUZV/ekwOf+pvhnXFQ8S7WAN9sKV6zRv6ctfeFF95kgo1DprS4jGz7tA1i/pJUoJTpYGk6EQhVnHaLi1rJF39YMz0ohJEU5a5eKZ+6gwzZMpSyF/c3o8UnvvDkzlVOEt6+HkQq4Dw=="
   },
   "jar_chedo": {
-    "ban": 10102,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/NQSH-H2-CheDo-v10102.jar",
-    "sha256": "d9e4a07f363824ac162f5820e65946b757ee7daccb4a51c35c17d9089d056600",
-    "kichThuoc": 1280255,
-    "ghiChu": "Doi sang khiphach.fun, tu chon duong ket noi nhanh, thong ke auto up",
-    "ngay": "2026-12-13 22:45",
-    "ky": "LKAbJ8Frtowk4Miqri3GealMRgNVfbFQdKN7jeQSxndZmFXmwoh5ksedrA6LgqHy00GNda2e/H2ceGjDk7Zh2NvidDxgZNbQQu5uTtgMQLPEthxfts0HwqEXByRofHtGeyhvALitvKK/EDkWWV+KxjvNnbhvFRFLVzfmrgSSKo2kxsSLmfGVHQqG5jE9CAtvk6GCPa6Zdv7U5w5dKqCSlKXLCuyfeFvC8adMprNznSXPU559b8iaihgx+EKPca6jPQG3jG82uWDVZsfS+8W0+ffdZWhM1GmbmyeWW1j0iZUmgkZsEbPJU59LCvcydHfVCXjbT8T3n47IqUEDJqOKlQ=="
+    "ban": 10104,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10104.jar",
+    "sha256": "170924307e9736b11acd9bf25a6f57a9f61d5006f9a161918931faab97715a48",
+    "kichThuoc": 1280294,
+    "ghiChu": "Sua Auto nuoi pet va Nghien bot dung som khi tui thieu nguyen lieu cua mon khac",
+    "ngay": "2026-12-15 00:31",
+    "ky": "Pb3dqnbbhufENJjHD0+T5ExaYRiAT0TSR7Aw/GVSff6NbhaXctnC4DZA9aQ2AijxeZQgYwUOwqkjajcZgO7nUtulp4/UceRphz/QE+qBM/f2Vcn6uonxUtT6WLgPfTi+smN0TZw8SJE6Yu7LqHsFgKBhbOOyeWpxun9tYCA2ExNJQsf7vXzzmE/+sB4lfulyh7frvnCknb3r/xhmmC8xDGrvrkzUyGF19h1ftK9bDBBJaMDhvJF23pLkTyIbQYIIXjoytelbBiD6Z1cap4RZ47nGZec45l3ARrCk0QkGW1cHGIqzGSZCkzOSSd3B8hkMM1wk5tojjEy/FJnfMKeGOg=="
   },
   "jar_up": {
     "ban": 10102,
