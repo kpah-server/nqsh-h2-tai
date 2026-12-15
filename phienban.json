@@ -1,12 +1,12 @@
 {
   "jar": {
-    "ban": 10126,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10126.jar",
-    "sha256": "ae837fc250f59675de19d3af0fedc59e001bf19b810d611a5858d06474254518",
-    "kichThuoc": 1286496,
-    "ghiChu": "Chế đồ nhanh: nút Kích hành - tự đổi hệ ngũ hành đồ đang mặc ở NPC trong làng tới khi kích đủ (100 lượng / lần)",
-    "ngay": "2026-12-15 20:36",
-    "ky": "lN+DVawBYdMvqWsmJ1K9La9DL8qbVmRvvaI/mNAOWvyudoAqlLj5Czr0P+9hLmnDIticM2vXWYw7ikLWtxBO3NZGrHZSNycnfuLZ2sgEFeDTAd8RsbnpP2++o6EgEv5zFR7R4IfxyMq5SNiAnocTkCQPINEb5Uy6Gan4Q5IrqW7DoZo4BKak7d8BcgYYjL3fcorV7EuvomHW5qlZYv73plIUOYP/cPDmSkj6X/d1Vgq5urHhYzQKUWiP3IXKCr8BGFLwZhdGJUbI/pLSpba5YDQyvJeL4cXta1wjV8wwgCfX6Ta0g9OPD/CFc8MGDk7bkOHrKFzLT1VFY5dHMeR/Ng=="
+    "ban": 10129,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10129.jar",
+    "sha256": "5843b8e36d017179c4af4f2eee4d64856495eea27f1db0c0f17a67ac34b41206",
+    "kichThuoc": 1286081,
+    "ghiChu": "Chu trang thai auto hien kieu chu vien nhu bang thong tin, bo khung nen",
+    "ngay": "2026-12-15 21:58",
+    "ky": "6LhDiI9yGf5O930pGoCPZI8SwaKFET+ipiGLDuXjCh78buv1JU/gouvoqMCnTYAmuihzMc8FYFupDsAVA6UlcVSkTqjEWhDcyNe+wJ8gmc3Cn0z8mqgCi5L5h0m5zrKmsX5ceOuEWdaUrL8JmTROO6MR3OLXOyLq90yBX8HOY83l1E76Enr5oQP188YFZx3lyDMWUCXhjVvGTEDbUspjdHVwvVBiIOHZzbjVNLev+0fKiI/flP0L+o+qi17ZSm06/jQ5+3ps2pf/YvK4YD6yZN1kG8tpRyGUW+pQM/MKZQk5TCaUrt+7iX/SyVCiNy9c9FcOd6VrLhTkeU1/pjyoBA=="
   },
   "android": {
     "ban": 1446,
@@ -27,13 +27,13 @@
     "ky": "GFFA+o/TSkO+PXUphiKhEWFjM2ptRdWWNApk1d7kIGeM74be5zQh7V0dz7w4KaS1lUX8C0lR1bieqXTnnPWHw2poQrtSWlHHmgRXiXaqOfm7u45scB+sa6Ry/g69tR0LHhBOH73JKqMrW+KIX/WUtw03949IPISc2OkgytNXe+tF6WU8py0Lhaq7EKfEjyn2+zWqquhp4NUIDpUZV/ekwOf+pvhnXFQ8S7WAN9sKV6zRv6ctfeFF95kgo1DprS4jGz7tA1i/pJUoJTpYGk6EQhVnHaLi1rJF39YMz0ohJEU5a5eKZ+6gwzZMpSyF/c3o8UnvvDkzlVOEt6+HkQq4Dw=="
   },
   "jar_chedo": {
-    "ban": 10126,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10126.jar",
-    "sha256": "ae837fc250f59675de19d3af0fedc59e001bf19b810d611a5858d06474254518",
-    "kichThuoc": 1286496,
-    "ghiChu": "Chế đồ nhanh: nút Kích hành - tự đổi hệ ngũ hành đồ đang mặc ở NPC trong làng tới khi kích đủ (100 lượng / lần)",
-    "ngay": "2026-12-15 20:36",
-    "ky": "bGULCaWRe+iDGR+UT7qK64GfUtn9/7WjUviVj0CRd8ugT7dWktMxGcQhcHI1+POaEpU9657J3K22Lv/oThtx0jtrsT3eCQ436hV3927nSd7gCz9nrv2aNOdzmCVadbdjkkAoBgPPqoDHfgs6HORVmA/J2Ym1LdzLk0C1pwWVRCcwwdGrFAa8MBP1M33ib+a+zAwrQCbU0cXMENjwB5nb7mLHAAmZNFOtVlZolRObm9LOWEs7GJtkfcsQXvrlXuZ5xrBVzbbXocTSt6w37uIM+FoLfxvZKOVSPF6zR1Utv5nPjcWh/ILHZg1BXDyt39eMT0McS7bg+ZiHKqeXj7kruw=="
+    "ban": 10129,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10129.jar",
+    "sha256": "5843b8e36d017179c4af4f2eee4d64856495eea27f1db0c0f17a67ac34b41206",
+    "kichThuoc": 1286081,
+    "ghiChu": "Chu trang thai auto hien kieu chu vien nhu bang thong tin, bo khung nen",
+    "ngay": "2026-12-15 21:58",
+    "ky": "lH9aOEFhyLQBS3uLfW3hl49PMuV2lqxeMeVK8zkYOh10zWupideEOFrWWXSPNIVcu3Rf7gaI6rKja1kD9YyGx5KA7eooOcv8+c2F2V4RSBThSNHbN2rIUfgtvCFDsREg4MYYOno9ARN1IFOqAyv58y6ei5n3VELKYeABfHY3542vQTlyEmIIKKBKl+Gozg6MK4FsW6ImYL83e13621dAjIE4dw1TjZiy0D4PZDNaVRCsXyj3wDhIB487BBl5Lz1cORy9biWdqsN2ogSZl1S5343v0AJlDJIFWXpH7toPcf9Uq+s8krYNf2M5dmcOU/wIyzllmDdayACJLZA3qZq9gg=="
   },
   "jar_up": {
     "ban": 10126,
