@@ -108,13 +108,13 @@
     "ky": "E7ZdKOrhc8j2nTUOCyx3tfcrdeVB4TtR+/zHAqAp0sGkxi2D5uB20e/8h0uc6f7min6s89wzohhqjb3gwyavmTE+gfLcqRPw1VoOsaLwyxKTCeG7vIyCjMjyiAyQsulONCsN5i1EVzpYGh8+5vgLfRroz3Kc3/Ok+UFa06PlNKDBtYzRbBTtF+oBx3cmlyjs9QGli1dFm/4bjutF2b9qj5yESjvwQ+2le2hK9Kt2ZgSidP26K390bluzByaClB/dGRC1KSrxaa/DT2soJCbLrfagC2NuR5fCyj/rm8GQ71Zz/awiuKEBYljF8BxvXFGLB8zWnZxdMulIXOhrJH8PAw=="
   },
   "pc_pk": {
-    "ban": 97,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-PK-PC-97.zip",
-    "sha256": "81496b5459e48723cb4f63a3c88724fcc676f46ab92c87944c1301559e16bfc6",
-    "kichThuoc": 37651244,
-    "ghiChu": "Đi tiêu Đông Sơn: từ (47,57) đi vòng tới (47,54) không nháy, tới (47,54) mới nháy kéo xe qua gờ",
-    "ngay": "2026-12-15 17:37",
-    "ky": "FaZTmMu8i6wvACX5sVYMRrZsAQMBp1JJDo7duJu18j42sGMDI8V4XhoJdTvAA6dtVzBJsu6HYJgfy4sil0vTvFQNQzaU939ewor/Gd9m2+QtpIwIuL74WCM0ypmkW6D7PIrJWYienkPJOcXprFUNsP7NEeIUdgAflRb4g1QzDxzmfiEhgwPxtpAm3XT5mSeSTdelJdy/MTunPotFVXovwQcc2DA6o1MuEc8QRfFY7uKkRb84s/8tELzog9VN8T2ByHUCDCkUSoJOKO3ZgOcMs4c+g6aY+zH5nsI/KLKJXsEoY0zLqFqQhBH3F4fqC4Fhogx0b7qFiH218ZHaEvsVvA=="
+    "ban": 99,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-PK-PC-99.zip",
+    "sha256": "05d58c0dcdbee1ba3e4c6ad67de7a7002a1cee577b54a830a7d937800d0bbbe1",
+    "kichThuoc": 37651286,
+    "ghiChu": "Thanh trạng thái Up / Tiêu nằm ngay dưới bảng Tên / LK / Xu / HP / MP, không che bảng",
+    "ngay": "2026-12-15 19:21",
+    "ky": "gAbVmFTXXEjWZV49jLH7sL3cEzRMpnD6UhYlKDTZVvDyeHsVJ462vSWBH+0Cg14ClRDalejZWsK0Muk88PNCfrPsjIg4bvWECUQ1D+wT8i5+YSa2z3yB3CGo9Ge/zaaBkRNbHRVL+lF4wQqcNY3IVpxigID7qpt3689vUtDyGOazoNuW3W7UvuZ2GKxhnGsxebU/fV6wTYe/OSfxO38na4ijBqCfbRcpJLkVPRAmQ2z9cvxfPISL+tE8Y1KmuC88G6clL402PRPw87li/3CnrHFPwd3cKKVwnyd6EDr2kVajOPBxwGqgDdQWDIFOeepJ32VNOdYQYhoCZjCj5v9W6A=="
   },
   "pc_ditieu": {
     "ban": 47,
