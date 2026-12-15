@@ -1,12 +1,12 @@
 {
   "jar": {
-    "ban": 10129,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10129.jar",
-    "sha256": "5843b8e36d017179c4af4f2eee4d64856495eea27f1db0c0f17a67ac34b41206",
-    "kichThuoc": 1286081,
-    "ghiChu": "Chu trang thai auto hien kieu chu vien nhu bang thong tin, bo khung nen",
-    "ngay": "2026-12-15 21:58",
-    "ky": "6LhDiI9yGf5O930pGoCPZI8SwaKFET+ipiGLDuXjCh78buv1JU/gouvoqMCnTYAmuihzMc8FYFupDsAVA6UlcVSkTqjEWhDcyNe+wJ8gmc3Cn0z8mqgCi5L5h0m5zrKmsX5ceOuEWdaUrL8JmTROO6MR3OLXOyLq90yBX8HOY83l1E76Enr5oQP188YFZx3lyDMWUCXhjVvGTEDbUspjdHVwvVBiIOHZzbjVNLev+0fKiI/flP0L+o+qi17ZSm06/jQ5+3ps2pf/YvK4YD6yZN1kG8tpRyGUW+pQM/MKZQk5TCaUrt+7iX/SyVCiNy9c9FcOd6VrLhTkeU1/pjyoBA=="
+    "ban": 10132,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10132.jar",
+    "sha256": "2bebc1dcdd2455f679526bb085826af2ef0b6550e3a417304ea1e86da0da2181",
+    "kichThuoc": 1286628,
+    "ghiChu": "Bang thong tin: ten, HP, MP, ruong, thu ma, thu vat, do dang mac (dong an); luong / LK / xu xuong duoi o skill",
+    "ngay": "2026-12-15 22:45",
+    "ky": "xxj1dGc2v/oX2Jg7nkrPCg97a5ZBAmn6HmfAZg5Dwt1m0FxAJxFJ322HCdgZUUAcyB0ZTpvjcW6FYZZSLBG7NDP56N8QCD8d9FgwYXpA0HpSzhaJAt6twWz8JZdDI65VKr+XErTMXzUMfJqzZj0zrj/jAmiGVE3sxd3hnHXaWsrEUe4NIiHZBUVrACPPHTNcnu5DgJ+jq7feyT2YkhcXxHfW6iegQVvuBSF+gSylFGcNjSHNGf73jMivqfsls2lVtesS9WGALf0q469EFFbffLPg0jMnpTKVAG2HaOOrIStzm6C8ADrEtEp+k2UUgElRLjUZezWMziceNW0XkDF+kw=="
   },
   "android": {
     "ban": 1446,
@@ -27,13 +27,13 @@
     "ky": "GFFA+o/TSkO+PXUphiKhEWFjM2ptRdWWNApk1d7kIGeM74be5zQh7V0dz7w4KaS1lUX8C0lR1bieqXTnnPWHw2poQrtSWlHHmgRXiXaqOfm7u45scB+sa6Ry/g69tR0LHhBOH73JKqMrW+KIX/WUtw03949IPISc2OkgytNXe+tF6WU8py0Lhaq7EKfEjyn2+zWqquhp4NUIDpUZV/ekwOf+pvhnXFQ8S7WAN9sKV6zRv6ctfeFF95kgo1DprS4jGz7tA1i/pJUoJTpYGk6EQhVnHaLi1rJF39YMz0ohJEU5a5eKZ+6gwzZMpSyF/c3o8UnvvDkzlVOEt6+HkQq4Dw=="
   },
   "jar_chedo": {
-    "ban": 10129,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10129.jar",
-    "sha256": "5843b8e36d017179c4af4f2eee4d64856495eea27f1db0c0f17a67ac34b41206",
-    "kichThuoc": 1286081,
-    "ghiChu": "Chu trang thai auto hien kieu chu vien nhu bang thong tin, bo khung nen",
-    "ngay": "2026-12-15 21:58",
-    "ky": "lH9aOEFhyLQBS3uLfW3hl49PMuV2lqxeMeVK8zkYOh10zWupideEOFrWWXSPNIVcu3Rf7gaI6rKja1kD9YyGx5KA7eooOcv8+c2F2V4RSBThSNHbN2rIUfgtvCFDsREg4MYYOno9ARN1IFOqAyv58y6ei5n3VELKYeABfHY3542vQTlyEmIIKKBKl+Gozg6MK4FsW6ImYL83e13621dAjIE4dw1TjZiy0D4PZDNaVRCsXyj3wDhIB487BBl5Lz1cORy9biWdqsN2ogSZl1S5343v0AJlDJIFWXpH7toPcf9Uq+s8krYNf2M5dmcOU/wIyzllmDdayACJLZA3qZq9gg=="
+    "ban": 10132,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10132.jar",
+    "sha256": "2bebc1dcdd2455f679526bb085826af2ef0b6550e3a417304ea1e86da0da2181",
+    "kichThuoc": 1286628,
+    "ghiChu": "Bang thong tin: ten, HP, MP, ruong, thu ma, thu vat, do dang mac (dong an); luong / LK / xu xuong duoi o skill",
+    "ngay": "2026-12-15 22:45",
+    "ky": "JmEep19h7fAizhouaI8WgISTSH4fHdPFVcB6DFSNWVoHw0yLI7pYFiz+iZXPqI1frbz1Fx7s7+jK0M8rT4+ziXmQdRYQ3QkrEb7wrcZuVY0Sqz4hsw/bRn32jEeGZTVdt9mBgi1ND6skgPW9ALyF0PC+65z1Je5c00edvCjh4GDr50npX5okKma3Osu2ORneJfWfZd0e0Nof0UoUXqkjMloEz2A62iQAqJg3+ka7pLzdjKXf7ejVQwcmmnlNbBzAbwA2x+v3U1fRLUZRt3oRdObuxxK+7mr2PhgnoXgYbhBsH4zNeGDv/BqKAYFnwlbqhg30jUoL+ybFJWxnwX8mlA=="
   },
   "jar_up": {
     "ban": 10129,
