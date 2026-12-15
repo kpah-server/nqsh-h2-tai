@@ -68,12 +68,12 @@
       "category": "games",
       "versions": [
         {
-          "version": "50",
-          "buildVersion": "50",
-          "date": "2026-12-15T16:47:00Z",
-          "localizedDescription": "Tu di tieu: xe bi vach chan lai, khong keo xe xuyen vach (tru duong tat Dong Son)",
-          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-PK-50.ipa",
-          "size": 20607507,
+          "version": "51",
+          "buildVersion": "51",
+          "date": "2026-12-15T18:10:00Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-PK-51.ipa",
+          "size": 20610627,
           "minOSVersion": "15.0"
         }
       ],
