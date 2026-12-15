@@ -63,13 +63,13 @@
     "ky": "p/rVZkXynG+DzG/6F+8XonZTy8Nw5iwFHvZR0/VzodVEOpzqUt/e6K7hETxCVX2bLooaf2VoJHLB2s725Fk7YMl5Y8XKfk5IczmIzMjcDGsYvdEtnClZsQdwddF1NAGZe88i4YDBtAgqyurGsCdOmQHFjUy8OnzrwgfH7Ts10k8Hi5u+G5sPFEqAHVGxJZA78PSMxtb9O+vDDIEHnd4JLWynU97A0r6jIk3AMo+WkCfTtrnNvzyIu2TQgYnbJzKo3a2akbx/vHE6zRrcwS85HdSwn0B+vOu4QWJn1II+CiiPjcNZvm+sQee/UgQ8XPnfAtUdm+xW63pVp9EV0JlbhQ=="
   },
   "android_chedo": {
-    "ban": 1516,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-1516.apk",
-    "sha256": "2a882a9dbe483872b96b7d5246451ffea4c279a6ad53c14604ab995ec94eb20c",
-    "kichThuoc": 1446567,
-    "ghiChu": "Chu trang thai auto hien kieu chu vien nhu bang thong tin, bo khung nen",
-    "ngay": "2026-12-15 22:00",
-    "ky": "PPOC07G/NWNrYZ4q3RGCbQBinEw5qEOmMSi1R4KR0zHRukHVHa15vyjQaw1cNWvJbuhtCKM7GVJhP+2TE0fpDIzWzZ/ODU2fGTx2QdX41dBKFl1jRTZq3p88/2nbYZ39MmBTayT3rNH6oRgX0r6lJchtCHNyWGdwV9JxYEicNHokt/5T9T0ELDzoeA6ckJvvrtY3hLCYCBmhvL+ema5Cwa7CqG8HA/HXuxyMVgjeTc7kYuSu5PYiiED+EKXpmF0Cq8e4mQkuP9OJMaA29ZcIBPUTNGcprr8ziwn+jd7UUbq6P5SDjZN9d3Qp35rC5++ticyiDMuBcFI6zxVnGVKtCA=="
+    "ban": 1517,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-1517.apk",
+    "sha256": "21f06f3193822fa05303ae99576eaa1b1ae64bb7cb879f52737aa89cb883f52c",
+    "kichThuoc": 1446891,
+    "ghiChu": "Bang thong tin: ten, HP, MP, ruong, thu ma, thu vat, do dang mac (dong an); luong / LK / xu xuong duoi o skill",
+    "ngay": "2026-12-15 22:47",
+    "ky": "RC3w1Qd8Q7TzJ+cdPmxu6G9loBiOB1MhVmfvbgPQL6IV/kjABv8w5nILF28Y67qH5Z7B7Fy4hDjz7BJpfjDFDYA3o838q6/bA9bonB55BeEH8nthNgFqvj1lv+bDqTzvBlQvM6nac4LTRhUjedZEgqDcbokC8PsHvVqaQTMVlpBGDyG3w32TsWA543i1tEcjXswSvOI57RKMDqQ8Fk+M+K68w8yzwzDZ0xL25P/41S2eDx1OL8hP+zdMCDvuMZh8DrGpkWdMCdONQZhoqnywZPNmBQ2eu8s+X7ROVFAHcAmmb1RKpBIo7gS4ot5Gra8Tma+3gkGpNIbAw2IM2WGBpA=="
   },
   "android_up": {
     "ban": 1516,
