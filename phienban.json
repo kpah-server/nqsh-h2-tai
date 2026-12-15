@@ -63,13 +63,13 @@
     "ky": "p/rVZkXynG+DzG/6F+8XonZTy8Nw5iwFHvZR0/VzodVEOpzqUt/e6K7hETxCVX2bLooaf2VoJHLB2s725Fk7YMl5Y8XKfk5IczmIzMjcDGsYvdEtnClZsQdwddF1NAGZe88i4YDBtAgqyurGsCdOmQHFjUy8OnzrwgfH7Ts10k8Hi5u+G5sPFEqAHVGxJZA78PSMxtb9O+vDDIEHnd4JLWynU97A0r6jIk3AMo+WkCfTtrnNvzyIu2TQgYnbJzKo3a2akbx/vHE6zRrcwS85HdSwn0B+vOu4QWJn1II+CiiPjcNZvm+sQee/UgQ8XPnfAtUdm+xW63pVp9EV0JlbhQ=="
   },
   "android_chedo": {
-    "ban": 1509,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-1509.apk",
-    "sha256": "a39977dec29891cc0d14995f2d9346f298967a075386693e938264c0025aa39c",
-    "kichThuoc": 1443387,
-    "ghiChu": "Sua auto nuoi pet: khi tat thong bao, pet cham 9/19/29/39+99.9% van tu nang cap; cau la khong lam dung auto",
-    "ngay": "2026-12-15 11:26",
-    "ky": "2b1t7wztrIzRTNjaGAYyF8bIm2MSQpTZ14DFZtLRNQIwDdDJykXKIjOoNe4CvLIOd+g1LHdVn8NJuMOkpR8C8Ctlp+bsCQDyinTe7qK/GzGiV7pc8dmsoNp68rnWXZJp/dTfPhyLV/PBp71eDPxarglwQDKh3z/eERFxuvLZ+OLhQ7otCNMb9bvxD4tjrc+HnlG8Q6pq8sM6DdEn4BK5O21AqtmMvTtS/0NYF/Ez//Y1IC0/wOrwJdumA2qIEUIApqrrst2Zy7K3dU2SVyMMrLt7NmxfJR0j17gaDBwesbMy8BjpZ4j4iBq46IvNqW7hUuelnL7NnQYyhunKbj52UA=="
+    "ban": 1512,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-1512.apk",
+    "sha256": "e1ec3a54a2cfa61e798bbf5d9103ccd113bb589e690a8685d8096297937bdb42",
+    "kichThuoc": 1443427,
+    "ghiChu": "Thanh trạng thái Up / Tiêu chuyển xuống đáy màn hình, ngay trên thanh skill",
+    "ngay": "2026-12-15 19:10",
+    "ky": "mkzNrWBdm7WXbTqX6SbvTg1gV85+/AGgos4/dJgAIKAv6I+GSxagRWZeFNFeZ+AXMxfAKSrDLxcHEfK2INpvgppRmZvF5FHjwkOF7RYRPDJE0ryDdllp0Ufz2VUlzb3ru5PLo7+b2MyLE+P3rK6uGIBXbNe9h7749+UPZQyTfTZwgQlvC4YZrdSZUjKDrVJZzYtqZm2ggeW5DJLR9ljiTo1T3USBNsQwt/mOK7gtDbHNqThcHjWMTcjW+wcCIEbCGM/nBiahegWEhPMW2HcgYZcmRrycZg0716J/xgqNfXN5lcWpZex4b/bqHm5xcqDBPJXiorgRBGcngQLTZO5oaA=="
   },
   "android_up": {
     "ban": 1509,
