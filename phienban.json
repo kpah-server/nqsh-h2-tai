@@ -72,13 +72,13 @@
     "ky": "RC3w1Qd8Q7TzJ+cdPmxu6G9loBiOB1MhVmfvbgPQL6IV/kjABv8w5nILF28Y67qH5Z7B7Fy4hDjz7BJpfjDFDYA3o838q6/bA9bonB55BeEH8nthNgFqvj1lv+bDqTzvBlQvM6nac4LTRhUjedZEgqDcbokC8PsHvVqaQTMVlpBGDyG3w32TsWA543i1tEcjXswSvOI57RKMDqQ8Fk+M+K68w8yzwzDZ0xL25P/41S2eDx1OL8hP+zdMCDvuMZh8DrGpkWdMCdONQZhoqnywZPNmBQ2eu8s+X7ROVFAHcAmmb1RKpBIo7gS4ot5Gra8Tma+3gkGpNIbAw2IM2WGBpA=="
   },
   "android_up": {
-    "ban": 1516,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-1516.apk",
-    "sha256": "d4f9c31fc830728f50313302c6190c1f50ebfce00d684f074622ba04fc10db01",
-    "kichThuoc": 1457591,
-    "ghiChu": "Chu trang thai auto hien kieu chu vien nhu bang thong tin, bo khung nen",
-    "ngay": "2026-12-15 22:00",
-    "ky": "ombHWw6dXEyZetcGsX4h7kwzOC64D7rXb1epgrEZrKoBRVbQtFJRA3Le9dV/o+HPmwHy0OTE7DFPgN01CDLL1JmTogoNXGyyNoWj2MOc1P9xX84Bn4FG1f6D8JqfKZSXD1098ap0o7kb8B7ekQM9LSqly2wyrDOHuT+dUIXyZx2YmpHCVy2wv7ezMDARnQkp8wVceW3JaY0ClSr8o+Dul0rXRTqdVD6NMc2BhLDeTz57bhY9cEjbpzkcbF1cZ8xWEkhUKwjxegvzDRr2suzPKqKcxATEm4WRczLxtD0eVadAR4DDJjpQ69NpdNe9N03FuM9Q6xoZ6NuLngwWRGUtaA=="
+    "ban": 1517,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-1517.apk",
+    "sha256": "7fec4aad262b1f7629e3b54f137f35f83b7da4b1a6908bb08f745d271772c767",
+    "kichThuoc": 1457927,
+    "ghiChu": "Bang thong tin: ten, HP, MP, ruong, thu ma, thu vat, do dang mac (dong an); luong / LK / xu xuong duoi o skill",
+    "ngay": "2026-12-15 22:48",
+    "ky": "uEx3JKCszopP/wgU7Zxz+1Lx6uBfLCNKY0hBT+p4Ayod/Jn+rp6dYr5BdEY8SBCwV+lE2jbmw70qwnk66n2UXPFKCliQPsoRAC0cHuk8sr7gb+iRACDaztahj48Ty3claAMsH3M57duu6Oxkr3OXs77pwSiaoDOxXFdCgNI3mJsc5kZqLrV/dvKTUdhxr4oUfzENbAsYQePv46QVvGe9fX8mbjY01wcIYtlmZj1c5oQOvdrb/Poh9/PnSSV+zS8iguoUZsJzo/wQysFNOnW5rzMz/KIyQK3QKmUYCf07A93pAVFRSn3zyp53Z4F+r/mKQJ1q3HKzb4BNkxzxyu02tg=="
   },
   "android_pk": {
     "ban": 1516,
