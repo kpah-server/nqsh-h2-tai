@@ -36,13 +36,13 @@
     "ky": "QJehdlwPtQJW4frP4I5tT8oJWYiYVKgVM90PZckD+YCihWxjuP10gGk/U/aZd5IYNDya+NVNna1B4k2+jCv2Yy59JMhf3FiXKiCPDoj1XJFqK9hlR2Gph8nHjRbHNxAEbBMzG+ZUnZvPMHAfSJ88Rt0HIXEhWpHflQmWXBWxdolSBP0Iag0VDWIedtgoTPI11xXSrV7Lg0qagSFIAg7/Dbn1OW3UeA/65hQBJBw8DKI16Ao79oHigHjQ9uDaURzdG7CLw66pYXnLaHIpYUUugVVAxYo2lR56DxfHPVewbVg+MiU8urpJFhzG8f3xI7ZggIikMdOh2msdNN5wb+pIMA=="
   },
   "jar_up": {
-    "ban": 10113,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v10113.jar",
-    "sha256": "fdd25c120ee4ae715cabb32007f27aff0ad3786a7f5e34794e5ca5141e08b21d",
-    "kichThuoc": 1281559,
-    "ghiChu": "Đi tiêu Đông Sơn: từ (47,57) đi vòng tới (47,54) không nháy, tới (47,54) mới nháy kéo xe qua gờ",
-    "ngay": "2026-12-15 17:35",
-    "ky": "a3XOJcqEmCDBv0GEUHepyXc8q/s06jQ+FD5u1rNsS5wgvL9ps1DnDsG+Rj0Rvy/Xf+2WRjrTe8ym9fewRWQaUZRVRtPNIOMD0G/t90rJu3HW0DGiiVkp61UAz86IKCxaEcUvsjRKcRZzeVribgneA4WkCLp4Z5YeIOBvRYaDaGUxWcoBTSYVFQjMZR5VuSNj5zQjFCJiZGAV0XmRiutZkxkZrqzUBVcBk0RlZX/qQsTtW+RBaKBH2X0MVOxvNIlQ+zylgx3DlGXRVB9IXiYZSV6ybCG1c1iVWvOaduEpRm9FtUhNquXzgePtc0ZJQ3jys0Xid5Lc0Z+Be0XfS4dmAQ=="
+    "ban": 10115,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v10115.jar",
+    "sha256": "0899962b3bcb45ebab23b8b3222d5e0d663252ac249f324cb5d055cc02334dfc",
+    "kichThuoc": 1281640,
+    "ghiChu": "Thanh trạng thái Up / Tiêu chuyển xuống đáy màn hình, ngay trên thanh skill",
+    "ngay": "2026-12-15 19:10",
+    "ky": "ES8sR8jf6JsszmalHU/qfbexk0hSWsbGS7VyUCa/YxWwgee0E9DKeeDAToJW6HEfrrwLLh4dLca9DyasRbpqd58WHr7YjotYjP1prFCvuvNssy6t/3nKTdXAcZjD7TFBcjWKcaaWj5oEcX6IkQNcDamb1ZjO6AsYmUDThKXQ6VrC0hhJLLLsKMQv26TCxEEFRwcEi0tUNsUErSFGYOC+YUo9FkAJdEH0MY0tuu2SKMXehSCekgKhJrX9sbOExMC8ojfUAS96jB5qt7uvNhCdNabB03bPNoFRyJLCDafEqcIewhlQpSa1GR/YzR5iYs4IELo5NLMX7baxcO1ls2YFAQ=="
   },
   "jar_pk": {
     "ban": 10113,
