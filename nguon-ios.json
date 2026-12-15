@@ -43,12 +43,12 @@
       "category": "games",
       "versions": [
         {
-          "version": "48",
-          "buildVersion": "48",
-          "date": "2026-12-15T11:43:00Z",
-          "localizedDescription": "Sua auto nuoi pet: khi tat thong bao, pet cham 9/19/29/39+99.9% van tu nang cap",
-          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-Up-48.ipa",
-          "size": 20606512,
+          "version": "52",
+          "buildVersion": "52",
+          "date": "2026-12-15T19:45:00Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-Up-52.ipa",
+          "size": 20610215,
           "minOSVersion": "15.0"
         }
       ],
