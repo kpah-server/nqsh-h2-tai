@@ -72,13 +72,13 @@
     "ky": "VTHD+zysKJNmT6vvYDiofbc3tBLVQ5gHMc16XZ+rgNISS12JWV6fi590X/dSwsgQHNxve5gQq6fLW+DrEq56TTKeRtdu06i5jAl0QnyKuHtNZ0vsM59jabrQ+4noTlhMD8HqBjFdb+kI1+ts02KU13pSYUe1ZqMSNBnBJCIjsNUxu0liRIjS8GqUOfDw5ggk71NbOXeaXjinGj3TVCQU50Yz/vGxRjO5w1otazwVEa9almvZMh4qUz2ZG/j6UQ+UiCrwuUMqBWdDAdiZ8/KRCcp+QRrsTJr+tKdbqEv1tnwJGsYV2PKBvVRE2nNu1gTgzACp/eqtcDTHv2mf76nAXg=="
   },
   "android_up": {
-    "ban": 1513,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-1513.apk",
-    "sha256": "2c6331392077d6666ba6dba92ba6f5f05e3d26abe6e06f269c60d3823fe55cae",
-    "kichThuoc": 1455371,
-    "ghiChu": "Thanh trạng thái Up / Tiêu nằm ngay dưới bảng Tên / LK / Xu / HP / MP, không che bảng",
-    "ngay": "2026-12-15 19:18",
-    "ky": "zUKW+ci6oLcwrK0ovU5hCQ0jqwH00ALWYX/PbfpUOufZf5SvTWsBKL+nMLnmUWv/IHy4cGqyuR3RY2p8PHjvtmNNL1NPphnZaUIDmaD4DaTcuJHtG7P1Yil2VcONSpU2RYuKED6bvJmZn4KBcH79aO6qqIRIz9NaEzGH+T1+zaEetr0L1L60kSsuD+dIoLRvPwR6oPL2hL0A1+4q6THiKJcUCCZpodGmii9Xx1nCh0uRx9vO1hxaQqRBiV5T4Ye16YgY1k2OBWRfQFbX4xOrEOGqKnZL4/heF+NdFp0R/kQn5i1/+7HBcd8nvWA5vXrJAxL8e1gfxysNb2/yLV7hEw=="
+    "ban": 1514,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-1514.apk",
+    "sha256": "cfa5609266d3d7409ab42871336c08badac9cc7d22798e7e3f994b8b9061c47d",
+    "kichThuoc": 1455795,
+    "ghiChu": "Auto up: không còn đứng 'tạm dừng' ở cửa map (đi sát cổng tự đóng menu chọn map, tránh xa cổng)",
+    "ngay": "2026-12-15 20:02",
+    "ky": "4vijwhmLLl2s/PSEvqyf4IzsO9gNaHdPEsMO3k0suOt/8OkjsswqtwzpoChII3+HFRIX9i8IwofFVaIRBCcT8mM1S33Ks3aYAsRF5GjKVz/JmHM2EVYYv6HCxvTxFgulxJwTxPO8I3uXgGABEOyrb2OSZ0gTFFv2a5eE5QZ+PcGT6cmB9vDhW0NUcQ2FLug4oggJDMxaH90pjD30EYSDyDjS27qleR1ZebFBYxeEZ2ogGXe23GrEWV89k5uEOk4HKcGqi6oo+k8kk6/p2qR7bDcNwikVLBgjzWFCDwcU/+5H0KLdDD9kZUcfepppxEhce4v/mPGQyNMmAhKQRn6l3A=="
   },
   "android_pk": {
     "ban": 1513,
