@@ -45,13 +45,13 @@
     "ky": "hG8Ync7enkE12fyGnS987VAodlytZMsiIC0j8bGYWbYlTf8q7FSGMLqlk8mxADaw6/imp1sdFylBJGyQxha6/Z02dLxJa/GbKVVeZ9IeL/GgqqH5vFbUvS99w3PphA//kw8t0dUA5+J/O8ScoYXreQG7TSZjDULIFCXXLfvwZs3Sk6oXeH5d1Od7bmlIEoQKLTkUn25h/TWlrHqpmZ/YoZP4BiwU1QIbafKwI/lIO/R1fRi9VKuQ0fJCk0rGgXIduBNvvLaLuNFbK98w/IprJrvsPPVaOYlWHtVaGPvEetE8fj/13ASQAaXHqXE52rPkzB6T7OQAGn2R/fLxY2Am0g=="
   },
   "jar_pk": {
-    "ban": 10115,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-PK-v10115.jar",
-    "sha256": "fb19e57ef882d7b102da49b9be13fbc360ac86598415e69c5dc8e22d142378d3",
-    "kichThuoc": 1281639,
-    "ghiChu": "Thanh trạng thái Up / Tiêu chuyển xuống đáy màn hình, ngay trên thanh skill",
-    "ngay": "2026-12-15 19:10",
-    "ky": "ARF+Fo4aJul+0HS5/hZJPHH4ha9a9yNfqFFUpWrQh6XwKmbmGxfZB2rpJNt9KbiEV9G5Nl57oBX7+Nw9fqEMLeWHp5vRixovswXayTrSZ0piaIxqzvi+13beDNVdVryVApNxa52aj7a2UnCaIRa+7BDaixVxJ0HPUTdP/aWcxefgrmMXtQQcVCwOojzM5MVv3LNAx86ob67b6RolZeA48hCbqZY0mb8+cl5riMAPhw9eIsNnEdnUra01Cd12O3Sxj3Fg52Y++EXGF8GOhSerYJGMi5TuBQElanHZBgvqK1XGibbtPqtx1jcafGFjh7nsK0mTDVWMG/mFXtp/3NiyfA=="
+    "ban": 10118,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-PK-v10118.jar",
+    "sha256": "1f4cf5a4795fde290674987faca6189eb0cb3c15ad3104ad2da85432a6b37e70",
+    "kichThuoc": 1281704,
+    "ghiChu": "Thanh trạng thái Up / Tiêu nằm ngay dưới bảng Tên / LK / Xu / HP / MP, không che bảng",
+    "ngay": "2026-12-15 19:17",
+    "ky": "zhaBM5NP1+C9rnlu1ouSMuYSwOsqQqXMJ3SgyFOC2uZwoN0mB5Ljm1irpDTiT3n2Qv5BbKqjcLooJtuWzTj3d4g7HJ+SHM9JVZu2/19ZmtdbLZzBWxENLzGF+oC0mnORecSmzm1bA1yuGxud/C6eO8waTW8R3h/0OoaNyjxLntJ4YW+h/gkg9gAPatX+g64/RNV1P1o3ck31tW9A4lUP8PioLrE82CsQYrKYrFR1epOY8eZ/sbyObYz3Uj2r3cncC6CA9n+g3qY9edsK30KXMhRDQfr9JuIBmqUHlmxXQOp5SYAfmYJfjQFOr871ZDe38s8TYP6IuYbL/6A0FuD8kQ=="
   },
   "jar_ditieu": {
     "ban": 1049,
