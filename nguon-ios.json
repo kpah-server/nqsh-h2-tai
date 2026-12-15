@@ -18,12 +18,12 @@
       "category": "games",
       "versions": [
         {
-          "version": "46",
-          "buildVersion": "46",
-          "date": "2026-12-15T00:53:00Z",
-          "localizedDescription": "Sua Auto nuoi pet va Nghien bot dung som khi tui thieu nguyen lieu cua mon khac",
-          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-CheDo-46.ipa",
-          "size": 20606171,
+          "version": "47",
+          "buildVersion": "47",
+          "date": "2026-12-15T11:33:00Z",
+          "localizedDescription": "Sua auto nuoi pet: khi tat thong bao, pet cham 9/19/29/39+99.9% van tu nang cap",
+          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-CheDo-47.ipa",
+          "size": 20606546,
           "minOSVersion": "15.0"
         }
       ],
