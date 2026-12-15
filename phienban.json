@@ -72,13 +72,13 @@
     "ky": "PPOC07G/NWNrYZ4q3RGCbQBinEw5qEOmMSi1R4KR0zHRukHVHa15vyjQaw1cNWvJbuhtCKM7GVJhP+2TE0fpDIzWzZ/ODU2fGTx2QdX41dBKFl1jRTZq3p88/2nbYZ39MmBTayT3rNH6oRgX0r6lJchtCHNyWGdwV9JxYEicNHokt/5T9T0ELDzoeA6ckJvvrtY3hLCYCBmhvL+ema5Cwa7CqG8HA/HXuxyMVgjeTc7kYuSu5PYiiED+EKXpmF0Cq8e4mQkuP9OJMaA29ZcIBPUTNGcprr8ziwn+jd7UUbq6P5SDjZN9d3Qp35rC5++ticyiDMuBcFI6zxVnGVKtCA=="
   },
   "android_up": {
-    "ban": 1515,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-1515.apk",
-    "sha256": "bf4e16521fd8fc8838c9038404b3d355fdd3d3412d4695a8e0c3ce2fb1b8eca2",
-    "kichThuoc": 1457855,
-    "ghiChu": "Chế đồ nhanh: nút Kích hành - tự đổi hệ ngũ hành đồ đang mặc ở NPC trong làng tới khi kích đủ (100 lượng / lần)",
-    "ngay": "2026-12-15 20:39",
-    "ky": "WXxEyaOkrWm0rJgCM8Py7ivBevfh6hNeGGxovQjsc5K6sIvEQLDc3T/4vOLAzVjXeSTBLNIqS0Qfl1am4gQ5aTIbIH3mTndyl0zlgVyniGERjpb0krDj/eKcOumS1lUBvg/lTobF6XzqS23ULQm5NDLDx/6tsYhjaEM2XjzENCJ3D0bBxHMk9/uEqlzAKhg5UGz6G/x2kBb7n+jx7dFKH3kuB3lxucwwcVlqpttJ1Jig66lkDfkmjqwm5TGXLbm4dBmTw36f2+1sXdLdCgMoUeoqUJEBX0KO04Ii31uJVa7KLLapF1/qZuSkaV8XiBLyB8+MA4D7NICHCx9OatHRuA=="
+    "ban": 1516,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-1516.apk",
+    "sha256": "d4f9c31fc830728f50313302c6190c1f50ebfce00d684f074622ba04fc10db01",
+    "kichThuoc": 1457591,
+    "ghiChu": "Chu trang thai auto hien kieu chu vien nhu bang thong tin, bo khung nen",
+    "ngay": "2026-12-15 22:00",
+    "ky": "ombHWw6dXEyZetcGsX4h7kwzOC64D7rXb1epgrEZrKoBRVbQtFJRA3Le9dV/o+HPmwHy0OTE7DFPgN01CDLL1JmTogoNXGyyNoWj2MOc1P9xX84Bn4FG1f6D8JqfKZSXD1098ap0o7kb8B7ekQM9LSqly2wyrDOHuT+dUIXyZx2YmpHCVy2wv7ezMDARnQkp8wVceW3JaY0ClSr8o+Dul0rXRTqdVD6NMc2BhLDeTz57bhY9cEjbpzkcbF1cZ8xWEkhUKwjxegvzDRr2suzPKqKcxATEm4WRczLxtD0eVadAR4DDJjpQ69NpdNe9N03FuM9Q6xoZ6NuLngwWRGUtaA=="
   },
   "android_pk": {
     "ban": 1515,
