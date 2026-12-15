@@ -108,13 +108,13 @@
     "ky": "rBIPfXVcbMb2eNb4Dv2jHSa7fmbgyzNw+7fB6wcOiGBv32/fZH66lYLP/uBNdP+DsjZUKVu2wlPc40haxEf+kSaWTC30ctb5272fKaETDZIZI/J73+OCGQxlgUqXkMcq/RdVW6UM1Gc/cHjEJR/oFM8rkWGDXBXNc5Ak5qdinaII6nhsET6gqqXyYz7mibtB0J2CcboN9uX1V5nG/Xd6bVreJtUHeqra3T7WBE+KcGh9sxoxIZIUC+MMIv98QssvYTwXCfmLMgHnoFyFKoSS4SAANOND6LEMCr2QnM3fsRzkFtdG8BScnuJ+Q++E67ZwUvBW/4NNUJ9FGkXykS1j+w=="
   },
   "pc_pk": {
-    "ban": 99,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-PK-PC-99.zip",
-    "sha256": "05d58c0dcdbee1ba3e4c6ad67de7a7002a1cee577b54a830a7d937800d0bbbe1",
-    "kichThuoc": 37651286,
-    "ghiChu": "Thanh trạng thái Up / Tiêu nằm ngay dưới bảng Tên / LK / Xu / HP / MP, không che bảng",
-    "ngay": "2026-12-15 19:21",
-    "ky": "gAbVmFTXXEjWZV49jLH7sL3cEzRMpnD6UhYlKDTZVvDyeHsVJ462vSWBH+0Cg14ClRDalejZWsK0Muk88PNCfrPsjIg4bvWECUQ1D+wT8i5+YSa2z3yB3CGo9Ge/zaaBkRNbHRVL+lF4wQqcNY3IVpxigID7qpt3689vUtDyGOazoNuW3W7UvuZ2GKxhnGsxebU/fV6wTYe/OSfxO38na4ijBqCfbRcpJLkVPRAmQ2z9cvxfPISL+tE8Y1KmuC88G6clL402PRPw87li/3CnrHFPwd3cKKVwnyd6EDr2kVajOPBxwGqgDdQWDIFOeepJ32VNOdYQYhoCZjCj5v9W6A=="
+    "ban": 100,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-PK-PC-100.zip",
+    "sha256": "e6162a7b30b34f08b28d3ef2f4efafca49b136a5ccdfcba6c129b866d71fa816",
+    "kichThuoc": 37651617,
+    "ghiChu": "Auto up: không còn đứng 'tạm dừng' ở cửa map (đi sát cổng tự đóng menu chọn map, tránh xa cổng)",
+    "ngay": "2026-12-15 20:05",
+    "ky": "iHR8QYQ0WSzkeClRj5d5k9iI3vktoLJ+cIIvHA4F0sTZ1qh03dhBKEp2pCwgyjEg3WCIJnkipmeFqL/gqRivsVkokLzL2o5WHG9SUsQygn9R957N4ZbYm53SlBcECi5KjMN7a7zd2DBf3UE7LaYPsoGhK16FbntyOfGJpyMPA4AwkS0ArGxq4MbViX6Vi0kVepzzjRuc9fatzj1mwpmu/j4yF2fE0wSNCj60XZElS7izQdeOLz+ItCaOJJ0bJ6a8l9dylLC8MW7lLmByVNIHP26t9CfIzcE3CoPevWvIN6BvOSp+TzfBb1/AnlD1MCX4CEiHDpyisY5/4boEIJ+J9A=="
   },
   "pc_ditieu": {
     "ban": 47,
