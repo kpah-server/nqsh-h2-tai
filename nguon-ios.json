@@ -43,12 +43,12 @@
       "category": "games",
       "versions": [
         {
-          "version": "53",
-          "buildVersion": "53",
-          "date": "2026-12-15T20:29:00Z",
+          "version": "55",
+          "buildVersion": "55",
+          "date": "2026-12-15T21:14:00Z",
           "localizedDescription": "",
-          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-Up-53.ipa",
-          "size": 20615960,
+          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-Up-55.ipa",
+          "size": 20620783,
           "minOSVersion": "15.0"
         }
       ],
