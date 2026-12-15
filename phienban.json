@@ -1,12 +1,12 @@
 {
   "jar": {
-    "ban": 10107,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10107.jar",
-    "sha256": "672d4f401d63a3eafeee2210b8c93bbb371438611df59470aaf9e9bf79a5392b",
-    "kichThuoc": 1280465,
-    "ghiChu": "Sua auto nuoi pet: khi tat thong bao, pet cham 9/19/29/39+99.9% van tu nang cap; cau la khong lam dung auto",
-    "ngay": "2026-12-15 11:25",
-    "ky": "zgplK9H8WxSlEFp4oig/xGjXOzzf9RaI95miW7lThprVr7J2TWUIjmha7MORogF9ykZYbhz/aufalAQa+B5uBYxCRTzY9gUr3EtxcA4Pso/IBpm+Fg8HIrOWmxjz1cJwzEtJkF29sQYC3fXqKHhHls/xfNVBcrPrSDifXetgtRrgUbAS14NqTB/7urwB4tE4RLut7nfqIf7Tphy2Ay3GbGUe5NUD6Vrk40A3AI74gqRvfv5jgQHaPdO6ukO4GBUwR9l0U3/cm5nJm7S/VhdbR/95+/KMxxM62nArwrVmVfBOLsOMFscrmCXgDtQQcbloUCOVTjxO7AF4bp8WQQyREQ=="
+    "ban": 10110,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10110.jar",
+    "sha256": "7684dbac4a55989e47d0def2abdb1aa9a3d0d207c87b56b374a2a75baf433faa",
+    "kichThuoc": 1281390,
+    "ghiChu": "Tu di tieu: xe bi vach chan lai, khong keo xe xuyen vach (tru duong tat Dong Son)",
+    "ngay": "2026-12-15 16:38",
+    "ky": "mXoQOnWG3RI8+uqWzj5MGj+J/RAwWBvtRFf9f6fch2/nj72G/JNMmuS+oJA6eLOAgG1SkzvSC0ZKvnbDA8/5uB9Z5yMdx2/B+o0UzfIv5uZk67oWINpmXK2rff5RvKvGkl2/mhidsqlAm6R6EvrQZNca5sJtmRnCcOIckFNzdeOknJfeAZrwurM4FtULrx2UtK+O5xawHm7hQxv18rFfOb5idb4w91rTQHDbBE6w9tRdox141PuDdXBSDDDOqAfMue+wiWyjl60E1qEJKS80rLJ3Q0T0A675SDkugMP6ww37ewMFtFTnz4nV6pSN/4WYIH1sG7nuDeQuG1swNcteLA=="
   },
   "android": {
     "ban": 1446,
@@ -27,13 +27,13 @@
     "ky": "GFFA+o/TSkO+PXUphiKhEWFjM2ptRdWWNApk1d7kIGeM74be5zQh7V0dz7w4KaS1lUX8C0lR1bieqXTnnPWHw2poQrtSWlHHmgRXiXaqOfm7u45scB+sa6Ry/g69tR0LHhBOH73JKqMrW+KIX/WUtw03949IPISc2OkgytNXe+tF6WU8py0Lhaq7EKfEjyn2+zWqquhp4NUIDpUZV/ekwOf+pvhnXFQ8S7WAN9sKV6zRv6ctfeFF95kgo1DprS4jGz7tA1i/pJUoJTpYGk6EQhVnHaLi1rJF39YMz0ohJEU5a5eKZ+6gwzZMpSyF/c3o8UnvvDkzlVOEt6+HkQq4Dw=="
   },
   "jar_chedo": {
-    "ban": 10107,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10107.jar",
-    "sha256": "672d4f401d63a3eafeee2210b8c93bbb371438611df59470aaf9e9bf79a5392b",
-    "kichThuoc": 1280465,
-    "ghiChu": "Sua auto nuoi pet: khi tat thong bao, pet cham 9/19/29/39+99.9% van tu nang cap; cau la khong lam dung auto",
-    "ngay": "2026-12-15 11:25",
-    "ky": "wX240L22WggTFdENZAJ9jfaknBZ+ms+SYzILz3QzQf2gOIEQ7Alg88rXd8k21ggrVqsFifYnPIAAlJCNZh8Ywxe/t3XXTQM0OYSVicWB1tbzRVVcQ1K9FI3nIiPKjHHH7j/johGpixV+0nriI6Pt0VT7VGi0UmIDBrnXiCESK53QGvLHM8V9X9NgFcwvh9LZWwgWx2F3g6sU0gtFrKf/Q8Xol2+zm+QWbpMuAtv1rJIDnG4cXwrGmHTeQVYiXK0Rs0b9Ww5OQdLuIFR4B3U5K5CNH6dV/fLoDX1tFtE7IoCq24tblNHzsZtd/+4bEqkxp+j7e4lBAGtDDD+0TinaHQ=="
+    "ban": 10110,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10110.jar",
+    "sha256": "7684dbac4a55989e47d0def2abdb1aa9a3d0d207c87b56b374a2a75baf433faa",
+    "kichThuoc": 1281390,
+    "ghiChu": "Tu di tieu: xe bi vach chan lai, khong keo xe xuyen vach (tru duong tat Dong Son)",
+    "ngay": "2026-12-15 16:38",
+    "ky": "Sp/If33yDZaKxi6g+I1FoyNw0u8lCH0JKfYbNe8ntuPjSFG2+ozwpivPsd93jRyC5v8Yc5nbLnabTaRaFheA+mMcdTCnZyG/AyJKFoCvBzMxTGB/eyawcOQ1Vs1WxmGJhASsmxGx3CZ4cqg3iZNK5BzwsgjgaMOZBtKZsB0Do8Xf+Q6nFol6Un1PNBFSdOxcJyclpnKr6ILjSpgxcHGBRxHPFwP3yxsI+vemRac9VLDcK08gCxQQMTy9eMtnDJRaRuKt/gA9tHtU5Q0+FaTQD6JUm4Kqjy4ehRVNDwY+byH6Es8g8OfAMuC5Q0o6fxMCqE3JBMwxsNCULPwqIG+vog=="
   },
   "jar_up": {
     "ban": 10107,
