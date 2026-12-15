@@ -81,13 +81,13 @@
     "ky": "WXxEyaOkrWm0rJgCM8Py7ivBevfh6hNeGGxovQjsc5K6sIvEQLDc3T/4vOLAzVjXeSTBLNIqS0Qfl1am4gQ5aTIbIH3mTndyl0zlgVyniGERjpb0krDj/eKcOumS1lUBvg/lTobF6XzqS23ULQm5NDLDx/6tsYhjaEM2XjzENCJ3D0bBxHMk9/uEqlzAKhg5UGz6G/x2kBb7n+jx7dFKH3kuB3lxucwwcVlqpttJ1Jig66lkDfkmjqwm5TGXLbm4dBmTw36f2+1sXdLdCgMoUeoqUJEBX0KO04Ii31uJVa7KLLapF1/qZuSkaV8XiBLyB8+MA4D7NICHCx9OatHRuA=="
   },
   "android_pk": {
-    "ban": 1514,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-PK-1514.apk",
-    "sha256": "1eeadcf642f8f635710a8776c56a86c10201dd54a327e8361384d740421e3dfc",
-    "kichThuoc": 1460867,
-    "ghiChu": "Auto up: không còn đứng 'tạm dừng' ở cửa map (đi sát cổng tự đóng menu chọn map, tránh xa cổng)",
-    "ngay": "2026-12-15 20:03",
-    "ky": "RCtCgc4DgQ3EPT6N8XwnkENmrwDkFFLqCq+l75B8QOhHklMlhVpEDm3MTtTvunlHlO6fz+FcBmKUDDH0npUYQ2GvW7JO8UMKVwXyLKFa1rdq7AKAOLB5sgfxSepYKr8D7zaKlKrRRCB6lZEwoPP0eTY94/LEaHpDvJ0zGO33LXI08bFQ/Tr00li2aF2SkBDOO58acNglIXskS+b9ohxWGWGOCoNnIm0PTALt0itrY8OzISgU9KaIIvA2Ol++0+9PWJRMrnEm5UmVwDZc2CfdtrebeBGFuWuBwTW1sJVEs7mLSfWGh7EbrPiaoFQ6UI8WlisVSjBMv/fBW+Am6DLxRQ=="
+    "ban": 1515,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-PK-1515.apk",
+    "sha256": "b324d9d405756ff8f6db7969f38bc3da4144bfd6cb4ff6b9a632caa5e9b61c45",
+    "kichThuoc": 1463275,
+    "ghiChu": "Chế đồ nhanh: nút Kích hành - tự đổi hệ ngũ hành đồ đang mặc ở NPC trong làng tới khi kích đủ (100 lượng / lần)",
+    "ngay": "2026-12-15 20:40",
+    "ky": "ZoL2JcAkFmleEs/8A3LRejjMglJnGRXkbD2BlM4wL/FDQbl6li4D2lsfxzNyDlhoYuZ1wPCtdOp+VlmF+iR1orfuE0t/TqAOEtqW+rczN4TijshCikFimZtqrr0dhWADdijwiunRwq+G7LK4NLKnPwKLmV8XxgTwkgTdoh2ILhvu6vTfWB7sFhrC6Vp2v1Ag7gg0VLfsMe7MvdVjAFCSJS6CSP4ThxRL9pTAt+arOPTMJtmqDQYBI3f66pwsvTa1gtINnpF0m8vBHHGIqeYuc1nTy68qZM+6RKCAieAySqqQmVGawVA8OjLku7Md61NvKCvgZWRQcPMo+3y1VCPxHA=="
   },
   "android_ditieu": {
     "ban": 1467,
