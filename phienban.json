@@ -63,13 +63,13 @@
     "ky": "p/rVZkXynG+DzG/6F+8XonZTy8Nw5iwFHvZR0/VzodVEOpzqUt/e6K7hETxCVX2bLooaf2VoJHLB2s725Fk7YMl5Y8XKfk5IczmIzMjcDGsYvdEtnClZsQdwddF1NAGZe88i4YDBtAgqyurGsCdOmQHFjUy8OnzrwgfH7Ts10k8Hi5u+G5sPFEqAHVGxJZA78PSMxtb9O+vDDIEHnd4JLWynU97A0r6jIk3AMo+WkCfTtrnNvzyIu2TQgYnbJzKo3a2akbx/vHE6zRrcwS85HdSwn0B+vOu4QWJn1II+CiiPjcNZvm+sQee/UgQ8XPnfAtUdm+xW63pVp9EV0JlbhQ=="
   },
   "android_chedo": {
-    "ban": 1508,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-1508.apk",
-    "sha256": "e6f32cc503be94f15aa37d44cfb6842063d25ed548ad805bdd8fa1ee021f4453",
-    "kichThuoc": 1443415,
-    "ghiChu": "Sua Auto nuoi pet va Nghien bot dung som khi tui thieu nguyen lieu cua mon khac",
-    "ngay": "2026-12-15 00:32",
-    "ky": "t5b7wB8lr8heljfCSErCU8rxzEcCYJqeshM7cbPurdoGRJpBmhhfpheGCjWNcmTUZKI3NBwv2gy3tR/a7cP482rTplQo/IHXaJ4dUIMIH6L2fgerMbMZlHOCVxL8H90lzzf4jk6FS/bEMpx7TFWmff5A8IXQhyEzmxNozKD1K1Zq2Hdt2+eSB7Igh5KMgjLzJ9tJs8xGn0WnY9pKYi3oLd3zbqDYZ8SK6hwAjkzCmuxOOodz9/M4w47ctZ/BqpLeormJaNOyWR6Vax6icW9A4K04SEMkr+gfRTpxUPHb+7iQI2nuu+zevFgTiYRR7NLRjSJ2wJDqH/veMzPw8EUFFA=="
+    "ban": 1509,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-1509.apk",
+    "sha256": "a39977dec29891cc0d14995f2d9346f298967a075386693e938264c0025aa39c",
+    "kichThuoc": 1443387,
+    "ghiChu": "Sua auto nuoi pet: khi tat thong bao, pet cham 9/19/29/39+99.9% van tu nang cap; cau la khong lam dung auto",
+    "ngay": "2026-12-15 11:26",
+    "ky": "2b1t7wztrIzRTNjaGAYyF8bIm2MSQpTZ14DFZtLRNQIwDdDJykXKIjOoNe4CvLIOd+g1LHdVn8NJuMOkpR8C8Ctlp+bsCQDyinTe7qK/GzGiV7pc8dmsoNp68rnWXZJp/dTfPhyLV/PBp71eDPxarglwQDKh3z/eERFxuvLZ+OLhQ7otCNMb9bvxD4tjrc+HnlG8Q6pq8sM6DdEn4BK5O21AqtmMvTtS/0NYF/Ez//Y1IC0/wOrwJdumA2qIEUIApqrrst2Zy7K3dU2SVyMMrLt7NmxfJR0j17gaDBwesbMy8BjpZ4j4iBq46IvNqW7hUuelnL7NnQYyhunKbj52UA=="
   },
   "android_up": {
     "ban": 1508,
