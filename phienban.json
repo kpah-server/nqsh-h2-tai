@@ -81,13 +81,13 @@
     "ky": "ZSvnkn2L0EvdBxwz4RX54uIc/e14wT4XvtpEqkKluhRrXEockANmqz1a4LOmifqpExRgHsRNV8nWagN3rQxM7B1cYL7idvUjyknXjhm0X8z5WxMbghpVP5HzTJ7Euxj5I1DnJZn87yklhwRkhnbI3W9Rt2upIyiyQrdgm8lkedJsm3u8NOkzm8FnU8Vo/n8C5pIUp4wzWgmKpwomnD5KSw00kKH/oWQlYKfj4WGM4fDlHoCKXvN/OfGDmYPV/uNk5YkmDbzooN6SrWl0EdxrtCxhRPvQYAjWea6MyWXGU7W2/J7n2ijJelvuRZEI/4TYzUoLvJlJy+9vLDNzsGllgQ=="
   },
   "android_pk": {
-    "ban": 1510,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-PK-1510.apk",
-    "sha256": "583558e85896ec60961e84fb0deea39334d2b39a59d269cfc844f4f397a32106",
-    "kichThuoc": 1460611,
-    "ghiChu": "Tu di tieu: xe bi vach chan lai, khong keo xe xuyen vach (tru duong tat Dong Son)",
-    "ngay": "2026-12-15 16:39",
-    "ky": "CpVdKLKOviP+ax1AI7xLubx7keJue7/9+mJY6jbzo+Lj5O/OktOPRAXPR8MrUbNfAe4IkcQDM43zMaLONCnIZqt1H/BPEBLVviqMa3fhkz4adbe7L+yn3WVDEK8CrzjYTfwkxRqCN/NyxRwxHHGyNluQIPnXP0GzZdKpcs/FlVS7gYESVfe//dYnhSuM1iIa7L3baG2gZu88JuASJ0oguV248y4R/0639wmAyQxZ58RDY3e7MPBD+Cap7DE7Yw7X+itnzIb5nvELPUfMsAIywDqT78sc8hKmcDUucP4m/uksKvYJcEkPdZdqRk5R1tOcEQ6Y40qSMe3mL03RmfmZiA=="
+    "ban": 1511,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-PK-1511.apk",
+    "sha256": "777bb2fa4204a473a82385cd3d3c6e065d2323a9258223cde2888fc0895ff670",
+    "kichThuoc": 1460787,
+    "ghiChu": "Đi tiêu Đông Sơn: từ (47,57) đi vòng tới (47,54) không nháy, tới (47,54) mới nháy kéo xe qua gờ",
+    "ngay": "2026-12-15 17:36",
+    "ky": "377PDrTGZSWqZC0CJI6uG1QNtXvu/RNb0wlJc4QTyRclqefJSV9MSjXxFoM0RLKDoBn0GbmOzuygiwNLl3Xfcbshwq5AmsbG4h+KMAKnQ7tj1zmAy4Srtg66VG12Sg+RIJenMnQ2heGpt16tENho/wIBQ02ZQIZXgB49Bj+Fzaw648gyLV1u2S33gC7fbp6KxmOKFsOn+ZaZpttbx+rl2EIHJLaHFUGsnKrXdqcPC19dzaSWbB61YIUQ21iApdkZFLpgG6N7KywGDThYADzMoJ7wL0Ha/ysLGFw1ypYkwwDySU9N1IMywo9aqiEuYONIwnTOB5XcdOUQ9ToPQWfROA=="
   },
   "android_ditieu": {
     "ban": 1467,
