@@ -45,13 +45,13 @@
     "ky": "nHy1tJ7Y/fOC6s5PBkIEcsr6uYhYP/8yentxuJPagF30ORK+/S7rWvu3nPLJmPzKoaxH4VZYJZT6sM3M97l6Fl2Cgf6VhLOFPTZ8lEe9Lj1V4BvM01aurwQRJbF7XIEKyPpKkNcAQ+vWVKAwgIFhA4oWbm6ejFYWAdYabApPvtA9dR5o9E0Hy2B4Eau0K9Sa+RU8yoNHD9w3XgS+pxdebHlXaEE6L+Zusvu2gyLZlD5YG/Ta6u7zj9nrrmM5o03iPX4r61F3BpSJcKvG1AoOpyiXH1xI604S8Zdj990tONi5Q6G1uU3aIqNbuPCpvL8kbqrEUfLtPLD9tcIdqJUaYw=="
   },
   "jar_pk": {
-    "ban": 10129,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-PK-v10129.jar",
-    "sha256": "bb58a9d8e83062da80b0ee69b6cba7b1e2577ac839164709279f59c3b50758a2",
-    "kichThuoc": 1286079,
-    "ghiChu": "Chu trang thai auto hien kieu chu vien nhu bang thong tin, bo khung nen",
-    "ngay": "2026-12-15 21:59",
-    "ky": "2z9Y/KZWc2v8f3tlodRc2Gg1X9YDtV72TiH4rRuDlH3682NGmHpo5I3Q7A8uADOACbnjLdd/Mb/1EjwhtcF/HJmzj6NUCUnffsd/peb5O+41EMAbStDwOCBYbgCTMJqq6vY/hcgEcxlA2yOPg3jlXzrnbwWut8SP+IJlT9vWCh3WAD+Bdy+O3m6HOkp1epE5jt46Bqn7QVuBjekvPN0Ljw7So9jjbH1UK1DXptrRc3ArNPXhBo3U+39jP3pv99hFrHoeNf3l7l73Sy3hIuTqb+7m79UXSVivoGB0rOekGBdTcg5/6AgLQ1xmQn+2nNzl7RFYdD7a3QtrSrlaE24RnQ=="
+    "ban": 10132,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-PK-v10132.jar",
+    "sha256": "a6b93bcf71c4244866ff830eddb586b123a8c806aa2a24479009b6ebaebf1a59",
+    "kichThuoc": 1286626,
+    "ghiChu": "Bang thong tin: ten, HP, MP, ruong, thu ma, thu vat, do dang mac (dong an); luong / LK / xu xuong duoi o skill",
+    "ngay": "2026-12-15 22:46",
+    "ky": "NU9HoU0udr49PkK8dVw1Xlht8so14kSNjbN3NfEqPvWiFIoj8ES/ukPJ7fhXtWvruBie9RtUIfb7xXcsRTmC8EcF2GZClL3lU4gFRH4gmyBAoinT+J5SoVfsreAxy03EbGARGqQvYRYJer3ss758DLBMB7ypYG9Pyoalbftr5uebbE93HeNiyof1hhUwyKbJRBkTZK7U2soQCVKdQBV/EcgOEmEDk9z2oyA6INvxO/HKcrqLIAaBrUvtuAzWDzbLXsxqlla7vGsM/lqFElZdrgPqPp9defX8YTwIh3Hg40V+t/Sk/ijNU/ZY932CCbq+VYDQBSJcDD9W82smcvJFyg=="
   },
   "jar_ditieu": {
     "ban": 1049,
