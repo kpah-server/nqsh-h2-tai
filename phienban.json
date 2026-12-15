@@ -108,13 +108,13 @@
     "ky": "XHY4/4ax05/Un/1IHgIEyAo1PS9n1+tnpbXuu6FRtcIBi/DxVNoe4eZ3O4OQnbwBAMIB6PpYkvt+rhLNQs8lmFIn86gq8/VjmMkgETAwfiqE28nj9UMLpDBR/zPkzJ0KsYe2IEeuTtg/ySoJjYaOqOrxIbUPIs1Xu0p7unG15XBpge31xHlgyC+vSA49DmByZ1jKDuWetlWzAa/9miFK3et4w4EJ2t83L4oZeGESkBIkVUPyx2Bc0aeIs3bAObS6yEUOk7/fgiBu/tjsz/9oc22VjHV9mClmgbCx1XQ9pAJdNw/1ALA4SNIBJbJtTPmjdvgkQsuRlDsZu9H2cdIOgQ=="
   },
   "pc_pk": {
-    "ban": 103,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-PK-PC-103.zip",
-    "sha256": "84d8ae48293f7be670a8d9ffbc78efcf3baaab9281f4807afdb6600b84ff4707",
-    "kichThuoc": 37654155,
-    "ghiChu": "Bang thong tin: ten, HP, MP, ruong, thu ma, thu vat, do dang mac (dong an); luong / LK / xu xuong duoi o skill",
-    "ngay": "2026-12-15 22:51",
-    "ky": "3dJYFUk9VBZ2+8QKDvX+xnrleUNeNptmk0+FxAOZ8YtnBTjpwn+G53V/t8ayKG5Yz4CXmZ9870YHCGp6eAxkGACYcTM6xX8M3uwe/lQizmcI+SqQeqcE+xIYK7iJ2BJjTmy5KA1v5AniHG8qGMXoE0jXmZfsL725OS+k5hnFrKepSAToMdEpOig6/rHTdreNtouLwLF08wtcO19w/yA3j69aiF8/nRuhewR1fhSR2pNj0OFGoU5d12A1O1HiXwDCTCA1maqmNTp5TlyxyyWHjTTJjHZQOTAOt8vCMsqWxeWa4efeMehf1oCsgTtq5YhY2NblKQmY3Jqb2I50k40sRA=="
+    "ban": 104,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-PK-PC-104.zip",
+    "sha256": "83f278c5ea8494a6a6664c8274e243774773e218edd8d5a442d970d1ec953d64",
+    "kichThuoc": 37654200,
+    "ghiChu": "Ban PK: auto click doi trang thanh skill lien tuc nhu bam phim 0",
+    "ngay": "2026-12-15 23:56",
+    "ky": "wEHk865c7Z9lC20VHC0aVgCumXjCHeYmP4DLMv+9vRjfAu5+WYqdMCo3Wszf8vWbkMqtU5iuoakf7rQ9mF1xgjMXuswP/Poo4XjHTIbnMi9fsAOkEnC8hKKP09nfdCsprGeb3ub7psb3PwypkWYHGDuht0cyLKrVmkaWoT8AM7U237rN2zfR3prDmKQUVltugoL1847pW8a0tfOT8g+n1c/oUFX8AEUeR8FOtuGQfZaFCoDmwbkqC3tp2d54iXMKq7HJBI7kJiBeRQHDXvBDuZiwNRQZg+UWlpTRtlX6pKAIFlGiZF6rCS+wbfuAsYf0VMQM8J75X80TqpDpjxorFg=="
   },
   "pc_ditieu": {
     "ban": 47,
