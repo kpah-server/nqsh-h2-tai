@@ -1,12 +1,12 @@
 {
   "jar": {
-    "ban": 10110,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10110.jar",
-    "sha256": "7684dbac4a55989e47d0def2abdb1aa9a3d0d207c87b56b374a2a75baf433faa",
-    "kichThuoc": 1281390,
-    "ghiChu": "Tu di tieu: xe bi vach chan lai, khong keo xe xuyen vach (tru duong tat Dong Son)",
-    "ngay": "2026-12-15 16:38",
-    "ky": "mXoQOnWG3RI8+uqWzj5MGj+J/RAwWBvtRFf9f6fch2/nj72G/JNMmuS+oJA6eLOAgG1SkzvSC0ZKvnbDA8/5uB9Z5yMdx2/B+o0UzfIv5uZk67oWINpmXK2rff5RvKvGkl2/mhidsqlAm6R6EvrQZNca5sJtmRnCcOIckFNzdeOknJfeAZrwurM4FtULrx2UtK+O5xawHm7hQxv18rFfOb5idb4w91rTQHDbBE6w9tRdox141PuDdXBSDDDOqAfMue+wiWyjl60E1qEJKS80rLJ3Q0T0A675SDkugMP6ww37ewMFtFTnz4nV6pSN/4WYIH1sG7nuDeQuG1swNcteLA=="
+    "ban": 10113,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10113.jar",
+    "sha256": "1111c61f0caf85827d0a5f534cf31c2a7f2801105ba591cbb08542157b3f3642",
+    "kichThuoc": 1281560,
+    "ghiChu": "Đi tiêu Đông Sơn: từ (47,57) đi vòng tới (47,54) không nháy, tới (47,54) mới nháy kéo xe qua gờ",
+    "ngay": "2026-12-15 17:35",
+    "ky": "t+/OoKHTL7mAEV4UligsiF+GWOYPU6WsUabk1OwGOQH2im7E/aEYij+Cf42KxttNfQeQ8zktCRiArZ9m6UNetBqMPVqypPt8YpmCD82rbt3Cfo1qlaC1qMnjKWjq9Ydhwq8CouhK/pWMf36DHac5+9zewNW8/m4fjRZboa9bsAKRWRf8IhRzDJ/WgyaC6fNX/W6YC9cgIwLHjxObc6I0Q7AVKOtf4SHMfoC2Ax3aNPFWXiEtVGRS+Ne8Y8MxK2qOWJkHqqSJqXEwRPAn4OMr7YUh3rVaqX9ZMg1gz7C0ldpq/74XrTty9lxCrj80cPTe/qZic6FL1Sm/dQydamZFcg=="
   },
   "android": {
     "ban": 1446,
@@ -27,13 +27,13 @@
     "ky": "GFFA+o/TSkO+PXUphiKhEWFjM2ptRdWWNApk1d7kIGeM74be5zQh7V0dz7w4KaS1lUX8C0lR1bieqXTnnPWHw2poQrtSWlHHmgRXiXaqOfm7u45scB+sa6Ry/g69tR0LHhBOH73JKqMrW+KIX/WUtw03949IPISc2OkgytNXe+tF6WU8py0Lhaq7EKfEjyn2+zWqquhp4NUIDpUZV/ekwOf+pvhnXFQ8S7WAN9sKV6zRv6ctfeFF95kgo1DprS4jGz7tA1i/pJUoJTpYGk6EQhVnHaLi1rJF39YMz0ohJEU5a5eKZ+6gwzZMpSyF/c3o8UnvvDkzlVOEt6+HkQq4Dw=="
   },
   "jar_chedo": {
-    "ban": 10110,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10110.jar",
-    "sha256": "7684dbac4a55989e47d0def2abdb1aa9a3d0d207c87b56b374a2a75baf433faa",
-    "kichThuoc": 1281390,
-    "ghiChu": "Tu di tieu: xe bi vach chan lai, khong keo xe xuyen vach (tru duong tat Dong Son)",
-    "ngay": "2026-12-15 16:38",
-    "ky": "Sp/If33yDZaKxi6g+I1FoyNw0u8lCH0JKfYbNe8ntuPjSFG2+ozwpivPsd93jRyC5v8Yc5nbLnabTaRaFheA+mMcdTCnZyG/AyJKFoCvBzMxTGB/eyawcOQ1Vs1WxmGJhASsmxGx3CZ4cqg3iZNK5BzwsgjgaMOZBtKZsB0Do8Xf+Q6nFol6Un1PNBFSdOxcJyclpnKr6ILjSpgxcHGBRxHPFwP3yxsI+vemRac9VLDcK08gCxQQMTy9eMtnDJRaRuKt/gA9tHtU5Q0+FaTQD6JUm4Kqjy4ehRVNDwY+byH6Es8g8OfAMuC5Q0o6fxMCqE3JBMwxsNCULPwqIG+vog=="
+    "ban": 10113,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10113.jar",
+    "sha256": "1111c61f0caf85827d0a5f534cf31c2a7f2801105ba591cbb08542157b3f3642",
+    "kichThuoc": 1281560,
+    "ghiChu": "Đi tiêu Đông Sơn: từ (47,57) đi vòng tới (47,54) không nháy, tới (47,54) mới nháy kéo xe qua gờ",
+    "ngay": "2026-12-15 17:35",
+    "ky": "BqsGhsE/E5MKczTm48W5zBkH9qCU/ooJTn0gh/1LwvFiNAtL6g2ddL9Hj9icUSbhqN9AeGJTNGYMijBJ0Yu0wwB0hH3ysGj77b9lVw2VvM+h5asNyS+iZTJJs3UFu3YumJuYQQRGZOsZT89HMq3GHoI4lkSPpuotHpn1bGceqZ2BbcYJyp7iJsjlcF0lLx1QQnW9iDgevZ4ZWJnz0x/6GhTU5IElroMotglF2vAC30Tpi0aF1L/RaoXPJIaDGA3yeQ8YJN9wFHN5NX3BwDYY0lmbQ1P7b+/kkQbeQE6JCgC5hPHmeVrjEOyOGh9TxXa8L6ibRHUIoOw1oad9r9rx0A=="
   },
   "jar_up": {
     "ban": 10110,
