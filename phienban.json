@@ -1,12 +1,12 @@
 {
   "jar": {
-    "ban": 10132,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10132.jar",
-    "sha256": "2bebc1dcdd2455f679526bb085826af2ef0b6550e3a417304ea1e86da0da2181",
-    "kichThuoc": 1286628,
-    "ghiChu": "Bang thong tin: ten, HP, MP, ruong, thu ma, thu vat, do dang mac (dong an); luong / LK / xu xuong duoi o skill",
-    "ngay": "2026-12-15 22:45",
-    "ky": "xxj1dGc2v/oX2Jg7nkrPCg97a5ZBAmn6HmfAZg5Dwt1m0FxAJxFJ322HCdgZUUAcyB0ZTpvjcW6FYZZSLBG7NDP56N8QCD8d9FgwYXpA0HpSzhaJAt6twWz8JZdDI65VKr+XErTMXzUMfJqzZj0zrj/jAmiGVE3sxd3hnHXaWsrEUe4NIiHZBUVrACPPHTNcnu5DgJ+jq7feyT2YkhcXxHfW6iegQVvuBSF+gSylFGcNjSHNGf73jMivqfsls2lVtesS9WGALf0q469EFFbffLPg0jMnpTKVAG2HaOOrIStzm6C8ADrEtEp+k2UUgElRLjUZezWMziceNW0XkDF+kw=="
+    "ban": 10134,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-PK-v10134.jar",
+    "sha256": "cfeb7c329444eafcdfb02940f4b7380ac00eadfcfbd382fa1d48bd849190e55e",
+    "kichThuoc": 1286674,
+    "ghiChu": "Ban PK: auto click doi trang thanh skill lien tuc nhu bam phim 0",
+    "ngay": "2026-12-15 23:55",
+    "ky": "W7WvISNADnb5CqPZxD1wcPK+XY7qOo3ERyU+KAtAytepD3bkuCExOfrVVG8I4KI+Qjnhi+36CoddGUcDW7mvnPHNwlsZLhHuIm68nsKDCO/bMHr0HNIvZQkt08hLTnvk20mHcVGwrRuNykyWGM5Bh0d5xX1N6gqQKakRRQ8ZnAw+dwLqbKS1nvfG+CyYShkUm35ltBTLtsUudR+PZPX/RAlZpCxt4RGvSr84jr5n+KO/2inAtJ8ZSFXy5CC4YvY8QRSkvrN4eqzBS7R7aBgJQ+ikAhBGSnzZm2V5NjWaySqa4EBWYbaLjj1Qrb0JXiyUqjE/ga0QsU/lPwnI94keqg=="
   },
   "android": {
     "ban": 1446,
@@ -45,13 +45,13 @@
     "ky": "nHy1tJ7Y/fOC6s5PBkIEcsr6uYhYP/8yentxuJPagF30ORK+/S7rWvu3nPLJmPzKoaxH4VZYJZT6sM3M97l6Fl2Cgf6VhLOFPTZ8lEe9Lj1V4BvM01aurwQRJbF7XIEKyPpKkNcAQ+vWVKAwgIFhA4oWbm6ejFYWAdYabApPvtA9dR5o9E0Hy2B4Eau0K9Sa+RU8yoNHD9w3XgS+pxdebHlXaEE6L+Zusvu2gyLZlD5YG/Ta6u7zj9nrrmM5o03iPX4r61F3BpSJcKvG1AoOpyiXH1xI604S8Zdj990tONi5Q6G1uU3aIqNbuPCpvL8kbqrEUfLtPLD9tcIdqJUaYw=="
   },
   "jar_pk": {
-    "ban": 10132,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-PK-v10132.jar",
-    "sha256": "a6b93bcf71c4244866ff830eddb586b123a8c806aa2a24479009b6ebaebf1a59",
-    "kichThuoc": 1286626,
-    "ghiChu": "Bang thong tin: ten, HP, MP, ruong, thu ma, thu vat, do dang mac (dong an); luong / LK / xu xuong duoi o skill",
-    "ngay": "2026-12-15 22:46",
-    "ky": "NU9HoU0udr49PkK8dVw1Xlht8so14kSNjbN3NfEqPvWiFIoj8ES/ukPJ7fhXtWvruBie9RtUIfb7xXcsRTmC8EcF2GZClL3lU4gFRH4gmyBAoinT+J5SoVfsreAxy03EbGARGqQvYRYJer3ss758DLBMB7ypYG9Pyoalbftr5uebbE93HeNiyof1hhUwyKbJRBkTZK7U2soQCVKdQBV/EcgOEmEDk9z2oyA6INvxO/HKcrqLIAaBrUvtuAzWDzbLXsxqlla7vGsM/lqFElZdrgPqPp9defX8YTwIh3Hg40V+t/Sk/ijNU/ZY932CCbq+VYDQBSJcDD9W82smcvJFyg=="
+    "ban": 10134,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-PK-v10134.jar",
+    "sha256": "cfeb7c329444eafcdfb02940f4b7380ac00eadfcfbd382fa1d48bd849190e55e",
+    "kichThuoc": 1286674,
+    "ghiChu": "Ban PK: auto click doi trang thanh skill lien tuc nhu bam phim 0",
+    "ngay": "2026-12-15 23:55",
+    "ky": "wA8hpf8mptTuDGb4nAuzA4mouh0pyz6KN0mx8r9svHXIiy05HLKlSzoskCys4hXF+7mnrUuqBu0ZUMIWN30nM/OlKLHqG6vXdwboC9sR9k9+FtuHhecw9IxryxbpVSI9jEb1uEkn70nZ043Tpjq1pRQo1+TVA8yVRl7eBF7t8dQHYBLGBixV1YwGQ8jXpjAGI2A24yn+rO17WURfsPnxE96o33Qvdy+KoI5boD709HogLW2Nc1lbBfcMbr3XStXxMsKU1BMgENCML213REH+HlmnDwjDNIhIml2s350rcAr/UgKxesWUBCbn0MgU+WpC83u+3R7HEuA2Dq7MT/s1UQ=="
   },
   "jar_ditieu": {
     "ban": 1049,
