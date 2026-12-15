@@ -1,12 +1,12 @@
 {
   "jar": {
-    "ban": 10113,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10113.jar",
-    "sha256": "1111c61f0caf85827d0a5f534cf31c2a7f2801105ba591cbb08542157b3f3642",
-    "kichThuoc": 1281560,
-    "ghiChu": "Đi tiêu Đông Sơn: từ (47,57) đi vòng tới (47,54) không nháy, tới (47,54) mới nháy kéo xe qua gờ",
-    "ngay": "2026-12-15 17:35",
-    "ky": "t+/OoKHTL7mAEV4UligsiF+GWOYPU6WsUabk1OwGOQH2im7E/aEYij+Cf42KxttNfQeQ8zktCRiArZ9m6UNetBqMPVqypPt8YpmCD82rbt3Cfo1qlaC1qMnjKWjq9Ydhwq8CouhK/pWMf36DHac5+9zewNW8/m4fjRZboa9bsAKRWRf8IhRzDJ/WgyaC6fNX/W6YC9cgIwLHjxObc6I0Q7AVKOtf4SHMfoC2Ax3aNPFWXiEtVGRS+Ne8Y8MxK2qOWJkHqqSJqXEwRPAn4OMr7YUh3rVaqX9ZMg1gz7C0ldpq/74XrTty9lxCrj80cPTe/qZic6FL1Sm/dQydamZFcg=="
+    "ban": 10115,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10115.jar",
+    "sha256": "b34278d99881e8cc1d5a05f627d589f02b141b47e6473d456e66c7b9878a1f52",
+    "kichThuoc": 1281640,
+    "ghiChu": "Thanh trạng thái Up / Tiêu chuyển xuống đáy màn hình, ngay trên thanh skill",
+    "ngay": "2026-12-15 19:09",
+    "ky": "13vri6WYL3EKJiE+CQOOk/71YBmX9K2R5PJw+JGmQpDeNAu8a4GESC3DmoPea9GkPQDn+3LGyG/onaVxOA/WXOEWw+n1WEujYa2njUNRGRtehd1sCHDJYh7vv/krzPwpU0vlwZOiTufRZyZTnng2+RP6Q0XQfba4QtbK8D9LGAgBMnfGZhI/gGSKQokLK84sjI8PJKQjFeEZpWiMlkaxqM/gdeJVeb9A0ouYVHXey20VOsffGkrqR/dpZGaujhUH0bxoWo6URWGs5sDUjoG/UxeNIOkP4NCUMEjkmidpUN/b/ORvfazDbDEYvCIvS1/+c868pqcVa0E94/ZgZBuBYw=="
   },
   "android": {
     "ban": 1446,
@@ -27,13 +27,13 @@
     "ky": "GFFA+o/TSkO+PXUphiKhEWFjM2ptRdWWNApk1d7kIGeM74be5zQh7V0dz7w4KaS1lUX8C0lR1bieqXTnnPWHw2poQrtSWlHHmgRXiXaqOfm7u45scB+sa6Ry/g69tR0LHhBOH73JKqMrW+KIX/WUtw03949IPISc2OkgytNXe+tF6WU8py0Lhaq7EKfEjyn2+zWqquhp4NUIDpUZV/ekwOf+pvhnXFQ8S7WAN9sKV6zRv6ctfeFF95kgo1DprS4jGz7tA1i/pJUoJTpYGk6EQhVnHaLi1rJF39YMz0ohJEU5a5eKZ+6gwzZMpSyF/c3o8UnvvDkzlVOEt6+HkQq4Dw=="
   },
   "jar_chedo": {
-    "ban": 10113,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10113.jar",
-    "sha256": "1111c61f0caf85827d0a5f534cf31c2a7f2801105ba591cbb08542157b3f3642",
-    "kichThuoc": 1281560,
-    "ghiChu": "Đi tiêu Đông Sơn: từ (47,57) đi vòng tới (47,54) không nháy, tới (47,54) mới nháy kéo xe qua gờ",
-    "ngay": "2026-12-15 17:35",
-    "ky": "BqsGhsE/E5MKczTm48W5zBkH9qCU/ooJTn0gh/1LwvFiNAtL6g2ddL9Hj9icUSbhqN9AeGJTNGYMijBJ0Yu0wwB0hH3ysGj77b9lVw2VvM+h5asNyS+iZTJJs3UFu3YumJuYQQRGZOsZT89HMq3GHoI4lkSPpuotHpn1bGceqZ2BbcYJyp7iJsjlcF0lLx1QQnW9iDgevZ4ZWJnz0x/6GhTU5IElroMotglF2vAC30Tpi0aF1L/RaoXPJIaDGA3yeQ8YJN9wFHN5NX3BwDYY0lmbQ1P7b+/kkQbeQE6JCgC5hPHmeVrjEOyOGh9TxXa8L6ibRHUIoOw1oad9r9rx0A=="
+    "ban": 10115,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10115.jar",
+    "sha256": "b34278d99881e8cc1d5a05f627d589f02b141b47e6473d456e66c7b9878a1f52",
+    "kichThuoc": 1281640,
+    "ghiChu": "Thanh trạng thái Up / Tiêu chuyển xuống đáy màn hình, ngay trên thanh skill",
+    "ngay": "2026-12-15 19:09",
+    "ky": "QJehdlwPtQJW4frP4I5tT8oJWYiYVKgVM90PZckD+YCihWxjuP10gGk/U/aZd5IYNDya+NVNna1B4k2+jCv2Yy59JMhf3FiXKiCPDoj1XJFqK9hlR2Gph8nHjRbHNxAEbBMzG+ZUnZvPMHAfSJ88Rt0HIXEhWpHflQmWXBWxdolSBP0Iag0VDWIedtgoTPI11xXSrV7Lg0qagSFIAg7/Dbn1OW3UeA/65hQBJBw8DKI16Ao79oHigHjQ9uDaURzdG7CLw66pYXnLaHIpYUUugVVAxYo2lR56DxfHPVewbVg+MiU8urpJFhzG8f3xI7ZggIikMdOh2msdNN5wb+pIMA=="
   },
   "jar_up": {
     "ban": 10113,
