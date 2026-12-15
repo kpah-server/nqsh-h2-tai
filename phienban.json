@@ -81,13 +81,13 @@
     "ky": "nUVZXJQWXPNCTfJSoSBG0KUHJ8PTFpCmk2VG+/uEewqYQ1UXiNi8PbB0S6E0VqpamxciYcYka4rsr90tCjvNnr4vyrI6pxE6tYKRR3dUnWOXLb0/Vc9nL19FbExrTOby4rMS2VCLV6mdAqHtXg36cIbGPl5sDza98AQWHUZcvl760X+Ji7IH7YY2AFJdob8Me1y8NVLJ+TF0BhTYoGXkA0m+5QZcX72RcS4eaA4qKv+AbOXfysruc7E+TYheMkaI8WcUL221H1bXQsfdeI7V2a0Gls7aJKJ8Bqc9ntJOrLzkLNDt8wiHsEDoLt62RpowC9GzievWGjU2+kDYr/hcNQ=="
   },
   "android_pk": {
-    "ban": 1511,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-PK-1511.apk",
-    "sha256": "777bb2fa4204a473a82385cd3d3c6e065d2323a9258223cde2888fc0895ff670",
-    "kichThuoc": 1460787,
-    "ghiChu": "Đi tiêu Đông Sơn: từ (47,57) đi vòng tới (47,54) không nháy, tới (47,54) mới nháy kéo xe qua gờ",
-    "ngay": "2026-12-15 17:36",
-    "ky": "377PDrTGZSWqZC0CJI6uG1QNtXvu/RNb0wlJc4QTyRclqefJSV9MSjXxFoM0RLKDoBn0GbmOzuygiwNLl3Xfcbshwq5AmsbG4h+KMAKnQ7tj1zmAy4Srtg66VG12Sg+RIJenMnQ2heGpt16tENho/wIBQ02ZQIZXgB49Bj+Fzaw648gyLV1u2S33gC7fbp6KxmOKFsOn+ZaZpttbx+rl2EIHJLaHFUGsnKrXdqcPC19dzaSWbB61YIUQ21iApdkZFLpgG6N7KywGDThYADzMoJ7wL0Ha/ysLGFw1ypYkwwDySU9N1IMywo9aqiEuYONIwnTOB5XcdOUQ9ToPQWfROA=="
+    "ban": 1512,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-PK-1512.apk",
+    "sha256": "7764b45e46003679bb08edde0db5c5a3f55e3591046f84650a0616d1dd18690e",
+    "kichThuoc": 1460839,
+    "ghiChu": "Thanh trạng thái Up / Tiêu chuyển xuống đáy màn hình, ngay trên thanh skill",
+    "ngay": "2026-12-15 19:12",
+    "ky": "OXqM+m4kn4YRO+3U0MNiKQdLryZYMcszqbiG9P67LuH82iqlO7Jep8MPHWCjUlcbMFi5dG3KABmGEWjO/GumAaGqqBpcon4zOjPDZCkO9dT/fscJUy0jhlQCYU2TnsMMVsjLSmFul3g0zpng9JH8IgAyOhqpD+7gvPLalVCreit3wpLvyxpaE46tFdVhv6c4nxU/7K0sAVv9W1WcHrNFMJPwd1RolNHdtgul0HN6bBit1AUqDxOPGCla5DwOUSUuMwhSZsPqNlL1FmxKPdZGDXPntB40EIt3TPXbs/fUGLcfBjXZEOR8NeMWoZF6+ixi4GGlBMn4tEluiW4bffCDZg=="
   },
   "android_ditieu": {
     "ban": 1467,
