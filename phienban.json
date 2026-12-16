@@ -126,13 +126,13 @@
     "ky": "eBFHp7YXtiOJBDdIdzFYcd+fVn0Q/8mnvx3phlFhIW8Nj3xrLGwtZTUEsn9uE9qxFrd5y70O89WPSguPzGCS65crLQRvO+l1Wg206zKttTcde6Y1nhcJ0/r6J2aTJrLttXzYZnR6nOC/WUvX79RxCW4sPdUrqRMKOftyyhwaucT6YiDjeuTQ/lI9jihs0qEW9Aw6QdM4hZZdHIquIEN8rgJvGaueLqirHYG8yyjDq0rIh1lCkcdw9q6UehP/hOCydetQpwjEXlX+st1FQItBU1Aqi3MDHPSxxZpRrxes65/a60LBXkz/YVzdeTaH6pXq9quD7PPWXnvS4dckbeTn3A=="
   },
   "pc_up": {
-    "ban": 103,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-Up-PC-103.zip",
-    "sha256": "0802e5594ed8853f5d1b7bc1b72d2a72442780ed53863141c9a2fac09525c702",
-    "kichThuoc": 37654156,
-    "ghiChu": "Bang thong tin: ten, HP, MP, ruong, thu ma, thu vat, do dang mac (dong an); luong / LK / xu xuong duoi o skill",
-    "ngay": "2026-12-15 22:50",
-    "ky": "KT1/TCsWy9MQnYgYRbWBVKypSeutPMPl1u/FeDPHoMQi4nskKFqw6xIJ4msCCvnL9Jr/r3Q8VFSUCKtW57v0gE7wLbq2BTJY1lUaC0ooFtreyzm/LxMMLyOhNcTKfhi6MmFnvBd0Vk55gydkEdouNCyLkV4Ipa3ZT9VkaTF3mxwhuMae7BptVvkacXomOo8VOm6S7cL7oa4UdPPveRrLH9jzWYpxe3n9L+2d1qdsCTdpJFxwXBILZBkZ3mRFkDCLtfZlmiCHhJry9t2N2/7Zju7CpKLj6OY3gek+BSbOH/JnS0gfF2dgPhKYDPRmisY0S6hA93o03E6AfN9LQcz2Sw=="
+    "ban": 105,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-Up-PC-105.zip",
+    "sha256": "51ac4815130a200fb80042b00de1639d7afb7078d35c1c49ffbb06d023359922",
+    "kichThuoc": 37654192,
+    "ghiChu": "Diem do sat canh o nhan vat; dong ho + % kinh nghiem ngay tren ten map",
+    "ngay": "2026-12-16 09:22",
+    "ky": "4RJnGIFldmGKXlBX9V5NcAGR+ZsywrR3vfrU6tV42LSnhdOIFFZLwt1epulQdoPTP+yZyF3UO9z8QNfD8SQIQLpzaE6K9ud6VgiEn1tnf3OY4Cb1HWQ9ScIXPYDpGY5/v/9x+0zTooOf9Uaky/HKYm7fgOs38+ylyc2R4F+3DaN6167T82G0L6/mcFFgFlUuBBfIfrKiWd+RyAtghitl5QTRun8xeVJJO72FZyBE8ydtGK+7ooa7w1MuJ5y37GzhK2udaB73CgCEWo0Ik8SXs6Wo58Dsf3B/cN92wTFNlTUDezOnyRw+P0a+WGd7f6QGUo3Xmi7fUQ6dgUPMGG6Tvg=="
   },
   "ios_chedo": {
     "ban": 58,
