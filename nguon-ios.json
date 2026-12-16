@@ -18,12 +18,12 @@
       "category": "games",
       "versions": [
         {
-          "version": "61",
-          "buildVersion": "61",
-          "date": "2026-12-16T10:43:00Z",
+          "version": "62",
+          "buildVersion": "62",
+          "date": "2026-12-16T11:06:00Z",
           "localizedDescription": "",
-          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-CheDo-61.ipa",
-          "size": 20621683,
+          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-CheDo-62.ipa",
+          "size": 20621737,
           "minOSVersion": "15.0"
         }
       ],
