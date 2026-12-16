@@ -63,13 +63,13 @@
     "ky": "p/rVZkXynG+DzG/6F+8XonZTy8Nw5iwFHvZR0/VzodVEOpzqUt/e6K7hETxCVX2bLooaf2VoJHLB2s725Fk7YMl5Y8XKfk5IczmIzMjcDGsYvdEtnClZsQdwddF1NAGZe88i4YDBtAgqyurGsCdOmQHFjUy8OnzrwgfH7Ts10k8Hi5u+G5sPFEqAHVGxJZA78PSMxtb9O+vDDIEHnd4JLWynU97A0r6jIk3AMo+WkCfTtrnNvzyIu2TQgYnbJzKo3a2akbx/vHE6zRrcwS85HdSwn0B+vOu4QWJn1II+CiiPjcNZvm+sQee/UgQ8XPnfAtUdm+xW63pVp9EV0JlbhQ=="
   },
   "android_chedo": {
-    "ban": 1517,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-1517.apk",
-    "sha256": "21f06f3193822fa05303ae99576eaa1b1ae64bb7cb879f52737aa89cb883f52c",
-    "kichThuoc": 1446891,
-    "ghiChu": "Bang thong tin: ten, HP, MP, ruong, thu ma, thu vat, do dang mac (dong an); luong / LK / xu xuong duoi o skill",
-    "ngay": "2026-12-15 22:47",
-    "ky": "RC3w1Qd8Q7TzJ+cdPmxu6G9loBiOB1MhVmfvbgPQL6IV/kjABv8w5nILF28Y67qH5Z7B7Fy4hDjz7BJpfjDFDYA3o838q6/bA9bonB55BeEH8nthNgFqvj1lv+bDqTzvBlQvM6nac4LTRhUjedZEgqDcbokC8PsHvVqaQTMVlpBGDyG3w32TsWA543i1tEcjXswSvOI57RKMDqQ8Fk+M+K68w8yzwzDZ0xL25P/41S2eDx1OL8hP+zdMCDvuMZh8DrGpkWdMCdONQZhoqnywZPNmBQ2eu8s+X7ROVFAHcAmmb1RKpBIo7gS4ot5Gra8Tma+3gkGpNIbAw2IM2WGBpA=="
+    "ban": 1519,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-1519.apk",
+    "sha256": "a541afdeee93f0c89766c93efc41a1e779348e6c25a33ef444b5e9c7746bee31",
+    "kichThuoc": 1446951,
+    "ghiChu": "Diem do sat canh o nhan vat; dong ho + % kinh nghiem ngay tren ten map",
+    "ngay": "2026-12-16 09:19",
+    "ky": "ZMWqTsFqQJ9O5zsjwHeprNFUG20Ngk9t7zN1M2YciUuLBimocJGxHGpQ9wVeFFvr1Zo3vNq1R930LJjpgIjmQ8Y0T7gMhgE4h5dnUGoB4YJ5aAQFmkogdPr1Cl98h8snnskWzSE2RWGBrYCkZq0PwimnwCe4C/40gCKtxXM7W2/Z/VoCLCWpiAwXSDTn7kYv2HFxK8azTJ5WTPeRS+XWcGU1skQ5IQJMXkQbvoVaq/JC9lhE+gLk6+2AfbClXEPp5lhpAHzTv3odHtT6AGxZKYErSshaqm66nH0mZKSqeew3cfyRnrS+egv0XK4MTTm9O9rXU7VnILkkOoiBOsiFSg=="
   },
   "android_up": {
     "ban": 1517,
