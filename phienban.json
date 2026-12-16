@@ -45,13 +45,13 @@
     "ky": "eNRcFIJRCTAI/PaorP+Aoai6OFrHLpClY1cBpP7iWsm3Od4vZp/BF1MHsqEtWKDygaqkFOXnjv063eOonn2RTF6YWa0Ch3/cvi5gj0HL6htXUGsz68XFKoFKk9WKT8GZ24cpwatb0HRAAjEOTI9bM7uiLH7okvyoUXNFXSG5yJMGFStM/K9A1KHKfZKaYYVUsJ0Xy6j9R8egS+P8jy502ZM0RyyfS3kV0wOTUHi76FIZ3YLL0NzmRy0TYxX+fToyhLqpk0EJosWltlK+25zS+mZB8FxZ8BEryaZlSnxL/ImrUyYwm/esG0Sp5X7esTg8ygC7y1Pu55xU510lHxRCpQ=="
   },
   "jar_pk": {
-    "ban": 10134,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-PK-v10134.jar",
-    "sha256": "cfeb7c329444eafcdfb02940f4b7380ac00eadfcfbd382fa1d48bd849190e55e",
-    "kichThuoc": 1286674,
-    "ghiChu": "Ban PK: auto click doi trang thanh skill lien tuc nhu bam phim 0",
-    "ngay": "2026-12-15 23:55",
-    "ky": "wA8hpf8mptTuDGb4nAuzA4mouh0pyz6KN0mx8r9svHXIiy05HLKlSzoskCys4hXF+7mnrUuqBu0ZUMIWN30nM/OlKLHqG6vXdwboC9sR9k9+FtuHhecw9IxryxbpVSI9jEb1uEkn70nZ043Tpjq1pRQo1+TVA8yVRl7eBF7t8dQHYBLGBixV1YwGQ8jXpjAGI2A24yn+rO17WURfsPnxE96o33Qvdy+KoI5boD709HogLW2Nc1lbBfcMbr3XStXxMsKU1BMgENCML213REH+HlmnDwjDNIhIml2s350rcAr/UgKxesWUBCbn0MgU+WpC83u+3R7HEuA2Dq7MT/s1UQ=="
+    "ban": 10139,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-PK-v10139.jar",
+    "sha256": "808d41dacc556d164bc9386a0c38c26febdff5e5abda039dcdc0c9b45b897f30",
+    "kichThuoc": 1286703,
+    "ghiChu": "Diem do sat canh o nhan vat; dong ho + % kinh nghiem ngay tren ten map",
+    "ngay": "2026-12-16 09:19",
+    "ky": "umXbMwYnYjckL2SV/Ruum1sEC0IFrQwwLjFdx3O18iG8sVcp1ayqxA8AELsaZ6pUK9un8CUwBy+0CW0bI+/ywzfelOU1hJhPkWJTIq2PLKVM2l5BmBcEVYku6JP8cHBuKoy0Kr2wP0vrOdt3UD6s5v8AlIls18FZdkgD0E+CHKW/17yeKyV6853dIGOpnKwmrkgFHXAUqXXD6R7CWf091AYSEhgdbF4Yx62BQSVDEKMyzmweRzAjTOD/V68nsuosWtJmLvcUiVATKLKH5A5kdLyE5xmdiLSI9Th6cdiNbxXjYjciQfxyO0aCTbI7tAljjL6JsSmmElT7fyLO1AUwlA=="
   },
   "jar_ditieu": {
     "ban": 1049,
