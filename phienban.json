@@ -1,12 +1,12 @@
 {
   "jar": {
-    "ban": 10143,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10143.jar",
-    "sha256": "6ebc47e5d59fb11dad11839294d50d8397db411d402eadd28b3d6dd415fd268b",
-    "kichThuoc": 1286713,
-    "ghiChu": "Shop dac biet ghi dung don vi tien luong / xu",
-    "ngay": "2026-12-16 10:36",
-    "ky": "CnyxOfjvRIKZEwd2OPYyPZUBJZZFyi6ybWqZKuLiTfwebajjZU8kHKGuzEdZZt3Jer0iLA6sLnk78n3M4j19Ap0Ukwxamy97kMjg4F7r2QmfAtPTaJtTpVLoVvgvDvlo9MMyOqSgmpAoCKm7Mi0huA5Ft4tUWqH60h/tNt2hTIHerX6qp2vqphOwxsGQvswQ5rxx92s85WhB7c9IB0UT+H3ufIQfWl1T5XDmR3aO4cSUR4nsk9bcNRs00St5zZA1nDGf83FKmeW6nCMyA0AtmsNWmSuKRZstmbMUYlFWw2PJzqzk8llh/t5cl51yapxkBy1aFqCxjfD+f46vOgwmxA=="
+    "ban": 10145,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10145.jar",
+    "sha256": "b5a86cc3e0bdc238ebc2bc007e09c6dd0f9fb37d31cd716ecb9ec0f401e9c62f",
+    "kichThuoc": 1286679,
+    "ghiChu": "Shop dac biet nhap so goi",
+    "ngay": "2026-12-16 11:21",
+    "ky": "B+XVftKQ9R+VneYUsYdgC43sbOKs/Hh/KNcxyPgsb+Ej0nNYIMHjaFu5KKq4/fhLcVZKoiSIEIbN5tvIFSxT4RnuOqY0pmEoMhScwcFyoDUZPDhz3WYLHPAlMHptNoMMkpYCSGB3iSfM1Yud7sw4ebvkm32FIDTY3PuBQdVQAs+5vvJCxUvSREC8sbRzi6qZIQMlltJ4JI6MRYV87GOZEZ9ENbAOxdINoH3dxMdPauFI0W0aRIj9LSsBGjbInvFTPK8XkNeUsMjLj4bBGvjddHnPngg/f5Ivh+zzsHRYqvnXAwOjg41Hoyllgqr+M7WjBklXca2w1W75Rp+pKb4q0Q=="
   },
   "android": {
     "ban": 1446,
@@ -27,13 +27,13 @@
     "ky": "GFFA+o/TSkO+PXUphiKhEWFjM2ptRdWWNApk1d7kIGeM74be5zQh7V0dz7w4KaS1lUX8C0lR1bieqXTnnPWHw2poQrtSWlHHmgRXiXaqOfm7u45scB+sa6Ry/g69tR0LHhBOH73JKqMrW+KIX/WUtw03949IPISc2OkgytNXe+tF6WU8py0Lhaq7EKfEjyn2+zWqquhp4NUIDpUZV/ekwOf+pvhnXFQ8S7WAN9sKV6zRv6ctfeFF95kgo1DprS4jGz7tA1i/pJUoJTpYGk6EQhVnHaLi1rJF39YMz0ohJEU5a5eKZ+6gwzZMpSyF/c3o8UnvvDkzlVOEt6+HkQq4Dw=="
   },
   "jar_chedo": {
-    "ban": 10143,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10143.jar",
-    "sha256": "6ebc47e5d59fb11dad11839294d50d8397db411d402eadd28b3d6dd415fd268b",
-    "kichThuoc": 1286713,
-    "ghiChu": "Shop dac biet ghi dung don vi tien luong / xu",
-    "ngay": "2026-12-16 10:36",
-    "ky": "vYS0dF0JBdULijcbIkFRKlVr5Q5C8sVd+XV9yMkiqs9+el0G9ZEnHAzPtmutJxfH0knjLU8T4jCsrAdZDJECnRiWu+u3CpwtdN5duls23+5e5Qcdf2PCs+cfBw3gWtQPbEQGL5d28giml2PTujNzw9R2lXK/lpsxaWBX/QWWf0n4zKmQzhbiE60CYB6nOkDQ0vb1sDfTwCta7Awa6J8z0/9Tbls+oWPJfxDuT9DJJ+kBL9MiHDpaB8JlVdUi4Qx8MtEK2mLHre2ndiFN0ZtiKU5guUDIPGo0FmJrzr83l+Kr1Ia/mRrJ8CmtDcglaSGbFvK+ZehhXeJk2w7CshnNdg=="
+    "ban": 10145,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10145.jar",
+    "sha256": "b5a86cc3e0bdc238ebc2bc007e09c6dd0f9fb37d31cd716ecb9ec0f401e9c62f",
+    "kichThuoc": 1286679,
+    "ghiChu": "Shop dac biet nhap so goi",
+    "ngay": "2026-12-16 11:21",
+    "ky": "OdBGkiLZZoIbYpIsBeeVJWKRUW8PsXo4P0YaEjo3UMVWHOH7GWkei9JTUxwN/4nsIyhAgud5RmwtZlM9rGAFPgqFHccwYrOAAJe//hv9iYKbdbHcn87yIPTiVbb2KZTurT20p0umvllgEB9f1W52YHALkA4C4z4f6iKBGX9BVkr4c38qdVkPV8/Q+ZwUf1q2JT/606DFtPVyZvqsFyKgvkbLWncw58HDoG5GhYyCjANc/cNBB7pB/imak+w3zozQekEJkEeK7er0zacBnjSu4P1WTy/FSlAO6/gpqpEWvrzPKfGXXXYUAsCp9w4ciIMpDNyCaHnuWYxyLgEfCQXlug=="
   },
   "jar_up": {
     "ban": 10143,
