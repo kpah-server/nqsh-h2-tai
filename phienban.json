@@ -144,13 +144,13 @@
     "ky": "pivHf9XRQPIsG3B/ktQthgsLSmS3YuuAnCw6bj4ykLFc1d0DyDRhRUo1wCwXVoZ5u0cfSuVnrmpvfuVMVQKuyhGjh5mO7qrg3FExf8wkukT39R+L2HwMnNj5MLJbJnMan1BerorknCtYdW3lAPlclhiXRTudRi081nJKPh5S+Rij4EQNbMWrnBi18FVdB+RhqXSIp8E6iZA2oAINRDOGuQrK+V8AQQuy7VKxgMnNaoFeycHBYVHsvIiQCNNy5jLzfbv+cR5kDY9tjv4NOJtbHbnpQ1r0dtjQmBqnJD1vBI2MWZI3CmVS5zJ+f2xYReSKXb2gQZHTlG9yL8BWssVL1g=="
   },
   "ios_up": {
-    "ban": 58,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-Up-58.ipa",
-    "sha256": "aaeca154f948fb713bfbdbb6ab8192dfe55d7d39348c0f096602e800bdcfdb66",
-    "kichThuoc": 20622670,
+    "ban": 60,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-Up-60.ipa",
+    "sha256": "ae4b08e750c84f14e4d0bb998c471e9afa5239c8d11552f7299224a43dd391cf",
+    "kichThuoc": 20622282,
     "ghiChu": "",
-    "ngay": "2026-12-15 23:13",
-    "ky": "rOj3/cL/ZsmkXTJRTfT68mzKPE1mHQZ5N1GQ4W4MEKKIw/X2vXsAfBtqr7EpupDbj88CgvPd8hqSsPYdzIM7rizpk31AVKoh+GADmpmPDVieE7Sc/QVvWFCgQnNOg4P4UgDodSsJYi9/MXdqvJKy078s4SQVc3c4Yyd5EU6rH/WAYs+0vnOXjNNb54OgUHEoCihRzGCmvVGa/GrHbGORn8Ybqgn4C6Hh/KhBTHS2wo8uTVKxcYmx13WaduX0zEU2U0reJN/fpLIuewJ/4GEjsK+Anbu4LPTUFm5w1BKAJzM8obJdAq3+BFbjVHJaQ8g4ieZS7eEXeZX/hVbdszQulw=="
+    "ngay": "2026-12-16 09:45",
+    "ky": "uoBJWyskIsOYrXMxeeO0sjjYr7JbnMqihHRue70apMdJAZgfnC+S5z1N3b6L5R3uWsPdc+42vKfbQfeGV5FoEAbqeQhjAmmEVLWDW3KtQ7bKtnkufZ6nGVMyseFI4HWoh9vCtuxk/+D/7CVzliLsY0hV8WsvFUuWz930HRLWBjq3pdpFES88/TqkEQPWWWnQJDzZTQh1egA/5Cy8Uoesy5bHsLEkK+hWrFZfYFPxyaSZa9EscS+NVcJTg+uUCHQXSlSpR1S/xKrd6XVEPXDv3gGpTkEVI57vKGwbe+mCi2o2oI2w/YNszAkOA6RbQ6EfBhW7MDgMfMblRUyUuuw5IQ=="
   },
   "ios_pk": {
     "ban": 59,
