@@ -63,13 +63,13 @@
     "ky": "p/rVZkXynG+DzG/6F+8XonZTy8Nw5iwFHvZR0/VzodVEOpzqUt/e6K7hETxCVX2bLooaf2VoJHLB2s725Fk7YMl5Y8XKfk5IczmIzMjcDGsYvdEtnClZsQdwddF1NAGZe88i4YDBtAgqyurGsCdOmQHFjUy8OnzrwgfH7Ts10k8Hi5u+G5sPFEqAHVGxJZA78PSMxtb9O+vDDIEHnd4JLWynU97A0r6jIk3AMo+WkCfTtrnNvzyIu2TQgYnbJzKo3a2akbx/vHE6zRrcwS85HdSwn0B+vOu4QWJn1II+CiiPjcNZvm+sQee/UgQ8XPnfAtUdm+xW63pVp9EV0JlbhQ=="
   },
   "android_chedo": {
-    "ban": 1521,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-1521.apk",
-    "sha256": "a939a01186a7a6900d3cb53a1fc853a26baad848834e4f92fd20c267ce8f347d",
-    "kichThuoc": 1446943,
-    "ghiChu": "Shop dac biet ghi dung don vi tien luong / xu",
-    "ngay": "2026-12-16 10:38",
-    "ky": "mJZK6+jRd9LwTnSvmT2iPrfJauXVy+U13RbuVxomxRI4IWSo+pcwGMIlHLU6r9qdtoKhgy1yiBM/HN9xoA65Kfk3VWYyHBmYgpNuCw5g2EYNsCmIOeBvdWhCPvqANJqkVLN1VjPS/0WDH7iaXCjw8OrfeSIzGdUitv/Tyxo3ExP+v3IwV3B/cZmJULgFeg7L+6y374J6hWmHPudYdmcE6M2EpUQ9KaRWkx40mBxOTJpIR8YuQRnNjoFfIksEQiGahrR6ReFjBOiE0g2+v7Nb07cd55u/n3fTu6id1A5IRS8M4/pL/jxW0aGp92250mousMBcshPWYomIt2hW3HitNg=="
+    "ban": 1522,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-1522.apk",
+    "sha256": "d0e622f1815e9bfd5284239d16a4ffcccd1aecd56246b7c700fa5edb8f06afb0",
+    "kichThuoc": 1446907,
+    "ghiChu": "Shop dac biet nhap so goi",
+    "ngay": "2026-12-16 11:22",
+    "ky": "cgO6gKcwk6vHKDhdEhxwzG9lAFCyuGFmeO1JJjORDHmASk5qRpdjw4F67QvHRpDCai3uu/D8X0sOBgLO90bhDgkWVM6LN11XLDy/ESLxtcFcJSYFvyLm7CqI6uxq5OvwbdLctCGPvj0y/x7yK7K1DdYPKtsnkWcjbX6xEYNbhK7i54SMTcNTDYHS5QsOOE8Gn+fvfNlCI/M7qnnLBcdxpXAMkXP/tlx3kDhhFNY8Gz/CFd6UPtWJDw621Wu5OgdBOX4J+RcXVI+btrCwkE1D2UvqTmo/TJIVTlYSmnrDkmYKob+/AeVKSCyPOGUXlH1kR05j6rsoaeuF4W+9oza0Ig=="
   },
   "android_up": {
     "ban": 1521,
