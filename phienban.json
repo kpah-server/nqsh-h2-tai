@@ -63,13 +63,13 @@
     "ky": "p/rVZkXynG+DzG/6F+8XonZTy8Nw5iwFHvZR0/VzodVEOpzqUt/e6K7hETxCVX2bLooaf2VoJHLB2s725Fk7YMl5Y8XKfk5IczmIzMjcDGsYvdEtnClZsQdwddF1NAGZe88i4YDBtAgqyurGsCdOmQHFjUy8OnzrwgfH7Ts10k8Hi5u+G5sPFEqAHVGxJZA78PSMxtb9O+vDDIEHnd4JLWynU97A0r6jIk3AMo+WkCfTtrnNvzyIu2TQgYnbJzKo3a2akbx/vHE6zRrcwS85HdSwn0B+vOu4QWJn1II+CiiPjcNZvm+sQee/UgQ8XPnfAtUdm+xW63pVp9EV0JlbhQ=="
   },
   "android_chedo": {
-    "ban": 1519,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-1519.apk",
-    "sha256": "a541afdeee93f0c89766c93efc41a1e779348e6c25a33ef444b5e9c7746bee31",
-    "kichThuoc": 1446951,
-    "ghiChu": "Diem do sat canh o nhan vat; dong ho + % kinh nghiem ngay tren ten map",
-    "ngay": "2026-12-16 09:19",
-    "ky": "ZMWqTsFqQJ9O5zsjwHeprNFUG20Ngk9t7zN1M2YciUuLBimocJGxHGpQ9wVeFFvr1Zo3vNq1R930LJjpgIjmQ8Y0T7gMhgE4h5dnUGoB4YJ5aAQFmkogdPr1Cl98h8snnskWzSE2RWGBrYCkZq0PwimnwCe4C/40gCKtxXM7W2/Z/VoCLCWpiAwXSDTn7kYv2HFxK8azTJ5WTPeRS+XWcGU1skQ5IQJMXkQbvoVaq/JC9lhE+gLk6+2AfbClXEPp5lhpAHzTv3odHtT6AGxZKYErSshaqm66nH0mZKSqeew3cfyRnrS+egv0XK4MTTm9O9rXU7VnILkkOoiBOsiFSg=="
+    "ban": 1520,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-1520.apk",
+    "sha256": "1a1be74d7fe9ba78c3f5d291a1064496487ddc6032aa46f0afb6b2f1b79809e6",
+    "kichThuoc": 1446939,
+    "ghiChu": "Tra lai dong dem gio ve x2 tren dong % kinh nghiem",
+    "ngay": "2026-12-16 10:09",
+    "ky": "kPDB43ZdOykMl7dLbfRz7Bq9/7NS8jQNQVU23JNLGgtldfKq1ELQLVoUxcLO+aLp1HIuDFKsNs/vPdKiJK5X7eGZrxYpPKvmqMWFXi2sS+Odw2vaSLbv3xXVAKqe7LUSk/TRLeZeekUz1mtfJZB87e78ceZ9dmTTE4JuHjjvilE/LFZCm9FEtZMQqXdtKJUKLIQ3WaG7Ic/EU3VbmzEh6gJ9hfKE00L0z98GMpfAN6a5UP8VPD9sBau18NROG1upuO2O6A1aNdJICo54kABRZHA+8RVKUb7Li3SjIiBINds8KzDK6VHN/XPr2rR77f4Dj+R4dKjkoSsgDOy+mcVhMw=="
   },
   "android_up": {
     "ban": 1519,
