@@ -68,12 +68,12 @@
       "category": "games",
       "versions": [
         {
-          "version": "60",
-          "buildVersion": "60",
-          "date": "2026-12-16T09:57:00Z",
+          "version": "61",
+          "buildVersion": "61",
+          "date": "2026-12-16T10:57:00Z",
           "localizedDescription": "",
-          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-PK-60.ipa",
-          "size": 20622285,
+          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-PK-61.ipa",
+          "size": 20621704,
           "minOSVersion": "15.0"
         }
       ],
