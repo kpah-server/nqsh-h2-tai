@@ -72,13 +72,13 @@
     "ky": "mJZK6+jRd9LwTnSvmT2iPrfJauXVy+U13RbuVxomxRI4IWSo+pcwGMIlHLU6r9qdtoKhgy1yiBM/HN9xoA65Kfk3VWYyHBmYgpNuCw5g2EYNsCmIOeBvdWhCPvqANJqkVLN1VjPS/0WDH7iaXCjw8OrfeSIzGdUitv/Tyxo3ExP+v3IwV3B/cZmJULgFeg7L+6y374J6hWmHPudYdmcE6M2EpUQ9KaRWkx40mBxOTJpIR8YuQRnNjoFfIksEQiGahrR6ReFjBOiE0g2+v7Nb07cd55u/n3fTu6id1A5IRS8M4/pL/jxW0aGp92250mousMBcshPWYomIt2hW3HitNg=="
   },
   "android_up": {
-    "ban": 1520,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-1520.apk",
-    "sha256": "6d6e99c368e7efbb52fcfdcb9045e770d97f5d57fb08bf6164dc4ffb7f52c849",
+    "ban": 1521,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-1521.apk",
+    "sha256": "075724e1337abef70e8eff4ddc5da4903b0dbba626e3ff05c5d953529deba17a",
     "kichThuoc": 1457999,
-    "ghiChu": "Tra lai dong dem gio ve x2 tren dong % kinh nghiem",
-    "ngay": "2026-12-16 10:10",
-    "ky": "JfVhM85CBeDLjljYZh2JU3ORKu6cgTpkYNMmSgeuQ0/WTlBdoRYOoBsHNrV3MN6mrwRqh3T3njwDSfGnjzj6X/SoqTajU5s3SI8Eg9OX0JfOd3ZefvcWFgC6CDtWPgCc7/xkSfgb2Q+OIdOL+uemXTdpVaKBVGUnsrNhz8UkVIPvFhTvODFz06ssm17/4/kWrlT6tJXY47mU2r4bGzZi5gIRS2F8Je/TjcNsEM7u2KEjGa5R5cR6KQYYWi6oaybuH0ZueZiuLxTkg7cXGNWw4oSteaE4Ppo/dnwWqhVwQCLxgiVBobtBogHoCrpKf40Y3y8lzWf77Ezj//eI7XyTiw=="
+    "ghiChu": "Shop dac biet ghi dung don vi tien luong / xu",
+    "ngay": "2026-12-16 10:38",
+    "ky": "e2kOKst+GhQhloaLM1j7dOOubyyppchHrABVSeNhXr+16rVexXc/TAL+AnPL67whgmjB4S7MujnPtwOGed+T4poRdiMNIwws+aOz9YzRm69j1v8YQapOd7VJiKZAApFDwtHzSpgwLC2ij/zPF90vL728Ea7opXiyqDhg3rBRhO15RfgbBvnsDw8Pc4vtqO7UOYpVNfOasE4UTbHbJFPVhq2i6wG0Ag/o3GbX2pESM0BJ9nTtL6ld6Sz/0JY/MHnoxn2f8Bgc7OHKhbsAMjwhTRDJXuPtXPk3SykZq9DmzJjOknlqCIvUf/fd9jDn02YvhtyvHYXEv1/REMhYWAaYOw=="
   },
   "android_pk": {
     "ban": 1520,
