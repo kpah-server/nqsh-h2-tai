@@ -1,12 +1,12 @@
 {
   "jar": {
-    "ban": 10134,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-PK-v10134.jar",
-    "sha256": "cfeb7c329444eafcdfb02940f4b7380ac00eadfcfbd382fa1d48bd849190e55e",
-    "kichThuoc": 1286674,
-    "ghiChu": "Ban PK: auto click doi trang thanh skill lien tuc nhu bam phim 0",
-    "ngay": "2026-12-15 23:55",
-    "ky": "W7WvISNADnb5CqPZxD1wcPK+XY7qOo3ERyU+KAtAytepD3bkuCExOfrVVG8I4KI+Qjnhi+36CoddGUcDW7mvnPHNwlsZLhHuIm68nsKDCO/bMHr0HNIvZQkt08hLTnvk20mHcVGwrRuNykyWGM5Bh0d5xX1N6gqQKakRRQ8ZnAw+dwLqbKS1nvfG+CyYShkUm35ltBTLtsUudR+PZPX/RAlZpCxt4RGvSr84jr5n+KO/2inAtJ8ZSFXy5CC4YvY8QRSkvrN4eqzBS7R7aBgJQ+ikAhBGSnzZm2V5NjWaySqa4EBWYbaLjj1Qrb0JXiyUqjE/ga0QsU/lPwnI94keqg=="
+    "ban": 10137,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10137.jar",
+    "sha256": "215d0a3ac2f7d3fe066cbb423421f8ab0c31a46d3c7e3dc9480a10b8f2694730",
+    "kichThuoc": 1286677,
+    "ghiChu": "Diem do sat canh o nhan vat; dong ho + % kinh nghiem xuong goc trai duoi",
+    "ngay": "2026-12-16 09:16",
+    "ky": "56CrIg/hVgdZgnrFiePWAdopaDyNIdC2+4P8pTlRhfUR3yPoqB/8bOMnsFrhgzacUR76zQ1FonZFPfD4LDNreMHifLP9xgFBNsVkgI8nQy/QMaBHlaZ9owNK4auCgMTA9E9Q5gKFQ0oI2vFM3zN5QuNUfAlFXrL6k9DgeEtUa4uFD2IrcEN2H8TfaZMk2AcQgnrT/qy0ew6hsKMCl++vo/s8WBI6HEYU1LCwM/zziDwk3dTfCplEEhubkZzKDfzfGc7F2apYHEU9ecSMuFEET1uCk0BLwnYk6WZ8CR1cW8EnZEEipTuatOj8C4+XL5LdlLD3Na6KwnOrAUH92lTP3A=="
   },
   "android": {
     "ban": 1446,
@@ -27,13 +27,13 @@
     "ky": "GFFA+o/TSkO+PXUphiKhEWFjM2ptRdWWNApk1d7kIGeM74be5zQh7V0dz7w4KaS1lUX8C0lR1bieqXTnnPWHw2poQrtSWlHHmgRXiXaqOfm7u45scB+sa6Ry/g69tR0LHhBOH73JKqMrW+KIX/WUtw03949IPISc2OkgytNXe+tF6WU8py0Lhaq7EKfEjyn2+zWqquhp4NUIDpUZV/ekwOf+pvhnXFQ8S7WAN9sKV6zRv6ctfeFF95kgo1DprS4jGz7tA1i/pJUoJTpYGk6EQhVnHaLi1rJF39YMz0ohJEU5a5eKZ+6gwzZMpSyF/c3o8UnvvDkzlVOEt6+HkQq4Dw=="
   },
   "jar_chedo": {
-    "ban": 10132,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10132.jar",
-    "sha256": "2bebc1dcdd2455f679526bb085826af2ef0b6550e3a417304ea1e86da0da2181",
-    "kichThuoc": 1286628,
-    "ghiChu": "Bang thong tin: ten, HP, MP, ruong, thu ma, thu vat, do dang mac (dong an); luong / LK / xu xuong duoi o skill",
-    "ngay": "2026-12-15 22:45",
-    "ky": "JmEep19h7fAizhouaI8WgISTSH4fHdPFVcB6DFSNWVoHw0yLI7pYFiz+iZXPqI1frbz1Fx7s7+jK0M8rT4+ziXmQdRYQ3QkrEb7wrcZuVY0Sqz4hsw/bRn32jEeGZTVdt9mBgi1ND6skgPW9ALyF0PC+65z1Je5c00edvCjh4GDr50npX5okKma3Osu2ORneJfWfZd0e0Nof0UoUXqkjMloEz2A62iQAqJg3+ka7pLzdjKXf7ejVQwcmmnlNbBzAbwA2x+v3U1fRLUZRt3oRdObuxxK+7mr2PhgnoXgYbhBsH4zNeGDv/BqKAYFnwlbqhg30jUoL+ybFJWxnwX8mlA=="
+    "ban": 10137,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10137.jar",
+    "sha256": "215d0a3ac2f7d3fe066cbb423421f8ab0c31a46d3c7e3dc9480a10b8f2694730",
+    "kichThuoc": 1286677,
+    "ghiChu": "Diem do sat canh o nhan vat; dong ho + % kinh nghiem xuong goc trai duoi",
+    "ngay": "2026-12-16 09:16",
+    "ky": "kg3kqoBxm52f2QYyMisXg17ynobwpQc+UilKI85KU+tPge/vlhMCwGmVgzuLvq+xM3SBB8CkZO+TUYnVS2EQmhR0vo0BPQT6XFS4TYtsbnFdBk2RDmyG0PHxbIWZT3HWw78gUOtWnfl+q8YczFNlz/WSeOFmxwitOeJj3H02Xjjk3BM6To50E1YvwDFRjWfATZfrx/5zRU4vX/DIpfgCX2ExJRfG8bDlHfLfOHuqz1FjYbyqZmJuWln/Qjta+Gt4HzUdt1xdgdrj2VEobaD8gcFelMj6yVhnNv94XIQdznf+rdL6rDt+6LyNOw/i3PH+6X1Q8un9WaB7cDsFUdDL1g=="
   },
   "jar_up": {
     "ban": 10132,
