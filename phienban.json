@@ -1,12 +1,12 @@
 {
   "jar": {
-    "ban": 10139,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10139.jar",
-    "sha256": "71c3f273dc9636c432a80dd723210f31a9aaea27e8abc2d14024ffc3383a3e7f",
-    "kichThuoc": 1286706,
-    "ghiChu": "Diem do sat canh o nhan vat; dong ho + % kinh nghiem ngay tren ten map",
-    "ngay": "2026-12-16 09:18",
-    "ky": "Y/aewGdKO/ZXt6oRl0IWDBNLqRTSdQ3FXYlGLDS25kew+XfDDlgLg9CquKc0Ses2nnYNmbHvnGPZuT27BBhvkIa9Ic5uPeRx4S68I9j6vJHjHe1SNXgq3Gs7E81WJ5TrjTEQp1ABAqHHofUd54qeOxXlh3/45GaTEnUa+GfVi6ong9sGYpN0OWy9Yi3LcnMUNNAPOvC7nS0v+fv/9JtmOVRLtZLrCV8MFo1qrVHm+kFPk3yjh21DqmVGVPUZ90PeQ+RG+YfJvvpliirVDBxYT15BYuDk9krbqciZTKpuhS2GRn/cuzvEJGT9cpYmlXrlugayUe7yw2Ow1LsbA7xmHg=="
+    "ban": 10141,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10141.jar",
+    "sha256": "317a9fda4299f5d9b045753f711ae45158fee9b03c127cb384165789cdacce93",
+    "kichThuoc": 1286712,
+    "ghiChu": "Tra lai dong dem gio ve x2 tren dong % kinh nghiem",
+    "ngay": "2026-12-16 10:08",
+    "ky": "JUC48nAOVodhBQP1Mpg7DmKwOSGGsQNB64rDn3d3MhJ2YnNkCpilU73VP2Ro7OFqRz0oP0rf1EQPqxyE18V8C1YzR0cc1e8Ufxt+hG2Guc5kXixpbTPDBk7CtFliAk3Br9bQtLHWtJcUUuycsjyNltnxoYulNlFteIERIvGAr8QgQawN4Tw7dQls9Llk/nlyi/GXjS5WREwIkY74wZqrA86ZMb1hs2br6Ye+lU8rqum5YZpp3InXutrpSv2cUlScmoW979kF6XLPXqLJm7AXo2g3Kogntbji1hrgKYFGj/OucpmfwQARnpN0oZ/h7FX+tQixjhdLBlhPV10HQkc//w=="
   },
   "android": {
     "ban": 1446,
@@ -27,13 +27,13 @@
     "ky": "GFFA+o/TSkO+PXUphiKhEWFjM2ptRdWWNApk1d7kIGeM74be5zQh7V0dz7w4KaS1lUX8C0lR1bieqXTnnPWHw2poQrtSWlHHmgRXiXaqOfm7u45scB+sa6Ry/g69tR0LHhBOH73JKqMrW+KIX/WUtw03949IPISc2OkgytNXe+tF6WU8py0Lhaq7EKfEjyn2+zWqquhp4NUIDpUZV/ekwOf+pvhnXFQ8S7WAN9sKV6zRv6ctfeFF95kgo1DprS4jGz7tA1i/pJUoJTpYGk6EQhVnHaLi1rJF39YMz0ohJEU5a5eKZ+6gwzZMpSyF/c3o8UnvvDkzlVOEt6+HkQq4Dw=="
   },
   "jar_chedo": {
-    "ban": 10139,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10139.jar",
-    "sha256": "71c3f273dc9636c432a80dd723210f31a9aaea27e8abc2d14024ffc3383a3e7f",
-    "kichThuoc": 1286706,
-    "ghiChu": "Diem do sat canh o nhan vat; dong ho + % kinh nghiem ngay tren ten map",
-    "ngay": "2026-12-16 09:18",
-    "ky": "yyHJY07k83JXeK/8ecXrm37RG5juYEUQ7+oHoGE9E9+8ogR9DTca5ukqGeyxFUe86MOzA4otHQ91dDMYWQ7+ExC8xBtInaAcpnfaeUKf7co/Wvef9FL2ddUBx95AvAEtf/O+KwjDVrRMqhhoR9bMMuqmZawmuQvV3AO0x9+biOsKlNQXD/cZldRp7+6Jg/TGQLKwQCzhoiRmjroNVic9c18CdeUYX21RoHo2fnm2v96foXEMl9J6T/f3no/PeHEvPSFmH+AdgKiSuqD+lWLfqJGmWcDYpUB2yxMb8pKNPFV7eNOgUrEzUWfGPHvQ4YF6LtFuCm3lHxS8O+Pe062yAw=="
+    "ban": 10141,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10141.jar",
+    "sha256": "317a9fda4299f5d9b045753f711ae45158fee9b03c127cb384165789cdacce93",
+    "kichThuoc": 1286712,
+    "ghiChu": "Tra lai dong dem gio ve x2 tren dong % kinh nghiem",
+    "ngay": "2026-12-16 10:08",
+    "ky": "og8ybc8snYs5fzV7vhUjeo6V2e4qekDj1mEBqXvkzTVwUx7bW4b7w804JLdyqKgCoRRdktyvpLWIqTd5xjijQeUhWWJGiqoI+OWpfQw8PU977QfN2YLoE9bpIDm0lIarykb/IEDQPMxNTB/yuyPNl4GVcURkn58kPUAakpzF8HQfdERRl2wz20NiC0lW7lqMHpz5RH6CS7Y3R7QjMQr1KtjRiNgB+0W3lNROxeantSkTUuON21YS49R2kLoPIiIWs7rCBsJ6EM9PfVhSKFDcreYE+cpsa/Gn+l9cSRebc4vRs4/+LzwPFkzBgP2SJgWDULUGpeR12l7gVO31MJjftw=="
   },
   "jar_up": {
     "ban": 10139,
