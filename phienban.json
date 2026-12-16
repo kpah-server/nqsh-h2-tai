@@ -81,13 +81,13 @@
     "ky": "VWtaKooVtvBZDCMGbpz2coOckS5m64SC0ZD/uheONy0xGDtVjOLVYEX1qYfkiMAK10w310Nkke4OqsCX3IFq5wWUV7GWAKeTum+Q1egGC5HlpoEKy4AWDdh8Kea67SaYy9Pwf+yiZx/YV8DWtb+oFLY4O2ob73CVMmR8cH/2uPFhw9XXmanUXKE2IFdq8hHJCed6l2pnggL9G+xIWnJ50Ri5+PEn/4Dphc7Zs6EvtduxswdsggRu0CyjFiTZO+xNHBGHLESnmEpk6/2Fth3e4C+o2KJr23POJ7iEZa+hKyptIcN/eBoGAnsYR1sRPXxkrY11oDrMLd3yGFLENMKBBw=="
   },
   "android_pk": {
-    "ban": 1518,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-PK-1518.apk",
-    "sha256": "1782d87613fca27b4b325884a0f27b379185dc5e03e64669f494b57c290b277e",
-    "kichThuoc": 1463559,
-    "ghiChu": "Ban PK: auto click doi trang thanh skill lien tuc nhu bam phim 0",
-    "ngay": "2026-12-15 23:56",
-    "ky": "EtW+y1PSkQUza7ZORBqT9ymagHW8tdP4uydi8V//jz6MP+gaGSr1TIXdmH3GYNHTjHxe6yOvpIDzXQgaLoBk+L6DExA1A+yvaarCkaCY8IXSl+LIUvdCKl5t2ALW0gUUbbMzxx2obx+aY6XXs6Djo7C5jgMgUhguiOisQD07MkxtKy6LwcKkef5XaUPyABdMjZOH6BmyqNmnK4zbEaqYh8MFfAKzY9QJHt6Qy4E5oH5A6vqRVV1RqcF+kH/ipyosgJ+W8ObTYgLR2s9wfN4pLvXAna7zzgjgMHQLzZSFS0i8q9DOq5Ou7glg15YjSF/kwnS7o6A8jvbGsyeVATAM3g=="
+    "ban": 1519,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-PK-1519.apk",
+    "sha256": "85ede6bfbbbf4688a420530a7b04956b3cdb89ba39d8902fdd7716b050f44a64",
+    "kichThuoc": 1463639,
+    "ghiChu": "Diem do sat canh o nhan vat; dong ho + % kinh nghiem ngay tren ten map",
+    "ngay": "2026-12-16 09:20",
+    "ky": "hsyRo638wqfvwmPljKTpaSGb6PYr1WFNCNysJSQlEl85gd84HFtgaBQ/uMsRQA9XrTgagiU5FISkOWZ2WHdgo88QB2NpvWdbbKOBAmmwwqtgVQzYlvGY2RwBbPGHg4VCqIGhjnYSV8eiYw7cJxwRbeXwm12jaBbDN8VqzIQiioiBYh+4s1UPLhj+5taWf6Brwgmf0VRxzTKCnmLhIE2lZ5qkY3ULpLpI/hCcUQB6VgkX8hh5E6LUwR5z2kD/l95E9KVizIqm2OqCDe8BGsnVLbgiDi8YoUiYWMYeLkXokMJklK0E7yU46BIiHU1IgBDilWrau3p5RJIuZP1Hza133A=="
   },
   "android_ditieu": {
     "ban": 1467,
