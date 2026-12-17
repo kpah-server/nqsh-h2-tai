@@ -1,21 +1,21 @@
 {
   "jar_chedo": {
-    "ban": 2,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v2.jar",
-    "sha256": "5451405cce8eea3ee53ccd998ebce8e5585d728606444ba9032bc8414f2ae2e5",
-    "kichThuoc": 1286735,
-    "ghiChu": "Bang Auto up dang danh sach doc 8 dong",
-    "ngay": "2026-12-17 21:32",
-    "ky": "pf0psnj8QM/IePd45pxeBAHdrMgkU4is8c5l96ey/OTVzXGyCN2k0nfI0MTFAkLR1BVQMMlPYowHyT4NsWx4umxgmgeoBRSwzbrcZ+zNtfU5Q4LijMFLhYUwfcOWU8Oj7gANNTvGtNHzPbBJy5HmUpMDWiNFUga94q81WoT9Tyb0ZMS9nC7yx8oSpPYhtHMbZ9vOp1bPVaqeENtoAZYEnf3zp+TAKvlff1nPtqCLQSdyau7ZM5g8cQt1f1xfL6qFXQQMIkLl8v3tGm7+xn/meBz5PRR+tvTKAlJK2rU1K9CVN77W+ngsGYHgNax2PLMs5s6JTOb2FNVyiunTXkQM1A=="
+    "ban": 3,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v3.jar",
+    "sha256": "4200e51027ea9a96a1cccefd6d649a1a001020ac375e08ef6be7c334d262a17d",
+    "kichThuoc": 1286701,
+    "ghiChu": "Tam danh 155 khi auto; trinh cai dung bieu tuong game",
+    "ngay": "2026-12-17 22:31",
+    "ky": "W7AckH0Q+Y8Zlv/xNRZjq0DgzLgxQTGGG1j+k8Bje85h7V6Pbe7zaponN1uo9GGXYXKyk0ADA+ERVQdI5eqN+Snrwm33UuvI0OL5+tsbdmq3x1DWyTQiK4WwHg8VoBL/o/SOKqFoRXFK3Mfsc5rVETy4CRxlDihBFBaeTg7TKAGZFF+s+KJFZRiwD4PtbymZSY+Jcp9f9zYnejTR7u7yBMWS0vWcT93dNuFWddefZlCbNbMrKL7THcueO45ixWoFRYfqHmufGBd6AwQcz3dENY4dprupImkXg6VHZmwu9BUCvagp8xovTuF1RWstTmwbR5UtO02ViQlGgBFqQlflzg=="
   },
   "jar": {
-    "ban": 2,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v2.jar",
-    "sha256": "5451405cce8eea3ee53ccd998ebce8e5585d728606444ba9032bc8414f2ae2e5",
-    "kichThuoc": 1286735,
-    "ghiChu": "Bang Auto up dang danh sach doc 8 dong",
-    "ngay": "2026-12-17 21:32",
-    "ky": "r/H5g4ww60YeY6Qko1i6Rvq3iCKdbcMUnU9wp0ML92jymNcY01gQmcwre1WNf8I2XsXKSiQOjiGolsdlkc9+QVIK0M6WtWnOfXgGy0oROBc+kwX/T0qXPs9kMZNNxO41SBG3OqEa7ajOOaVO2oNBYjE00yOJ77RywCCrUfUY/yE0ZlyUbdAUd3BWXMgLxkitjnp2HdK/QUNDZxSM+32yMPyi+tJywqrQtCqR606J39Ew8tc32fU3veAXZehfXk0NOBCbXqHFZ8hFTeGMqhZOXdDdCPsf9qDGcZ4MXu+vCgQbKG7XhzfjcWAVu4omoIGVn5rED/YTzfCCFe7jO8ZN2g=="
+    "ban": 3,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v3.jar",
+    "sha256": "4200e51027ea9a96a1cccefd6d649a1a001020ac375e08ef6be7c334d262a17d",
+    "kichThuoc": 1286701,
+    "ghiChu": "Tam danh 155 khi auto; trinh cai dung bieu tuong game",
+    "ngay": "2026-12-17 22:31",
+    "ky": "HSVBNdaC3vuwfpi6JEGTLdMF6251S5zhDyp+0E1rLo/Lfp75HZ6HPxPDISAmGTbUughubOtvMaShWxlWuguXDiqDeMwK+fiUSO2cphRLC1UtGhwEaYsMYu/ZzqN21mCQKXmbY0Y3ltcxs8VxS7P0WKzZ92FnFku6ncC/hFlZctYnB6zm05rWzy3B2oZB/Sa6/Qq4nSStfY64JBOgOrGP/w2AAfbYiwTKA5hErVot9z/0ztenVjVVTZUZ3VqlMAvykPp5j4W6qv3V/Kqwmwdy4TecnDg46RUBLBzaINQL9jSwDWDi2X2Yupv5u9DSJz5b5yjmqdkUrDGSR1B3X5Cytw=="
   },
   "jar_up": {
     "ban": 2,
