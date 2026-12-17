@@ -108,12 +108,12 @@
     "ky": "wftfC6Rh9ya0rhKpFaXrhR/y9OF+7SKE3C+45o8gV4R1jjk5URxswTbTAhqI1yAeikIV4I7nCZPJZDVhEWXoQ19Rg5hCoAnCyaGKZpLmQaw5nLHTHJJff/YNLsxtmB7zr6egMjXkC3fW2u2CKlbbDKFUHm0nsGdNFctYn+qCx5IyV/oLA6LMUAW3AqQr6M608pEuDPgG1crPPEk4TeFnmEGrl6WKELq217bu6bvtNv3KA4hcAeOjRpJqQ7/BpAhLkT+nHBga/kEf5PQhe1+Sm8BRRh0eECpzuEIktn5SDGy+3dltH0dSMG+EPrzO7fexGHgCUhrVmBqGWcWJ5p6pxw=="
   },
   "ios_pk": {
-    "ban": 1,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-PK-1.ipa",
-    "sha256": "31ecb76f99c1a14233f0bd31d418cc00ac2328ff44cfe3d3262d6fc85cb320fa",
-    "kichThuoc": 20623106,
-    "ghiChu": "Dem lai so ban tu 1",
-    "ngay": "2026-12-17 21:30",
-    "ky": "ZEbcioFLJf1EK8LnUiCMIAYKGT+nRHK8ALj+tQGpVhds17cm7m1RYzFhFiUA7urZyN/ahNsCVR2zv+aT3H8mFz31OKYYW3Z6g+Z7K564aZbjES/I/4ZhIIg9I90mFUgnUX7Ma/mWbx+F6VRoRnWL2w5dPXT8U350PV1+vLUKgaBLzdnbOlBqUM3HGpGPpFi4wCbW/TuunGmJf/a1UiS2Souuh5LZNtHxb61ZzxznPGX7V7B90oi4rxh1tvaNfLRHbGvTb3vEQdUsL3DSHWI1S0vkpY0vvaXrpkUNIPe8ATb27dv2zPG2b+IEgSe4/QMEdELTBHQqc/ALxltp3EY2Qw=="
+    "ban": 3,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-PK-3.ipa",
+    "sha256": "4ce7acc8c676e330e7cc5f04c19d05d45fb9ff4b94a51f552292d4f2d5aa4fce",
+    "kichThuoc": 20621517,
+    "ghiChu": "Tam danh 155 khi auto; trinh cai dung bieu tuong game",
+    "ngay": "2026-12-17 23:54",
+    "ky": "mza08dRxZuMbxo7iT7lrE1VUqapAt2dVmzttaQpjcsoLVjOYnvpgxmU2G5i/3msOsMntekdZtWFYchNRel7b6P3gc4HbR+kNIzU4cVDrlWTDU7jhW2WSCuXm7MEnQjGMuu+CzuKmnJKGgK3J8MdR1crVYdL+zAynbxsBTSmBX84azYzn5UposublDqCTWIMOqgkLWgyoaT75sq7Ti4RnNmFdEnWwXYsFE1Xg3qiN8yzFBOH3HH9/2F51JeX32VcfDEaR6iqMA8+WpqbyR4c5oSM6x5oa9JzJBbZI+pboMse5WX0AFQBC+Ov8WXiCQQMQXFNhvNfufvrLtTPCUr9ogA=="
   }
 }
