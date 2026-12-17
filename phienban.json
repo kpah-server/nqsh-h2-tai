@@ -45,13 +45,13 @@
     "ky": "pi5YTERREE9M1+vmJ3NzXQipdWJiVJbOLZ+gJdULDJAG7qQvwhiomG5LEhalkKuXO4Fp40C5hExbLpK+qfXEWuzYc5fF7jHrfuMC3L5fIdtWIX4KKV8pRtDv07jT73wfUqKyIFmIPxTYX7tQkDRes5eSPSjtz/9/Zh4GLAlTIu4f6/fNWPh72YudjESlknthrcDG0RDTm5eAaFcgDrVzqSHyRwWc6xLP974X1Tz15eGvF5SxB4iyPg/XSSkdwQYG2H1SoxQU1j1f5OiqmBzZvZTgggzqe6ue0HcbsEGPCgzYHtLoeYn7H+8zwZJOzv9SEXXtNQRSQwTVc+iqKIGThQ=="
   },
   "android_up": {
-    "ban": 2,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-2.apk",
-    "sha256": "80f5b70cecf6117375dbfc365d78cae7ccae02847913ba9359bbf3236d838850",
-    "kichThuoc": 1458159,
-    "ghiChu": "Bang Auto up dang danh sach doc 8 dong",
-    "ngay": "2026-12-17 21:34",
-    "ky": "KSvi9G0CceqWo4EZ/J4nezPMnjpoQmt1IOAmd6QivBgksm3d8Snrg19CJZYIZQXpKgZRBZ4n1y0xAGNr7e2SJ2KoN7MTOJ8mJeA0Ob04PoNwoa1OuxOcsv//SySVDs7p+92djwyH0nAiWkdvlebgH0Dqqh4j20GZvRGLOxMZhaX2EFrb1kvaerLngiGRrDUOQ8l7BsqscvF5TCnycIUxQAT2bmetAogft/62vzZkWsTbkOm3o53T3NHNwWq5qDgetBOL0LBHBO56bT52jmhDWZR3CVWnHwYYCBQYFBQKd4N14Rgn73ToawN/vlorrLJ4BuUw2JxETxHrdfrRK25frQ=="
+    "ban": 3,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-3.apk",
+    "sha256": "c699bbecff3c655c0c5254ad42b889f81408ecc451c7613961c65a9025e39f16",
+    "kichThuoc": 1458171,
+    "ghiChu": "Tam danh 155 khi auto; trinh cai dung bieu tuong game",
+    "ngay": "2026-12-17 22:33",
+    "ky": "fV5UfnxWhJWaf3I3wwq0LDzrMF+xBwsLD9vl7+9a81trJ10lEVClfr/PewlcuRij+z8imL9veOFGWsdMgwPEtScpnCu5PXDSYANgE6ic7VX82W1Oky8nHNivARLRk9s/vhKCMlOD8gn0hdjosT68on4TrjowT7rUJD62Ht3NnYWNByUDP05+7BAE8ziSPXr+pwvlwGyF/c9Vw2c7JT+pAblkjkDab0JchJWL9841T4qgRkyDU87h00XNZnf39EW0UQnE3WLK20kLh00gdrA2i8VtoXow1chUUnRZvmyNPewMTmHb4nNPForn34cSrrl++gEVUqPujyPvHpvq3Byj/g=="
   },
   "android_pk": {
     "ban": 2,
