@@ -72,13 +72,13 @@
     "ky": "Ywz+gw9uSYDMZb4JO/RsWv/4Cj6UomfA8VZf9QTJtyBOSNAa6zF9PK/8uf3NQ5A973v0DDWAFDhMltCPYlvy/YD15ck/i8rZLEkljO+4G/t8urcjmHKyco8Vp9H5WCT6PN3IP+UQqxMH2IOuC5KtYO2mfjCppQb/NuQy85BcUCXmzlKlqkug98oYsvw1NMFFqpheEZSrcFDzBIOfR8vi067FBKXuYxkqD+V066wCSD8Vr+jOHDWaGqm/4JBwsLrP0fyMN6/HOT1B8WndbWOfWmQiftfJXIsGxBHPxhKken4Zx5IOOWn2WXBDaNJ5n/n+T+Dx0MYtzaj/jKzmV0Xq+g=="
   },
   "pc_up": {
-    "ban": 1,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-Up-PC-1.zip",
-    "sha256": "7cdbf5b22fa61fe0dec9b0e6e425680678ace5a52abc21cdf7a6c0b000b68e1a",
-    "kichThuoc": 37654366,
-    "ghiChu": "Dem lai so ban tu 1",
-    "ngay": "2026-12-17 21:07",
-    "ky": "4zU0+eKlb5zNw1fBWZMRYj6vxmkrTs68Ne5T9hQ7xo9RP15VqkTWyuyeMLkkHYC0IkgKrfbHD6HYLPie2QwWgyzuIM6ApXyDoObZ/kfEGO0rwQM9YtoZ9mqkptU8R4XwGzV3+fd8ipiuf9xzcE851W1bAvzjVWtcDf6kihrwN1Z0+lXQ44w2YTTNaK6zl5YjMj8vGTqJ8hZKsw5sM6VwlWioJ9QfU5XimQNqbi2mu5QOe9JPsEN7MGAUoiXSqyGw1B/QUuCXQcghSPGPO86APPNVkLyWFX0ki8XmqM78cxa2S5TblG+SXEhDv2BTmdhUKTeTEsoBHZ738C64AOCEYA=="
+    "ban": 2,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-Up-PC-2.zip",
+    "sha256": "389eaad90462f89fa4d3ff15174ca0ed6bdfec1d95e0b98933b9b0280905ec28",
+    "kichThuoc": 37654276,
+    "ghiChu": "Bang Auto up dang danh sach doc 8 dong",
+    "ngay": "2026-12-17 21:37",
+    "ky": "UhvVbL3Y8XyTUtzZV5lJY8bAQUTg6FZ0YwlFSXneNnsUcWxOxohw1/K9bgqdJojMzZl5mUu53YsrosZPCA94JMbaef0oP9RQ5hKOP00Ud8pjvuKXxAfBhO4J5I+adnpKkGsuHYK1gAj2wnQOlgp6udnAAl4FhT4KLNxsBTXNp0tOvuWZ/eAKEh5oUjqj0RK4JuPojIqP/b4BqZcjbVfNVZGVKbijLBRk87qgcCeLYxUQJJGR0VVLrxkOENyBeUKn6783hE6sZvsgS6c05OoZJapgFYICjR2yZrRQGuRquvTfmEwI7T6/IHUdT/Ntlg2XuZTba+XWx1yZl03ZTQIOew=="
   },
   "pc_pk": {
     "ban": 1,
