@@ -18,12 +18,12 @@
       "category": "games",
       "versions": [
         {
-          "version": "1",
-          "buildVersion": "1",
-          "date": "2026-12-17T21:15:00Z",
-          "localizedDescription": "Dem lai so ban tu 1",
-          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-CheDo-1.ipa",
-          "size": 20623145,
+          "version": "2",
+          "buildVersion": "2",
+          "date": "2026-12-17T21:49:00Z",
+          "localizedDescription": "Bang Auto up dang danh sach doc 8 dong",
+          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-CheDo-2.ipa",
+          "size": 20624073,
           "minOSVersion": "15.0"
         }
       ],
