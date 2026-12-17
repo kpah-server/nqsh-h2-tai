@@ -43,12 +43,12 @@
       "category": "games",
       "versions": [
         {
-          "version": "1",
-          "buildVersion": "1",
-          "date": "2026-12-17T21:21:00Z",
-          "localizedDescription": "Dem lai so ban tu 1",
-          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-Up-1.ipa",
-          "size": 20623107,
+          "version": "3",
+          "buildVersion": "3",
+          "date": "2026-12-17T23:48:00Z",
+          "localizedDescription": "Tam danh 155 khi auto; trinh cai dung bieu tuong game",
+          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-Up-3.ipa",
+          "size": 20621516,
           "minOSVersion": "15.0"
         }
       ],
