@@ -1,12 +1,12 @@
 {
   "jar": {
-    "ban": 10145,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10145.jar",
-    "sha256": "b5a86cc3e0bdc238ebc2bc007e09c6dd0f9fb37d31cd716ecb9ec0f401e9c62f",
-    "kichThuoc": 1286679,
-    "ghiChu": "Shop dac biet nhap so goi",
-    "ngay": "2026-12-16 11:21",
-    "ky": "B+XVftKQ9R+VneYUsYdgC43sbOKs/Hh/KNcxyPgsb+Ej0nNYIMHjaFu5KKq4/fhLcVZKoiSIEIbN5tvIFSxT4RnuOqY0pmEoMhScwcFyoDUZPDhz3WYLHPAlMHptNoMMkpYCSGB3iSfM1Yud7sw4ebvkm32FIDTY3PuBQdVQAs+5vvJCxUvSREC8sbRzi6qZIQMlltJ4JI6MRYV87GOZEZ9ENbAOxdINoH3dxMdPauFI0W0aRIj9LSsBGjbInvFTPK8XkNeUsMjLj4bBGvjddHnPngg/f5Ivh+zzsHRYqvnXAwOjg41Hoyllgqr+M7WjBklXca2w1W75Rp+pKb4q0Q=="
+    "ban": 10148,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v10148.jar",
+    "sha256": "78a5dd01edaa35490601b80fbf95a930a26a4fd99083646685af836da2b05520",
+    "kichThuoc": 1286911,
+    "ghiChu": "Auto up di chuyen ne cong map: khong di sat / cat goc qua cong, khong nhat do nam sat cong",
+    "ngay": "2026-12-17 20:47",
+    "ky": "SJSTys5O0t99rSqx1y8R61f3LkQIpOcZv4itdgdBy6XgRdf0XZ0yvjEEfU/O3eV9OrAcAhIravbCTA1jTxl6z7JwmBssFJ16TNCW12tObCq7dWd7ZKmWxFKKrWO/aGnPpp9OjujV2klWBAqYKSkw8ndYstPtCTA6ZQX+95Vt7dxR3J8th9NfvUR28K6J0S0YHlJjmGezQhEbNWjjakGYGkaVQSdq8ujCN2s0WABxUvwZ7ic7I0+g5e0avwR3YL2L5+mBMt3jUf9+hQJNAFNPLRZnIRXPrYEtWa7YFnWrqSCE2/izxAx4M74lye7Cb03nvpHRqJHP02D02mmPVRsD6g=="
   },
   "android": {
     "ban": 1446,
@@ -36,13 +36,13 @@
     "ky": "OdBGkiLZZoIbYpIsBeeVJWKRUW8PsXo4P0YaEjo3UMVWHOH7GWkei9JTUxwN/4nsIyhAgud5RmwtZlM9rGAFPgqFHccwYrOAAJe//hv9iYKbdbHcn87yIPTiVbb2KZTurT20p0umvllgEB9f1W52YHALkA4C4z4f6iKBGX9BVkr4c38qdVkPV8/Q+ZwUf1q2JT/606DFtPVyZvqsFyKgvkbLWncw58HDoG5GhYyCjANc/cNBB7pB/imak+w3zozQekEJkEeK7er0zacBnjSu4P1WTy/FSlAO6/gpqpEWvrzPKfGXXXYUAsCp9w4ciIMpDNyCaHnuWYxyLgEfCQXlug=="
   },
   "jar_up": {
-    "ban": 10145,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v10145.jar",
-    "sha256": "c2fcd92e9887b50ad0bd0dde9eb87709689391975660efe80996a87edaead98f",
-    "kichThuoc": 1286678,
-    "ghiChu": "Shop dac biet nhap so goi",
-    "ngay": "2026-12-16 11:21",
-    "ky": "FAQJaHlDokcgezyUERAH9c6UtmKu4ACWlbXLeWIeGHHhDhwwKzni+51QEeMOd89xlcXwBG3wqsvy2XFjjJbjTbPiRCQs1j46ZFRjZ7e5osg6l8x9aLvz/yEBbT5MIpxuZlkWmHhkihzP6NS+gKBc+qvqLqdln3n1ygJPz3sonKEX8/rEWfmdvFTHg2q73QOp/yLSgCjdbJkVucSVXiVt6xXCHQ1/cfJLywsfb/X1D2z6X099iXL0QDLzrTDd5HWex/y9iENl3FhsZlAF0vckQIObJ3wxEDhgjMHzmjmbdpmlXbK5L/hCOe8bq1C7A3ua66JPAItdw4pBW357SevycA=="
+    "ban": 10148,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v10148.jar",
+    "sha256": "78a5dd01edaa35490601b80fbf95a930a26a4fd99083646685af836da2b05520",
+    "kichThuoc": 1286911,
+    "ghiChu": "Auto up di chuyen ne cong map: khong di sat / cat goc qua cong, khong nhat do nam sat cong",
+    "ngay": "2026-12-17 20:47",
+    "ky": "zzr9U+2o4xRAhDuQEU1/EWsSBF81U+pZUsMPQU42Vo9XZBYkZBXHTILep+iZIbhAkTfbKsQwmtFWBCTuqhj1IMKA3PrgzDb3S1QzqH9ViYr9J0hpdhtFp5GPCF77553sxpuoT1CIQ0ZVdxh+lUcpzThHFmVzzMxnaH6aHdnnPj4xhAvQioR9U9UZZOPqan3jrFK6EMqPDi9lqABaigrsbseu+VjOBio8EoVfNuk6GGhQpIEoi02Ze433bTiruE3sB5+K0ni24Y3FtK7/npLrftKPX8Amto0pXyQ9qKxJH6k1WATLZ/C3zbYZ4FE0BmpJ3OnW9P6/Bl2UB6C+lINUZA=="
   },
   "jar_pk": {
     "ban": 10145,
