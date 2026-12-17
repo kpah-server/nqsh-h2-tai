@@ -18,12 +18,12 @@
       "category": "games",
       "versions": [
         {
-          "version": "2",
-          "buildVersion": "2",
-          "date": "2026-12-17T21:49:00Z",
-          "localizedDescription": "Bang Auto up dang danh sach doc 8 dong",
-          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-CheDo-2.ipa",
-          "size": 20624073,
+          "version": "3",
+          "buildVersion": "3",
+          "date": "2026-12-17T23:40:00Z",
+          "localizedDescription": "Tam danh 155 khi auto; trinh cai dung bieu tuong game",
+          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-CheDo-3.ipa",
+          "size": 20621555,
           "minOSVersion": "15.0"
         }
       ],
