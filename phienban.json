@@ -1,1 +1,20 @@
-{}
+{
+  "jar_chedo": {
+    "ban": 1,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v1.jar",
+    "sha256": "39770d9a352e4b661d3ec317f7f9681eb524f3e3b4133c5cea7f278b5fb967e6",
+    "kichThuoc": 1286901,
+    "ghiChu": "Dem lai so ban tu 1",
+    "ngay": "2026-12-17 21:03",
+    "ky": "qrS3r3bDlDhaVAh12V7AQT2bZh8CO7gGnPOjImjKfQ5r0lGOJ/FYgkTl+YyBEPv4TsoOr0Vc35819ru8G9MT9tCKBpCzqNGzWH55N0eBJqZnFCbc+LV850AxHtn0Ms+XrT3cMvuMYEEH3ZjEMmLcvvpOnd/0jVNoc+UFD7B5yDU/xf/gPYDoqzSNAp/VO8yLzFRBuI6c052hwPS34TU1hrli/hOaTGEN0W48uOsJICqdmKEKvBgZZ/wW23o13SFRfaGAhg8IWC2WvKEwIvWyJgY0hcR7DF7QW3WGBsgp7oH9IA/D+8LxJnzmcjAhechW4+LIuflqyiU5QBmacjFdvQ=="
+  },
+  "jar": {
+    "ban": 1,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v1.jar",
+    "sha256": "39770d9a352e4b661d3ec317f7f9681eb524f3e3b4133c5cea7f278b5fb967e6",
+    "kichThuoc": 1286901,
+    "ghiChu": "Dem lai so ban tu 1",
+    "ngay": "2026-12-17 21:03",
+    "ky": "5KwaorMfrO7cSzsmk4SQnkSXOBsE+pdgxTQr9mru8LgC4M87fJ1Uag5kydACB6bFKm6TUUavbmmy7IYI4nFNLRP4eUiuYpxHSVtI3GJBlyuJpWk1OrqCHIBEwpPpEw0PsunoPOQVzjomaLaLifsycNNEioUsCRd6X1yH0fTJIhk+lLBrNYbFseySLpKpwmEouLGcwzUdJMiFaOG9dtNbpqhr4azjdU2jx1TuI1A7EIaRT7CjAa6NKzEp95hg/01iBFw8zLUr21RKR+eNZAQABK3lNiNFvCN8zDfjuy6Ubifv0VsRwNgz32sbQgE1/lphHK431OiCRJAprJ/qy+OJOA=="
+  }
+}
