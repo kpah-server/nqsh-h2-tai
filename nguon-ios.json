@@ -31,6 +31,31 @@
         "entitlements": [],
         "privacy": {}
       }
+    },
+    {
+      "name": "NQSH-H2 Up",
+      "bundleIdentifier": "com.nqsh.h2.up",
+      "developerName": "NQSH-H2",
+      "subtitle": "Auto up: tự đánh quái, mời/nhận party, mua bình",
+      "localizedDescription": "Khí Phách Anh Hùng - máy chủ NQSH-H2, bản Up: Auto up: tự đánh quái, mời/nhận party, mua bình. Các tiện ích chung: Xa phu, Vận may, Hiệu ứng, Tiện ích, Nút trên màn hình. Hướng dẫn: https://khiphach.fun/news/huong-dan-cai-ios",
+      "iconURL": "https://raw.githubusercontent.com/kpah-server/nqsh-h2-tai/main/icon.png",
+      "tintColor": "#F9C02A",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1",
+          "buildVersion": "1",
+          "date": "2026-12-17T21:21:00Z",
+          "localizedDescription": "Dem lai so ban tu 1",
+          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-Up-1.ipa",
+          "size": 20623107,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     }
   ],
   "news": []
