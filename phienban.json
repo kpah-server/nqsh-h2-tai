@@ -36,13 +36,13 @@
     "ky": "B/OzNSlB+6a+UkgW4RY7aYXNYam8sMXrI+kCSdL1pgeAa2Jlo4W6XuCACsRQxm0tWl8z7h7L90TCv24/XzedQDIM6aihm8qlZE/v9N8Z3y0ENqkxwHV6w1szGLYMumagpaavSHT57MHq8TFEqTM730Wa/XU70IexO7NG9P/QcTQcY+o07zZ/Iyv5Ygb2jjaLI4XptjmAiHeot9+ly6wW7Ojc/U60FA4D4HZdT5rrHv1FiDkBueVEuJKUImavQZPeStd5YdDhRpiFfQGEfpJ/HetCME0Ndj2L/hb+YnH8XOxfRbEd6N6kuzC7n/uNtMsiMrIj6H0v43zieiyC4GZniQ=="
   },
   "android_chedo": {
-    "ban": 1,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-1.apk",
-    "sha256": "b70895242344be55f417f1646883788b5f313b65f4d8b09761f7965e43fa6341",
+    "ban": 2,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-2.apk",
+    "sha256": "7792eee7994c0b36205b8d7f71be232e1e48c3dbe5902edb8f11fa05f2cea170",
     "kichThuoc": 1446863,
-    "ghiChu": "Dem lai so ban tu 1",
-    "ngay": "2026-12-17 21:04",
-    "ky": "fM2yDGe7tW0J8T/mBUCCpmx8WHznGnBOiHZk4jMwzKeDM72g6FKznEb81tT4ZygE6xvMMLKKqr/THn4VOEMToSen/ddV2jKre0YTY7iM5GVOMdpEqWE7k9Nx5kBebBNCSbFOKVbi6fTidzQVWAwrO+lL4GVs0RhMXr8rCss8D3sTlCqJTqMMZv/OQ0RP8QKvn5I0HMZtkNSHBN89gLReWEzO41My5AiZnriiVVQ8ZMOZyOFitPPG0NoFKNSE9rjaIrDGYgr1g6ewPOpo+9EFGIPtMSqXl0XoHaOiELloaMqIj5ZZ9a33wnVChNDEWwVPn5tE45xX2SvFsAIZBq7gYQ=="
+    "ghiChu": "Bang Auto up dang danh sach doc 8 dong",
+    "ngay": "2026-12-17 21:33",
+    "ky": "0prXXuwfO4mmdFQhUJiQe92ilrQRZvryvPlho+hTNfYtA56N135DXq679xqdwFBbqIlgObg23ZZZEX+B5XpEku5rcoZe2be7TDS/Y2WnWAPwwxhEbIQNAKct6l4avImmESTocSiNGJA/jUrCBlpZy89xDMCFfFWzRUyIbEk5oLMr60VuwFLOG1iatRlXHZak3eB+xjZ+efZ8AxKkeR71eJ7WDWVi31lqNgyZomcngct3oSxyqHMO8uI3kUdEaa5ykVlUzlpbCJcIZjRLtChSOI2IVYBRrOeQh3jevFdpytb8ufsWQrkGE7cbuf6JwD6S2KPzAP1/hlnHAu6jPhZlIw=="
   },
   "android_up": {
     "ban": 1,
