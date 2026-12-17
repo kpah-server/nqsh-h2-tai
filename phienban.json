@@ -27,13 +27,13 @@
     "ky": "UhWhbC1PjDnZQ7AMbXhC/Fr9ORI+i6XTGs20roxOBxmD6wowoNo4/Ct/rwpr/EzUNZwiTz/3UOpjNXr6SY/bNfbJOhW1PJ8Q/5xXyN3nOCcRIw3Wn+RteDQr+Mg9xJcTuoF+DR4xGGiXZNso3hXdFbwviQzyxCBoTkxftwlJ6ECcIYrrnWweYBLxmBp9XVY74Srye4t+SkYCn6dF6xDwMf8M/6KnMg11Wvox1tYHvptLWeUnQ3NRSQ6BhVGUT5+18yMLoE3HJcmgUUsC/rj5A420QfzfQQQthtLUcHKwOn5Xz3f8EIa/nzaMEfmcqaVhRPKW/VLtReyxyBOmeDGe6A=="
   },
   "jar_pk": {
-    "ban": 2,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-PK-v2.jar",
-    "sha256": "510cff49c9ae798c2dbdf0992b71787fa3920b6d772646217b1e0a40cfce2b43",
-    "kichThuoc": 1286733,
-    "ghiChu": "Bang Auto up dang danh sach doc 8 dong",
-    "ngay": "2026-12-17 21:33",
-    "ky": "B/OzNSlB+6a+UkgW4RY7aYXNYam8sMXrI+kCSdL1pgeAa2Jlo4W6XuCACsRQxm0tWl8z7h7L90TCv24/XzedQDIM6aihm8qlZE/v9N8Z3y0ENqkxwHV6w1szGLYMumagpaavSHT57MHq8TFEqTM730Wa/XU70IexO7NG9P/QcTQcY+o07zZ/Iyv5Ygb2jjaLI4XptjmAiHeot9+ly6wW7Ojc/U60FA4D4HZdT5rrHv1FiDkBueVEuJKUImavQZPeStd5YdDhRpiFfQGEfpJ/HetCME0Ndj2L/hb+YnH8XOxfRbEd6N6kuzC7n/uNtMsiMrIj6H0v43zieiyC4GZniQ=="
+    "ban": 3,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-PK-v3.jar",
+    "sha256": "d15866a7a45c68b7cc54528f23eac5718b2160951c29365391230b6882cab534",
+    "kichThuoc": 1286699,
+    "ghiChu": "Tam danh 155 khi auto; trinh cai dung bieu tuong game",
+    "ngay": "2026-12-17 22:32",
+    "ky": "M3Ti4xZCH4cpmDuh7SHt9JTl9XOYEKg71Zv1rxoU8qLA8kA9wEpLOiuUhrQ/TgT5yu6TYzY4mSNg/H9HQ3ZjpjacsSFEzHyONwcIcDVQ36QsrTFqhigywLVTqVU7sYHbhoGAjcIbOJam+RZypQ6T7JxSXPZCYMcEaTUI1cZES7g+/e4eXzS38e99Nnf9ibgecaO69jgCqLUYxBL3+nKoRfmbO4hYNGIR2ejiipX9yTw5D/jgmIEVVD3rq4623nIAqR2QBuwbgR22LD80LvBv7zga9UvfFqiXyvZ7BBBJr/CCYdL9eTzx0aTz+H0byOGooKlkL4vjgRfA+ojXzo2W+w=="
   },
   "android_chedo": {
     "ban": 2,
