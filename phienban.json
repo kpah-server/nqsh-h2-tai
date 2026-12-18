@@ -1,21 +1,21 @@
 {
   "jar_chedo": {
-    "ban": 10153,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10153.jar",
-    "sha256": "fac577de2490a3093a24558ffa4a1080ccffd8559e67d2ae91a40aea2a611ca9",
+    "ban": 10154,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10154.jar",
+    "sha256": "ea1b3a87c902efb567ec42c501189d5bfd9746268438a60c48d845c5618d352a",
     "kichThuoc": 1289978,
-    "ghiChu": "Them Auto nang thu (Che do nhanh)",
-    "ngay": "2026-12-18 18:03",
-    "ky": "jQsuGcI86zmxVEmCtzPzMe3rxfWOYdvpLp4G5hqFFLJ7d2WTc00Mmfs9obxbf0QSkJ+UZ21LqOtJx1bsEWYCqopjsclNKJe+QIVg2cnzAr0i1ykLT+e3dbHF7lo8BPI7IF95jK8S/i1o4aV0okKoVnhuqIy11qRHjao0p5hA+0TbqMiPTSAjAYIKZb3kW3T+w1FeLCmAMEaQk2SPEJF2H89YZpw6qWBUh3EknmkRwyKaQmmHJOEVrjtpojWbtcJB0qaUZ6BoDM+EQx0g1+2Nxkmw0hIxeEi29jqyXSvp2ChPfjESdvCYWUVkzTFdhFOKmQES+bdFxQwcgawwfxIvhw=="
+    "ghiChu": "Bao ban moi gon hon; Che do: Auto nang thu",
+    "ngay": "2026-12-18 18:11",
+    "ky": "TRj37VBna1zlISHjLCG5CU9ouRJHqRD7x7vP78KWXALELGK+Taee7U/eSNG4Xpt4kdcPfcCwjCn57jQ0z4Sg417A0/78M87cQ9UIjqsn6NXKIV+PxIb425ygjULFydUFILscmune5gErL00VtP/i/ZdqdN7JgFKuUVzZqrxcBJ4whYrwBdTj9xpKbDk9YTRAWmEPCsntz/aTl34H9FDZAIaL2t75fae6yrBOt26KAQ5vbl/ZvxJRQakosoeXNPQNg0GNtaLaQc2beujTgDzBc0ObIYe2iU9yfXKeM1+1DIYRmcol6t/D8qeCK88jg+XLLYMu/RLoYj+dWrHRLdH2qg=="
   },
   "jar": {
-    "ban": 10153,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10153.jar",
-    "sha256": "fac577de2490a3093a24558ffa4a1080ccffd8559e67d2ae91a40aea2a611ca9",
+    "ban": 10154,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10154.jar",
+    "sha256": "ea1b3a87c902efb567ec42c501189d5bfd9746268438a60c48d845c5618d352a",
     "kichThuoc": 1289978,
-    "ghiChu": "Them Auto nang thu (Che do nhanh)",
-    "ngay": "2026-12-18 18:03",
-    "ky": "bQDJBaKUS2t0GVh+pS/qGLCazFleMu6L8Fn1KKq2u1MIMrsx9rGCzpy9O07t1t8mKZsDKL8m4be9s4z9gXSm2mVt8tx+o8c9wi3zlZfgZ000nzACJl3XcC1iNWiSDyQYzpE+CnrbeB5LOcDUYBV2TMf262O0MMFfxWG0OhE3Wdgh1h7PBzSfFVbiBiVioZT7/s1pJWYMUkWNil9zcWMCTNVO8WtjOibH1H+wxjMCmVcD1fx1U6FGKyTgHMWLS4+WouObkVfDS+MBPf/FeJ2jJa+Fia117Gil0uO438Fq74o55unvYY18O4AH9qrehUAm0Nnz+e79dLNW1EETekSi3A=="
+    "ghiChu": "Bao ban moi gon hon; Che do: Auto nang thu",
+    "ngay": "2026-12-18 18:11",
+    "ky": "4ipXya3+0Q+LUL4VnxfKWbfsEbbXy+kl5DN0VdIis57FQ76fvHCgBXkyJe3hxopkVDj5IQ0wQlDPmtuf6+XdFbf+fal3YV6I07pBG4lrCHDwDF8U6bJkjZxN8dvAabGmihzvreF7BUYqoUW/7mE1+TabMMr8w/VdOuSx3xGBDIX1XJtnyrsh31dqDZHwYHYrpV1wKjcEHruiCNs5/9GJl0vqFFxPi4PkDS/KJHchfQzDtp27i+F3Jw0oE2bimDot0XUUFnliYVjR/FmEHmQD9fKSRACuBc/1py+GFNeXEz+7xcUS2Bp+BGNtPED69r1ffYacOdLYHimoz/clAiNYkA=="
   },
   "jar_up": {
     "ban": 10151,
