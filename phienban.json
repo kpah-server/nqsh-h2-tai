@@ -36,13 +36,13 @@
     "ky": "bVKStjI8pW+NCa/0zYNUqbuF5WK2ouPJQNyH8CUTumwlV1/n/JTmctc/rFq034A975g1bpT3xuI0Q41YATK85HsIilIHpajIinJ7Fsao+8jDVKeiEz3lRHN5yowU1IcdCqanvyETlN+yx54pQUJGQw/C0ouWcyEPtq8+zNiZULcFJ+uio2PsxQNe+5LZP+oK2t/VlMferyPNiSw1dOgFovPnkFH5p6FkGt1Bs7c2K2iqzy/1Qlp51lAXWE5R+sdbYwz/q0q7znk5Am6cRKKNAkLzSrqCuG31Bmhz6Kym6GT5beAl6FsiUUevpJnpN5AHxYeXkhMFIIERd98fVRTbJw=="
   },
   "android_chedo": {
-    "ban": 3,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-3.apk",
-    "sha256": "6f3fc3ea4b6d21b75275837de5ffd2026a179def496f57625e01267ce857f2ae",
-    "kichThuoc": 1446879,
-    "ghiChu": "Tam danh 155 khi auto; trinh cai dung bieu tuong game",
-    "ngay": "2026-12-17 22:32",
-    "ky": "pi5YTERREE9M1+vmJ3NzXQipdWJiVJbOLZ+gJdULDJAG7qQvwhiomG5LEhalkKuXO4Fp40C5hExbLpK+qfXEWuzYc5fF7jHrfuMC3L5fIdtWIX4KKV8pRtDv07jT73wfUqKyIFmIPxTYX7tQkDRes5eSPSjtz/9/Zh4GLAlTIu4f6/fNWPh72YudjESlknthrcDG0RDTm5eAaFcgDrVzqSHyRwWc6xLP974X1Tz15eGvF5SxB4iyPg/XSSkdwQYG2H1SoxQU1j1f5OiqmBzZvZTgggzqe6ue0HcbsEGPCgzYHtLoeYn7H+8zwZJOzv9SEXXtNQRSQwTVc+iqKIGThQ=="
+    "ban": 4,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-4.apk",
+    "sha256": "aedd449b56ceb5cb387159e96f583a5e067849da8876593a89dac2a62f59b1ce",
+    "kichThuoc": 1448347,
+    "ghiChu": "Them Auto nang thu (Che do nhanh)",
+    "ngay": "2026-12-18 18:03",
+    "ky": "eKfbWLSS/ENJCqACRnFepL8buO8VFs89Dk2lh957cSN0gyk1Zet/Y9CIQ8FSBqN7SuxBKQD6ZLBCDnwdHfPqgQ7otyTiD8C4HE7O3SVSoK6UNX8Tis5+OdDA2Sve8CadttbY663ECBO7m2V2PaivvoPl0Ynam/Vh65ZVPVlUPDkDAWtefqdUhpQy92GF/fHS/0KImwd7Nj/O9C0ZwJOqQnUKCrtT6qBBuiEnP80f0KDClZFPznG0QKcdk35gryVbb8qj+OFm/BBlcM2zez/WgFFWGUc35mMRrqrQAjkngea5SUvuncsUJ9KT5oqgaXmmJSLRKUmvEbpopTIwQosslw=="
   },
   "android_up": {
     "ban": 3,
