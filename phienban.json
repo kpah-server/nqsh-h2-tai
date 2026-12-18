@@ -18,13 +18,13 @@
     "ky": "20veILalZDilTYvMSkwGdkQpZQPA3Rcx/uKkd8jk+NsQsW+1szQQxBNWehhWlRNrdZCtqrOCUgldP41QU1RG7UWDxwP/W01PwHxOzoW0JFxA+ijpwVn5hPx5ZBpR2jmou1l7lEzVjWX2jSsWlD4kq6zicSBLgClEX8iaMj7jFkow6iWCUj7jYWRRFFHU9t6dTlF0kmJa21FH9miz9NHxzP/bz7kyXSts6NafIK6AsdNuQowPi65HFyo3+wkD09OMfT+RmWxd9JbMPsDyhwtGkbRpmZNw1x6LZpgdH6hFPKuoj2ZSTMrDlJ+nUV9FgLpyAX3UwKn5/1wbFyovvXVivQ=="
   },
   "jar_up": {
-    "ban": 3,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v3.jar",
-    "sha256": "e277082bf3e37aaf045562eaa72ad9e3331bca51d98799fd78130c676c1e4085",
-    "kichThuoc": 1286701,
-    "ghiChu": "Tam danh 155 khi auto; trinh cai dung bieu tuong game",
-    "ngay": "2026-12-17 22:31",
-    "ky": "UhWhbC1PjDnZQ7AMbXhC/Fr9ORI+i6XTGs20roxOBxmD6wowoNo4/Ct/rwpr/EzUNZwiTz/3UOpjNXr6SY/bNfbJOhW1PJ8Q/5xXyN3nOCcRIw3Wn+RteDQr+Mg9xJcTuoF+DR4xGGiXZNso3hXdFbwviQzyxCBoTkxftwlJ6ECcIYrrnWweYBLxmBp9XVY74Srye4t+SkYCn6dF6xDwMf8M/6KnMg11Wvox1tYHvptLWeUnQ3NRSQ6BhVGUT5+18yMLoE3HJcmgUUsC/rj5A420QfzfQQQthtLUcHKwOn5Xz3f8EIa/nzaMEfmcqaVhRPKW/VLtReyxyBOmeDGe6A=="
+    "ban": 10151,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v10151.jar",
+    "sha256": "3483a0f5a4852eda5deafd662690bed6512333023b821a06e9cdb8452d9c7d79",
+    "kichThuoc": 1286708,
+    "ghiChu": "Auto nuoi pet: dang nhap lai thu toi da 5 lan khi mang chap chon",
+    "ngay": "2026-12-18 14:57",
+    "ky": "czkrJRTvM1LpYjaah0sZAByCHD/410MY0v5CnnCktQD2pKcE51NwMUd6bYTVulGHUFCevtuy+bZOlGu50Xz81HOm1CovpFr220XoqTKaOMeP5EoVS6ljtz1J3FXxMewKjgoowbU6CrirpMD4WrUgK7HlUOP5f8dXdQ8UTSobzDzqHAb2ABsAW6PWvvRsWZn1+yyafahH7hcIzABpDfsPU/EFPtELlByQgBKP5XhgTTisuadGy88yhrZTHguigeSWR4wpKuTVhoNUC5c4Vh/1n/xco1bGHpwjftUl4VwhsqLdPxBGKheqOMfC9ZEuBUWVgh5IITdNEpHPLgQkgywllA=="
   },
   "jar_pk": {
     "ban": 3,
