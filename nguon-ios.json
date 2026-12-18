@@ -18,12 +18,12 @@
       "category": "games",
       "versions": [
         {
-          "version": "5",
-          "buildVersion": "5",
-          "date": "2026-12-18T21:31:00Z",
-          "localizedDescription": "Ghi ten may khi dang nhap",
-          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-CheDo-5.ipa",
-          "size": 20631755,
+          "version": "6",
+          "buildVersion": "6",
+          "date": "2026-12-18T23:28:00Z",
+          "localizedDescription": "Them Auto quay so vao Che do nhanh",
+          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-CheDo-6.ipa",
+          "size": 20630242,
           "minOSVersion": "15.0"
         }
       ],
