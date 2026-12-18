@@ -68,12 +68,12 @@
       "category": "games",
       "versions": [
         {
-          "version": "3",
-          "buildVersion": "3",
-          "date": "2026-12-17T23:54:00Z",
-          "localizedDescription": "Tam danh 155 khi auto; trinh cai dung bieu tuong game",
-          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-PK-3.ipa",
-          "size": 20621517,
+          "version": "4",
+          "buildVersion": "4",
+          "date": "2026-12-18T18:32:00Z",
+          "localizedDescription": "Bao ban moi gon hon; Che do: Auto nang thu",
+          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-PK-4.ipa",
+          "size": 20631003,
           "minOSVersion": "15.0"
         }
       ],
