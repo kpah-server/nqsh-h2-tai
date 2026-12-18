@@ -63,13 +63,13 @@
     "ky": "RF64aSbGqXppjqe1NH+g7bU7MjtxlnlvTbp/XJFx9c0XU29YrYMwE5cWh12cqQs5tOxGei8GBuM9awRlE5oMobPuJGVpzQEHZ3zh0cC2HhbwrR2GLKMYmglH3rfyqTlopquI5a6AXGKB4fYH9TNd4msMYtqf3VRdoBle6hTfWhorjZDufd+KbrkFEdnzYHp9wbedUqpzynstDwh66xeQXny9bXuqje8yxZbm6ql3C4v8q296NpgopOBbULmV9lepzouAZjWwbIV/IbEBpGzweq7JxwyTlLLeDW2uj+njIfVCUNB1Y9ZzrhwuyHPNpZsVllP9REnNTboW1DuMI5G5EQ=="
   },
   "pc_chedo": {
-    "ban": 6,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-CheDo-PC-6.zip",
-    "sha256": "5ebec916272b5542167649798e5b4f33be1144c6bcf684e8168e435681cacf25",
-    "kichThuoc": 37656110,
-    "ghiChu": "Bao ban moi gon hon; Che do: Auto nang thu",
-    "ngay": "2026-12-18 18:14",
-    "ky": "tptHXYKPlw/cBKcIR2Q/fanCZChf8x9AG3Ht45YZH7iDG40lBY6UXx0Imp68X3p+I15uglO8mG7HimF/tqq88kXCFKBOHoeSQLCPuPp4FkWiLK0AJXfFuvnI3MfJfghTiG0kNrrZfk9+oAx6gInKFU+zWzBwqG2cCImd3EQJCs08OSpzGZCO1S4unVFA3y6SDo5NUxPBwTU9/H7vpaIWZb1xlO+9KAowJ+z1iAp42bNKea6dLYJb1DP4MkORlbCWnLDpGcUwIbPE8UPUzs2BTPl8UwaPrM7Xvn82o0mVzL8OalgzC5KNKcvUfRAKnqgYNgvn8kKA//YfWp0j+f2qQA=="
+    "ban": 7,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-CheDo-PC-7.zip",
+    "sha256": "a360c35e41b160a5ca340187d3443307a07479896916ebc1d59b38759096ab3c",
+    "kichThuoc": 37656251,
+    "ghiChu": "Ghi ten may khi dang nhap",
+    "ngay": "2026-12-18 21:22",
+    "ky": "thaRd+7pNZU/wK0ILIAHeZSvayCoIXXoFr+zWBflhS+t120lEGG/b/Bnsl75yIPYwUlIMpQKlgSJ9TBACk3DSU1S0APKeXqq1E8fzkZ2R73u0w1vMmxv63zn0tF7eVBnrlFpDi0iXqu7tMbheV7QiLHki+hpUT/oGq38hSJ68RjA9pTJ1WvSigo5ftLISKt0Nq+axGhKjfROwt46/HMnmNoGVbVOHeXbjZZLDlpwohEFmKOIPD1yeSbfX/qC0WrxItouWp8Qyxd61U6yy8oTtpFDqNq2WpiOwwLLYa8sV6LmiuTE1lhe6xJTqlPhEa6ZXyGti+nMAyPp2jsDIUQkog=="
   },
   "pc_up": {
     "ban": 6,
