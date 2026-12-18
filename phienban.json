@@ -36,13 +36,13 @@
     "ky": "LmWkMsuOumv+aCXfEWZ6+magfiBBfnMMenerw0QAKGZtDigTblTXxLpiaFf11/yKvUZa4BK5q0/jshsSqrhoiIvZtz7/eNUhJNftEOJcEF6d1N5q4vxV1VE42qtt/WUecu/EjIDNLpqwow6mWWPxNBZNSY7vj03bIRpKNDKSMUBwvwIHWBSce1jy+LvneLhrSW0aZCj3iJwweX3eeVeaHAQCbRhHhaEEn5sstlbFfzmchZDTpHvLuz+R7krAp31X5ijyupzFPObLrXOrpOq7yZUG85pJzOmsg3xYexaNfUquUwFCy0qD7HgQUwPK3qzamgGskC9KkWRgYfibQNTmjA=="
   },
   "android_chedo": {
-    "ban": 5,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-5.apk",
-    "sha256": "1976e13c70ad270fc37847db408538785e23bbfbf5db928c6aaa6a992a65e747",
-    "kichThuoc": 1448187,
-    "ghiChu": "Bao ban moi gon hon; Che do: Auto nang thu",
-    "ngay": "2026-12-18 18:12",
-    "ky": "rcKRnsOe+bBOTLYJK/T5uw8tp95ZthXdW4rvGx7DtEQO90xqrj2qDBOg5JwxkIWUJGKNB7HAGB0a9MQ0WRyUpCIiwW5lJDhq0Dv+Dc5rdSJnhgAuL/SoVzHJlGKQ7vmZ//Bm+VgVRcCsBeVLsRsBqNl91aKz7kSA1wGiiV6YuckhaHffcZgg1OzPyWUp2a4yLiN30LYpTvfnOncD9rGKlCFGndl8WLSb8v0YIWOVP3S6vBF5HQvScfYzGBfPlNHS8dGwPAF+nkQN5GXnd+v3w35HNZZ7ckjihfJrz7rF1T9UKqgGQT2ToVmL09EG9FlYRxm2zBuoKyHbBsTQmxLJWg=="
+    "ban": 6,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-6.apk",
+    "sha256": "47a53adfe068c2cf6ac98d2cb1453d93a2b81dc8ad19e17b615eff88fac7c07e",
+    "kichThuoc": 1448211,
+    "ghiChu": "Ghi ten may khi dang nhap",
+    "ngay": "2026-12-18 21:20",
+    "ky": "Is0f6FU1VvB6oyTMfdVp5etFECWj2XxtGnM6t7N4MiJ3k7dBYI33tUWlAeEryhBTv3Vj26/FT/IdaHZoDRWQmmydFyVOUvdIOfopsMgNuIndjdaPemvcB3Qq7u0q6HFIA/4hiuPgflvnTkJeFiM6q/yo22ZhiYMc3dclo+WmRWPpeD5Bx3zHwN1WQGYziWsUBAFeh6EXm/DIsii0LXXzATwJW6Wi43QgCzULbgKFdv6Hs7wqIqOnnlO/tA5F3/wzLBelSN21Kq6VnuM+o8ZnwLQIyvDqSJzB0ZKPmOx/hRnSOk5b0+ypcGZzV4a6aWEv0v0QmqJMbLJ8UgC2Oa7nwA=="
   },
   "android_up": {
     "ban": 5,
