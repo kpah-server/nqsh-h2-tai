@@ -1,21 +1,21 @@
 {
   "jar_chedo": {
-    "ban": 3,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v3.jar",
-    "sha256": "4200e51027ea9a96a1cccefd6d649a1a001020ac375e08ef6be7c334d262a17d",
-    "kichThuoc": 1286701,
-    "ghiChu": "Tam danh 155 khi auto; trinh cai dung bieu tuong game",
-    "ngay": "2026-12-17 22:31",
-    "ky": "W7AckH0Q+Y8Zlv/xNRZjq0DgzLgxQTGGG1j+k8Bje85h7V6Pbe7zaponN1uo9GGXYXKyk0ADA+ERVQdI5eqN+Snrwm33UuvI0OL5+tsbdmq3x1DWyTQiK4WwHg8VoBL/o/SOKqFoRXFK3Mfsc5rVETy4CRxlDihBFBaeTg7TKAGZFF+s+KJFZRiwD4PtbymZSY+Jcp9f9zYnejTR7u7yBMWS0vWcT93dNuFWddefZlCbNbMrKL7THcueO45ixWoFRYfqHmufGBd6AwQcz3dENY4dprupImkXg6VHZmwu9BUCvagp8xovTuF1RWstTmwbR5UtO02ViQlGgBFqQlflzg=="
+    "ban": 10151,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10151.jar",
+    "sha256": "32dec0c271101bbff6d0ca3ee49ac9f416f93f8c7e8a4112860e540bd6d14d32",
+    "kichThuoc": 1286710,
+    "ghiChu": "Auto nuoi pet: dang nhap lai thu toi da 5 lan khi mang chap chon",
+    "ngay": "2026-12-18 14:57",
+    "ky": "jngC4KQJFUb8l4Tq7jIgxrkVcV3KDx4YldVuaLi5jl7we3v4PKBIP5J3f4BRfFwVHgeuEtajXyrvNnbpJb/4UH6PUkoHp6mZrzRLUvWZkkEeEpfoF/ZvQReAOzhqiZtnE30t7XItMyVxRvpd19SA4zinhqwDTgYxZByeFEozUef/TVMzc3yqD0LMs91OxS5jvXIeGL3allvC5lF/yWn4ZedjJ1eekbW+zh7VuWS5hin+pYrMgTZj+gsgKyRlvotKk2TvuVTCgmpxwN3YhlDAWp0rwuF1lcPcTNypdeHuG6ERiAsoKdsblUe6CtsUcKxrOSN56PMxu6OB30Jpsl3eIg=="
   },
   "jar": {
-    "ban": 3,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v3.jar",
-    "sha256": "4200e51027ea9a96a1cccefd6d649a1a001020ac375e08ef6be7c334d262a17d",
-    "kichThuoc": 1286701,
-    "ghiChu": "Tam danh 155 khi auto; trinh cai dung bieu tuong game",
-    "ngay": "2026-12-17 22:31",
-    "ky": "HSVBNdaC3vuwfpi6JEGTLdMF6251S5zhDyp+0E1rLo/Lfp75HZ6HPxPDISAmGTbUughubOtvMaShWxlWuguXDiqDeMwK+fiUSO2cphRLC1UtGhwEaYsMYu/ZzqN21mCQKXmbY0Y3ltcxs8VxS7P0WKzZ92FnFku6ncC/hFlZctYnB6zm05rWzy3B2oZB/Sa6/Qq4nSStfY64JBOgOrGP/w2AAfbYiwTKA5hErVot9z/0ztenVjVVTZUZ3VqlMAvykPp5j4W6qv3V/Kqwmwdy4TecnDg46RUBLBzaINQL9jSwDWDi2X2Yupv5u9DSJz5b5yjmqdkUrDGSR1B3X5Cytw=="
+    "ban": 10151,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10151.jar",
+    "sha256": "32dec0c271101bbff6d0ca3ee49ac9f416f93f8c7e8a4112860e540bd6d14d32",
+    "kichThuoc": 1286710,
+    "ghiChu": "Auto nuoi pet: dang nhap lai thu toi da 5 lan khi mang chap chon",
+    "ngay": "2026-12-18 14:57",
+    "ky": "20veILalZDilTYvMSkwGdkQpZQPA3Rcx/uKkd8jk+NsQsW+1szQQxBNWehhWlRNrdZCtqrOCUgldP41QU1RG7UWDxwP/W01PwHxOzoW0JFxA+ijpwVn5hPx5ZBpR2jmou1l7lEzVjWX2jSsWlD4kq6zicSBLgClEX8iaMj7jFkow6iWCUj7jYWRRFFHU9t6dTlF0kmJa21FH9miz9NHxzP/bz7kyXSts6NafIK6AsdNuQowPi65HFyo3+wkD09OMfT+RmWxd9JbMPsDyhwtGkbRpmZNw1x6LZpgdH6hFPKuoj2ZSTMrDlJ+nUV9FgLpyAX3UwKn5/1wbFyovvXVivQ=="
   },
   "jar_up": {
     "ban": 3,
