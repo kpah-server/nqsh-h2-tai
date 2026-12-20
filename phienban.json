@@ -45,13 +45,13 @@
     "ky": "QGi6CQjU8+m/1nxOOQHhGW17j/NWrbv55rqtQBhFenAp6AIZgWnIzkluicrBQ530ngzN7Zy7oDIl/u0X8mfTO1Y37fn8hquNe7x9WTg3bE4mCFt7ZbWt7tAkLaVKwBuDw2sTV7c7BkEGlqSpdQEhvknhJGtmUikl5B9zqRRfucyytmcFLfNz3LUTAuk6EY11wt2hZTF14c4gnzW9LaPbLTtFTDMi2hgchfrrkzhKSQSgPa0FDb0PUaVYEVd4BxV5xEpBUbQYUPJzjJKckyemKbxrH7yPiEF/HHsZR85cataxABAhscl6lPn/6NSbgsCWIZT789IZUnnN29vU9/sk1w=="
   },
   "android_up": {
-    "ban": 6,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-6.apk",
-    "sha256": "e2484a5cbdef3917be54f8e1bac69af09019cc71acbee7d0e3e8551b23e6b356",
-    "kichThuoc": 1459247,
-    "ghiChu": "Ghi ten may khi dang nhap",
-    "ngay": "2026-12-18 21:20",
-    "ky": "2MCPpQEtVsJ22TezYOcBwd3teYDp0Oyvhvo92ajvir1M2tYy6aZOw3Rw5T34P4B2RnGAh9uxf6/p+HBKRhd+9YK3BzYJi8/lOTVtgUUzWDOn6ppXE9Bx50ceuegsVjB8fZQPGdh4nGghjZQNgzMunnjsV3Ep5wdR0ES17ZhQT5zFLZiuOelbrL+KB093YKqJSeA04lPq2DQi/sSNAC9Tuntq/WmVi+PIOSBsErac/YS82/h1a9j5pM3/Jvl6Gsan7rM+iw6yveTnIbGZ1i2HoDHXDXY75AY7wWatR6WRPZrTHXMmd8ywKoRTFqq9zNN45tF674PQcRmyCYS2+lsG/A=="
+    "ban": 8,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-8.apk",
+    "sha256": "fa4ad465ab82431a484366677c291a746f6346f7c23def58d8286d6b607e9bdb",
+    "kichThuoc": 1459187,
+    "ghiChu": "Che do nhanh gom 5 nhom, quay so chuyen sang Van may, menu mod jar mo dang popup",
+    "ngay": "2026-12-20 12:27",
+    "ky": "HVtxQDUFkZXUQK7MZ5CvFRaGKK43lRb3QBqDpF/f+vxcxwDEBNAcLF14jo3jAC6mwvtnIyiLVqVs9GXsCILMpuWPpUHgHIKXgFT+un21lo+DGdaJJCRL3Ew/GnbPfqag9q03c/3qFvnwjUZUZEDegwfuFse5IPLUT50RE1x/CD0E6iUWHo4tTuwmbuiW2q3BUPzMo51J56mgTqGqyyhI4X5d1zpAvTTRxjNarZPN47P9+txZv9qQvGF9Vn6xTb92CWZIEPgHjQwjc0U/T3rcKz5Ay+qqO4zFMd25EK1lB5yU/UJSgjouWiHiEnqcUlP7Im+gST2JFF2V45WnarzKAw=="
   },
   "android_pk": {
     "ban": 6,
