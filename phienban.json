@@ -36,13 +36,13 @@
     "ky": "F9SABttuUUpg9q3/aNBkcRYqgmnZrt+aWW5XRe4UL9rpMjRGxW81z9eFu3PCjTOQKRwB5X+o3ovrInYHsgzzhZmRoJK+zN9mk1Tf7DQf558/HdZB+89Ahk1c6AVaigLsWsrNQbP+pm/qBQ0JzJtm1nIEQDdv3//NVbLMy2GZTVHbTJ2z6mqGYuMYkAX7vuOJbjPxZzVYKhvl5/bf0lq5FLCmq3IAnJtJs5k8ytEbDTW8YQFOTbqa2e6p5j4hUQHrz/7sqbiRoe4zFE6wEUIYyIGhAT1BKrsyGqmvQ0KcuJ3qKvfUCQjlymFHSTxa4/uoCUbxL1qtaUF7IhlqTL5YnQ=="
   },
   "android_chedo": {
-    "ban": 14,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-14.apk",
-    "sha256": "ff4245a6f4af850aae8a40ded86673040e706ec34faa1253a9387c39408320dd",
-    "kichThuoc": 1451467,
-    "ghiChu": "Auto vong quay hu: cham man hinh khong tat auto",
-    "ngay": "2026-12-20 20:03",
-    "ky": "pcolQh43geNmo5aK1jNibWRmDui5FNJoDqvDQXffVN2iGpHUt3Eh43LAmunZugYrV6y2BGjeuKTxP5je5osDJi+rt4hgF+wm35xA12HKPNe+f4oVW/KYOue4MlAEWISWqXRkAss+GnX1tiLosWe7dDoTdxgrJ1m6LDf8+LllCJDQF28VHs/xrW/JqlbdDrMTsuLzra/BV/G+uY0yA6pTC0vDQbk6ENBEVKlbCXMNCP1Y6b+0VAXtXSiFs7WQbLaO6IuqkWRfg9mg9u4Nibvl2z/U+TlIWaEm+v+QrageZMdQn6XCQ92pQSNAD5UHx0ehZzOswhAJEa75bz3ZKPvwug=="
+    "ban": 16,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-16.apk",
+    "sha256": "d109b97d7e88acc9562d5ae5c992ea14dc6a40a06f0bb45d143413c15ca4e8c8",
+    "kichThuoc": 1451531,
+    "ghiChu": "Người cưỡi thú ngồi yên khi đứng và khi chạy (xe máy không còn như đang chạy bộ)",
+    "ngay": "2026-12-21 01:25",
+    "ky": "JAZ4QhHK79NhRApZk6uSaZKt7MpW0uIRE0srGwKDZi6b2xbvIezYJiZrEOrK8RQRRS878SPZUbTy3oLh1cCLK25VPwjhcn+AzYaRbSaA02lkNPu9L2BrCO6BIQigSivs1NUGPfRSPf/xzCr1SEoEo0MZbmlcQ7modfoZ1ml9N84tSg8TID+JCkJoyWSQCueYqvG78d9gQ8wjROAvhRmjiMRJSf4i6hukUkgT28oecf17kWHssNFV44Hezd0ojXg8W8088sbCZu6+pNx2wTQDo9hzLrVCwT7LpLVptYR8JKNwkF1s2outBYN+QU6rymLsfAPC4A6UTYUTCX0UWWKGQg=="
   },
   "android_up": {
     "ban": 15,
