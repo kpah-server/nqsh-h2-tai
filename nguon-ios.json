@@ -68,12 +68,12 @@
       "category": "games",
       "versions": [
         {
-          "version": "4",
-          "buildVersion": "4",
-          "date": "2026-12-18T18:32:00Z",
-          "localizedDescription": "Bao ban moi gon hon; Che do: Auto nang thu",
-          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-PK-4.ipa",
-          "size": 20631003,
+          "version": "7",
+          "buildVersion": "7",
+          "date": "2026-12-20T12:46:00Z",
+          "localizedDescription": "Che do nhanh gom 5 nhom, quay so chuyen sang Van may",
+          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-PK-7.ipa",
+          "size": 20635194,
           "minOSVersion": "15.0"
         }
       ],
