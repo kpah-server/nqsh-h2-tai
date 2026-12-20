@@ -18,12 +18,12 @@
       "category": "games",
       "versions": [
         {
-          "version": "10",
-          "buildVersion": "10",
-          "date": "2026-12-20T18:30:00Z",
-          "localizedDescription": "Vu khi khong hong, tu mua the mua ban o moi map",
-          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-CheDo-10.ipa",
-          "size": 20642772,
+          "version": "11",
+          "buildVersion": "11",
+          "date": "2026-12-20T20:10:00Z",
+          "localizedDescription": "Auto vong quay hu: cham man hinh khong tat auto",
+          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-CheDo-11.ipa",
+          "size": 20644235,
           "minOSVersion": "15.0"
         }
       ],
