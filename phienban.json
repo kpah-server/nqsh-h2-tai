@@ -81,13 +81,13 @@
     "ky": "CcL/4wR0DWIngjsTr+QEL9xjNAhXD6BaZZu5xiWDEh67XLpBLweUN0m4t9gGA+Xp2IflzDYZ0zT9EYq/Qh0F/RK+AHgDb3IPoN8X+l7gMHdsyArc7ZsZ+oznBggK90sf6xLxRuxauLbt/MDj/eHhCJSv1INJQEvYCSaRwBVVTCzbA0nwFEmUToq4XUuEQ7c7FTZRiGpPfQZ6nF3chk2TIJv4sXpxxHXaYddsZ+xiYbxNcUFabZ7WqFOX6iLkYEZ2MUF9MSx+XKOYGFj85AKcovp1q9c+1OEBN7xs7v8njy9bNbnY1BJc7BngdlY4Y0ZS/6qJ2/+KTESGfZChybEbHA=="
   },
   "pc_pk": {
-    "ban": 12,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-PK-PC-12.zip",
-    "sha256": "8d18588df57314d4571951332f3479e1e338e8e51c34d830c9e0d6d2fcfd29ca",
-    "kichThuoc": 37657723,
-    "ghiChu": "Vu khi khong hong, tu mua the mua ban o moi map",
-    "ngay": "2026-12-20 18:25",
-    "ky": "gWs1I4DESPn6qJ15FUEwkb/IJbQfsr1Usym2kYXVOiNYlc9iKr3IrfAaqj5DLjQUM4dBdl+Te3BqHoGQIPfwlnacOR2jqP6Daj4rGAjBejlWANwMotYktKb3ub4W/3Q7u5HeO+H1/P+v1QJlPKA7QMDowAKeLCVhQCKOvDaNb5e32KTqOmxjsIuAgmpHLjYB3BPolX3a00Xo6v9DTv87+IJEiuMniwBq3pTgQuUVPscEgSCd2NBnQ3RE5yvPCS8OPaysGCT0PeYNYK2uTrGk1lo+na9vddSfsEpOXK3XfZbzdGg4so8DgMPIg94TbAmhg945jDU3PaZhxErBhKyAfQ=="
+    "ban": 15,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-PK-PC-15.zip",
+    "sha256": "6b1e6630d7231f16c727b91778da3c9b1f5d14bd04d8b734f18b782c74820a60",
+    "kichThuoc": 37657732,
+    "ghiChu": "Người cưỡi thú ngồi yên khi đứng và khi chạy (xe máy không còn như đang chạy bộ)",
+    "ngay": "2026-12-21 01:28",
+    "ky": "euYhzpJ5wvRTai3TML8Tp4jRTAV5s52YkBaYjPfn4unZbnfbVQbkHH+lItFhXm4mOQgi6L52OIE4Z2r+M8uyGAP4sSowaSsyK7PNe86rwHZ/C48zNSbJxdkqFDDSXQfL2U9KDE77+DpPjAp94Ddu3Hx7Jfct0z2+vSPe++xGPEKCedpeeV8VzNQeA29Tl2F82nB8FDJFjshw4wO4mCTHhaSn++L06j9lPhDUJmI0Wpenww/KBbklzQq3K5PvZ3wey1jgdkZnjSk2JfdPh2SpKlTZnd9Zv2hrvYQqdqOgCQD1a9XnN1j1nLHh+9N7wXnwf2PA9wQcMfWwNlXTrtIj7g=="
   },
   "ios_chedo": {
     "ban": 11,
