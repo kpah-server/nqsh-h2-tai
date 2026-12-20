@@ -54,13 +54,13 @@
     "ky": "hclWqUwcIacB1TPARNN1gMDyAYjRCJuV4YNqwUMPUThCTAe8oRfo45zIe0QGDXeMOazz5UjplbFAWtwAPw3D/d9M5A0vHOJ8Bthzsptfmmy2gx7Uupwc3YGX11cxOTA/fU8QA7hMIFYkC8tQztO2izu4q9PFgJne/AR6jktwbOEc/ODwyCSsZcjoqF0ls5oqQWbLPyNc782omstAnE6wxJWX5AolvGCaBzkFloBk62gCB+MEzmJx1Gx2dKi0voEud/YV3w30NQ3fLMTUCcYHYVq0twySVNxBrIDvvhaSPq90C4MqTAXWvIZsUhLdV6SuGVOVx4qJmhuQi7Mv4BjlPg=="
   },
   "android_pk": {
-    "ban": 10,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-PK-10.apk",
-    "sha256": "3077b0fd44ab5603083d3aaaf17676f79fc993c6598465609f15656426868c03",
-    "kichThuoc": 1467775,
-    "ghiChu": "Them auto vong quay hu (Van may)",
-    "ngay": "2026-12-20 17:22",
-    "ky": "uuDRRexHCwW7FuQAmqe0HaLLmLJFURXa3H555VAIB7QAP0YUlfu2cCQp0Q4T+b8ynqeFHuxmEUJ7eLXO+A+t7qhdMC0yhyUoJpZJeJiX0Nn2S9dQuXj8Ci/qv2+tofDBc4Umb14DLfjf1FUbDvZ7ptwrqxvB2Hi7l4cDLfLcnk2OSNDS9ini5U07NJWPHNTycQ9lBp3E4H5arzVduxp9gqIvvlIZ+QC+pJ7aI1IQhA4wmTdDxI2KyYV1MxdN1XNP/Z2erZE5b5gh4lpCoWkVVkvqSzP8Z8rzkUFdAFpZjhPiDZAx8kByq+ObzX7mcR483yQEmyDq3I5VHj/5E2eH3g=="
+    "ban": 13,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-PK-13.apk",
+    "sha256": "4b630b8869f51926ae2cb14a80bc33937fa4b61e2de1f97c6b28c4fb63dc5269",
+    "kichThuoc": 1467471,
+    "ghiChu": "Vu khi khong hong, tu mua the mua ban o moi map",
+    "ngay": "2026-12-20 18:43",
+    "ky": "AYCoPO3TUrWraseORWI14axSbBeR4Q6BGHLiQfvNfkV2u0E6OSqpAimkrKXSxA8R2hkzBx13rPFi/7iiIP/EOdLTTfFFgGaDRfOSKE3klBGEpD+e5XFr6MqZonN3uIg+aE2xtd6I2BwhToNBsOpamEL6aN1tH7K3zb98QDOG3alENNs8XDQ/pv9lyn8pJyYsZmy6KULQ3Z+KbCYBVbG8Xz+5xAruo7bL1UsqVxseWvc2ElCNk2qgQ4jmY9exzTMv/kzTHBZibkR5i88CAOU8Sii5ytvwY4RZW+BTyOMZiCxg0mIfQrogr2IQ3/wy5liyA5yT2vHMfv7moBrv/VbUxw=="
   },
   "pc_chedo": {
     "ban": 12,
