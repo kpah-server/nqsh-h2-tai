@@ -90,13 +90,13 @@
     "ky": "uCt3rcRtR26MF7RgYl6ewGS//lOMUiTGvq4iXU1uscmz8DI4nr0ZM+wJcpOYQqzpXUTNlMiaa2RcWiwwiEg/gZ7m2oweNe/tZIpS8vSZnYRwd7uOhDVQXymYLCvVTBB82ocANprbV5YiUcp5Ecs1/TNWvhAX+4SSTQR37ovML9ndEsApSmyICTsG6Itk/KnqE2QLEpy5BsUHz3jgsOjjQla1s3doJn6XEIew+jNdIE2e+SJOFi09KqKcUhXCLghTsw4JRxlr2szp3d5410VuO1ybBYyo7p9k4YljNfk53wQrVgrlXxw9LOFzndQtY26H8RNDUsLdJgvXd1vXA8TKAg=="
   },
   "ios_chedo": {
-    "ban": 6,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-CheDo-6.ipa",
-    "sha256": "0587df6c0f8f8d5ae7e1320738f98ec42ebb61ad74f9c13f33cca2c33532aa15",
-    "kichThuoc": 20630242,
-    "ghiChu": "Them Auto quay so vao Che do nhanh",
-    "ngay": "2026-12-18 23:28",
-    "ky": "lejHqLeGfe5W6ex8SjC9G076wG7lIMD+vQarBev/VTuS/DA9eCfPQ4UJD6zzI9eGfnfgvatqMhuu9Po/2amAAUnXEP7SpVllZMQ36ZTeY+gW8buTfanxK0U9zU98HfNI6G0cO6uZAFy8WaGVUkwO/1JTz7SM35obm+sY31oDZ2NthbPgWNNNJCz6m7V4ZvlEeUZVdEWgABFgycRIEpl8hrCQsKT1cIz+Isj6l78Yr5f4oQOf6YcpMhThDjRzIJbtoup/A52vMcMJNqj5GTLIuSF2IxAvtyTCe/0CbeaQWtuf8jO91GtkO753PMT1MhZIadhjAYHmf4JACBrsNnsyMQ=="
+    "ban": 7,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-CheDo-7.ipa",
+    "sha256": "59ad3ddb8712392696f647772507cf44516dbb482fb43aefc08176d57f4e3d20",
+    "kichThuoc": 20635232,
+    "ghiChu": "Che do nhanh gom 5 nhom, quay so chuyen sang Van may",
+    "ngay": "2026-12-20 12:36",
+    "ky": "gQlE/loxmx9dZMPtZlfMmQkgosZlasRCOuWnHbtBjGbD4CrAIampH7cJfDw+H+R36Bp/j4OuxmK4OC2V7RGYQEI6ZGLDeOnphQbY9J4xIs30/U0wHtn7jfxHXxjYvA94cfslg3avR+9r3iqpfigPbF6tR6c4JkCV8k2tnk3kCYiHGJYwn5XWbO83C46KBFDGbJAyCpFMHo4bi5b+60fVcR7QCaqnmM5GaNb7wMZu5xYge7Y+CvKjoXO9N/vJIiafR/NlKtWmq2o5t/+wxPfTtfMdyO+1qU6E6/du4fxIihmU0PKZ4naALWiI8/ys9LiaqVb+8ocEOv4KtflCifnj2w=="
   },
   "ios_up": {
     "ban": 4,
