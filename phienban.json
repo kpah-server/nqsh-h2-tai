@@ -99,13 +99,13 @@
     "ky": "giU1MywBvDNWQGx2HopYOB9gtFyrq1jHc6VZixyf0nE2FJd1OKMDWkTYEqb0n8SvDvMdZakFrV17xEy9HiUR7oUcWMfrvt3oJWBC4OmufFGalPlptwgPOwoUXaGVQQfL1pEcfJNwkcchxqZCFm5+V6HVDgDt8/DOQwWHHR0PD/aX0v06sBhuPzKWYnDmbsLwrwZ8Q/kCHFto88HcsYr6aQ0Rd/VP4rzkvN9DIexKPe0pLNl0b8Xf5qJGyh5cJx1+DyIILxgbQsycOiNJTnOLiXyFJeE6SpFfsinX9CMd8uTPJcKDpq2V1dUcXU+symN9cMbBi5v+RkmtGxeN9c9Fmw=="
   },
   "ios_up": {
-    "ban": 9,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-Up-9.ipa",
-    "sha256": "059e10a2a68ea9d99ae4817b4edcaa04ff4a438a4a638fc94476c179d257f49f",
-    "kichThuoc": 20642975,
-    "ghiChu": "Them auto vong quay hu (Van may)",
-    "ngay": "2026-12-20 17:33",
-    "ky": "M+zJI7d4LxJcI8xR7/AXXLIUOlcqmiVaX0TeonDqMc4AsmQxLTsvrmSq/uGBrJNkxozmk/MS/DeVkDqNB9DQgXlKN4HkekmI16glQqaMsZQ/oDGfxPc05SV/rYVCwDtit7TyP2BuwPY9d7tI6tuqU32VgcitElw43JQ/51z80P6CfsSetQx/2ntNyL/8NGo9WC7NYHwhkBpj4RQAOF3R6A9AIYGA4v35Uji3Gpd8hLLcGbai6QN1hADlY4e7Kne9ZNR6wLfc7XHpEcxKe5BkiQLNFhpWHLgPeRVf7X1if4/pf/6EmMFqgqafUi6AV8/H13/z4Z4d1duAO5EiyBxo6g=="
+    "ban": 10,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-Up-10.ipa",
+    "sha256": "35950c6f867fb6904c69d3cda1174707a0186b462ef5ca9993a235a43c223790",
+    "kichThuoc": 20642733,
+    "ghiChu": "Vu khi khong hong, tu mua the mua ban o moi map",
+    "ngay": "2026-12-20 18:36",
+    "ky": "aRSzH8VMhAQjw+6WUoIcY8MrEa/mRPDV4rrb4vI4O7CBaCN1bDq41lAEeA3wwKFW7UQQFcZeofKe5O4VJtcSiPhFtNPCJZFpoxHRFhKXeAjPrbI9naddEI8LjrSr5whZpXk/lY745pgGESeXcAuMDJYwCU0V1Tf6cAeavT48EwaotbBOI7NE9BCsxAyTLBNjfZwaAjTUb1hb64L30xM7WJZrYEinBoBP6Fr8aeIZIuZ0nt22L/ntMfA0w1S3EtGeN4F/snCPrIkCY+tFkaAg50XEcLo/PPv7wC7Vrp5mhgZ7xOL4Mk+P4fRjtNVPPQQlq1Qg0mZjVDcN//cI/7U98w=="
   },
   "ios_pk": {
     "ban": 9,
