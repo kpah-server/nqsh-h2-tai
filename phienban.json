@@ -45,13 +45,13 @@
     "ky": "xXQ3/jBLCnUdQqkoNT3rZmQHEpROFSXqoSpjpL4+j8ECrC0VBpMhPpmPSHdqwn0YmJ9zogG/NWa34rcVjWaB7YPqfoGwh6ne7H+wHcDnHbuSvOal+P8VIbb8clzc0Jm6W9J33INk5Zu9wSEkKFM4KstuOnMmd44X4sMLsEzPKY0lY0R13tQByvfrL79F5LM1sACYnT5JPbMZ1BNTITArliu+61jX/Zzc9X4RpG0+tcXg088HB8ZqeXOHwtQjc4Jivs/HouFGbOCdYEaGOUeuekYMrMCvbset+OMHABiB87f4p8izwZOmlpnUy6YxR4KWDXP5OhAeOs3Y3Kna9J1g+A=="
   },
   "android_up": {
-    "ban": 9,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-9.apk",
-    "sha256": "9715eb291b6ed49df2a2ffc606475a5495893526786356e9458001e36b1b40f2",
-    "kichThuoc": 1459311,
-    "ghiChu": "Auto hoc skill pet khong con tu dung khi mang cham",
-    "ngay": "2026-12-20 15:36",
-    "ky": "snwXcZqOXXQ6o+M9M67oUGqO6eO9eDx/ePje47hyzaXGyW9LoN8ALURWe0Ec8C8ZGcjI2OAsJjh2CzjUtVuST3uryHHNHqh0ABH7ZG/L+dSRFiPnA62oJrSLE0q/VwII/FPX3+X7VITAPhY1/6IpY7iVtlSdttnAKwxsmW9V9AjMecOou5fzW/QpCd1Rfn3ELxOUHHip6W2m1rn7tBGLL01jQqHzYc8v4usUrABRrRQ7P9fbsSy30Ocf6VYMu+nc871awzlGWw/RG0MxFy4xZdx2PQ5IBPGgs/J/TokuFuQ7hZJHbB5cyKTDH4og5hXSlUpeCqSPgCbsPh4bEMKxpA=="
+    "ban": 10,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-10.apk",
+    "sha256": "3866fc49e8aa5378b0e828a21c74e971b93f151df702d5c36f0226b41eb75fdb",
+    "kichThuoc": 1461611,
+    "ghiChu": "Them auto vong quay hu (Van may)",
+    "ngay": "2026-12-20 17:21",
+    "ky": "B32ZlOsHFfuyqN2S2NfV7lLPftq/IawGh9GP6KA/IueKLbMLKS1nWJZf5zVWYhFXAKFdgEDgpkkCQszTaSKBYPAqbnkHuXYey6vArRn9RvRFzAOgM+vOxIHguhgi1p0dq4FefQrAaBSnCZjHrbkO9QMVrZ/cqPWztz9qkLWIFG4wvdk+HJRSqLw8k1zkWM25ir0B0TN0XcRC4zxivT6kW68fENidR/ZA80MbECSmN4DmdfsMNvWJxvOn2nbBg0eUUvRxxiOvEt0JXo/0A/HskFde9232vdvBbJd1EQkwFRB/T/VmqRmaA0ug37Zxk3S0gHf+iunQNqi1jfiY3zA6zA=="
   },
   "android_pk": {
     "ban": 9,
