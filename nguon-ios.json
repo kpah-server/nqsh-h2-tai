@@ -43,12 +43,12 @@
       "category": "games",
       "versions": [
         {
-          "version": "9",
-          "buildVersion": "9",
-          "date": "2026-12-20T17:33:00Z",
-          "localizedDescription": "Them auto vong quay hu (Van may)",
-          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-Up-9.ipa",
-          "size": 20642975,
+          "version": "10",
+          "buildVersion": "10",
+          "date": "2026-12-20T18:36:00Z",
+          "localizedDescription": "Vu khi khong hong, tu mua the mua ban o moi map",
+          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-Up-10.ipa",
+          "size": 20642733,
           "minOSVersion": "15.0"
         }
       ],
