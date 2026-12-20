@@ -63,13 +63,13 @@
     "ky": "ZZxAYdlYF1SPy6EgozwN3N+6miEQ448VlH+Km502oddcO7C+/nO349RxCNCYqF4ieYZR4+SFpJqD1TCiy1bZ2Lxqau76DoKwTeAwVd8GnStAjxgin81PzIqhl1rkgCQh1Xwthp9cmliQLEv9MTcH5LbDTm9gV/aqkCT8f0lzZV04cm4PxGPmhPJlvTenHgIyDwrmrPW7smxv/L/9TqDnb2rdjWkrBw1JrScYN7PC76WkjHaL4glaFM82t4bRs+701EUU9vh7nCHuisSfMx+ELZCBHZ1COhH6MNNIaIZNkQpyIaAp/2Ude+aUKHVGfL7iSsFtXMqjGAkJdcjhXLoGNQ=="
   },
   "pc_chedo": {
-    "ban": 9,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-CheDo-PC-9.zip",
-    "sha256": "5f701ae0b4e901e658f88ba051603c6b05a301902adee0b14ffc3f0e051ad469",
-    "kichThuoc": 37656600,
-    "ghiChu": "Che do nhanh gom 5 nhom, quay so chuyen sang Van may, menu mod jar mo dang popup",
-    "ngay": "2026-12-20 12:29",
-    "ky": "YTnhlPrZ4LIYtgAVcJfkQi9vwYex9CNxsvgeDQ8cHryVfLQy1fbH0SYoaCmDOgBrDSu4IjK1I1fvHseD4oJgl1xu15PIbHM8Pxyt5dXXYHcGbBI5Qmrcu5iAdtXxckF3WigOuZqN+xxfm0lOOZz8YsuoGqIxQwYkYXsbSi/BgnOM46ZY7ffJyMlTGAJ1C4Mi0HFnjnMywrKrqy5kJSPGhUGi4CD10a981VMslWPD7FhH7cC08yIy0nk3K4HubkmVOPMuILozw8RaTVMEW8wx/Ci15IVEtnySTWwnXCSd6ddUK8x6TRfCMfPsCoQMxlEUq8u5Afow9cGuPZtbhl6YYQ=="
+    "ban": 10,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-CheDo-PC-10.zip",
+    "sha256": "a80111da3b4a0fc19495cb6ce68123d0aefa6c9cfbefc69985dc10213764f033",
+    "kichThuoc": 37656672,
+    "ghiChu": "Auto hoc skill pet khong con tu dung khi mang cham",
+    "ngay": "2026-12-20 15:38",
+    "ky": "xxhctmKRQqOqS975szG303ZTsTXr4cpW5mt6hQB+xAlrqiYOuE1+SdmXFfmrOflzVtNUh1QmzWxrqlrhTFjksCja+4mNrFaQPNmOUAcMDp/1/M1h/vjwcBtZflq4p03hDul4P9WLAFNTM27aBDB6CIlC6RYqDLevT3TQrw9ZW3squjiPedSEirCDERtI0qKQbqabqzOO+f2sXDMlVWyey5THt1iGJqhktQTeLskM45hsIN5OhahCCLJXtUI7HWbUwe/ibhxJklVgQt4ybhsUzb4HcFhu0QwmN2Kn5A4bhmDM7Q17hJaAeQ7A9YrAq8WC4jM0jfJP/M3icqRk/G7vbg=="
   },
   "pc_up": {
     "ban": 9,
