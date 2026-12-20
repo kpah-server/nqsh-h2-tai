@@ -72,13 +72,13 @@
     "ky": "YTnhlPrZ4LIYtgAVcJfkQi9vwYex9CNxsvgeDQ8cHryVfLQy1fbH0SYoaCmDOgBrDSu4IjK1I1fvHseD4oJgl1xu15PIbHM8Pxyt5dXXYHcGbBI5Qmrcu5iAdtXxckF3WigOuZqN+xxfm0lOOZz8YsuoGqIxQwYkYXsbSi/BgnOM46ZY7ffJyMlTGAJ1C4Mi0HFnjnMywrKrqy5kJSPGhUGi4CD10a981VMslWPD7FhH7cC08yIy0nk3K4HubkmVOPMuILozw8RaTVMEW8wx/Ci15IVEtnySTWwnXCSd6ddUK8x6TRfCMfPsCoQMxlEUq8u5Afow9cGuPZtbhl6YYQ=="
   },
   "pc_up": {
-    "ban": 7,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-Up-PC-7.zip",
-    "sha256": "451e603de727598492106fb5d62670f04111cae5330feb4d9fd954c26f9972c1",
-    "kichThuoc": 37655462,
-    "ghiChu": "Ghi ten may khi dang nhap",
-    "ngay": "2026-12-18 21:23",
-    "ky": "M9Z/zn/hK7QCUMXfpU/nEQRXLXQGPNgnq5s/INN/c6AJVIaCA/eKXggdHlN1E5K5owHBWw2ZTKYSIUMh0l5umad6wi1ZempOnCT1BVDEjpLxJdotAym5zT2n99TjIqv29l9DPTZAQYNy1V1NVbc0vDtL/g+cZN+P0Sg4DKD1apgkPFzxp7JepHGLounvYUZ21neByc5qGGgopvYLnV/QcQMIRjlHGOgkXn32otdwONa2NyTmf1wAQDPqf2JM85UWmpd5EaWsE2pwdRpmW4zTNvYzIrN6/7NNYfIvO1ueeg0eRNoaxM5j2yUdwVSBLnwMaodXOP4voxK4R/gS447Jqw=="
+    "ban": 9,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-Up-PC-9.zip",
+    "sha256": "5093538b8482fe84b8bb48305ecb92896631211f1914b4e1f84674986e171341",
+    "kichThuoc": 37655809,
+    "ghiChu": "Che do nhanh gom 5 nhom, quay so chuyen sang Van may, menu mod jar mo dang popup",
+    "ngay": "2026-12-20 12:29",
+    "ky": "Fe+BxIKXzy0VebErQ7Z2vyMcdo5twVjhQ180dItZbV6Umt1XMSA98yznf92PlvEWcb5yDstsq+QrXecQntndOMfwUqjPzJRZQgwIe5aQXR7Kxi5rDoNncsMrkdOa0Cfrfx00oDV6v78Nt8C//k8w4ikXbl6UhohnPi0vFxHwc1p4zxZrrigJ6SZoDFlTTpJM9MEfSt7qaaubceMf9zTNHqFk0CnS7VOvRZ4J9F1kIf4oCdkCYkKy/ecZBmPRN/3gRf6+GCJInh6Ro+J0NhhZebjkHxuiPIvtjgIRIV/ztjMYA7ELe2ggHXnSTR+dFPnSFuaukfPPv4klQh73/17chQ=="
   },
   "pc_pk": {
     "ban": 7,
