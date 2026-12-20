@@ -1,21 +1,21 @@
 {
   "jar_chedo": {
-    "ban": 10167,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10167.jar",
-    "sha256": "993da4341b3220c1785563ff6998c4bb9eefce25f36ea84844a93fd3e19233f1",
-    "kichThuoc": 1307176,
-    "ghiChu": "Them auto vong quay hu (Van may)",
-    "ngay": "2026-12-20 17:19",
-    "ky": "HC6cNQ+OIhw193LCnNmVt0uetU1n9aPqWVzmYot3plaUstNW0OH25BR2xmXKeuLt4dd9aG6YF5e3MQxYEsK2dJXv63UAk14W0XLDmlyY87ggJFFQ+cD/PnSPTdaRMx4Jd//MML652qRpnrkyap95OJzTSImYwbblLVHxpXPpjSr96lr/8ektGN2RrZ8c3knjlasuKanw+2N3hv1a9rWgRlcpLY4X7WYw0XXR2os2ByAtsULfLguj3Bx96OdlClWCpz5fGCzxUcxy64j57vaUmWF5dRjrONA9FtQ9/bGx10tB9PjjVjV2XB37wcL0Jvc/xNU8so9mI7MKM3KZ1T7nGw=="
+    "ban": 10171,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10171.jar",
+    "sha256": "b74333182eb42bb2ca4d45d78fc3a379a0cdd7132a657596de9fe1623f3fb038",
+    "kichThuoc": 1307006,
+    "ghiChu": "Vu khi khong hong, tu mua the mua ban o moi map",
+    "ngay": "2026-12-20 18:21",
+    "ky": "ueRPERqafRkrzqtV4Qb0liIFtHibDIfLRCafkHYcXO9BvacOTWQIeKv/8zNtJqr3cN4v7205pVePX/Nq7OG7psntrMRzsIeW2fDbE/TB3SJrBclUmTMx7EnnGxQ1qRtQ+T4jZ5O0FAsjLSHouuFTuasEeDWw9ylldKYBtRq6QiO3GoemHIM5SiW0zW6AnhzYoxSj1dCtLYsD/WZ5LOy0MoOuMdQXGsBrRivJvUOkTnBvvZakijS4517wDKB69r1Zfgnfon8u+TBQ6ax8bVXRdpzCWY5tatxQKVfGwvbVGXs6NRU43yi/Jt21YXT9ANDpdJseiAFdyXMsuKscaYMdtA=="
   },
   "jar": {
-    "ban": 10167,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10167.jar",
-    "sha256": "993da4341b3220c1785563ff6998c4bb9eefce25f36ea84844a93fd3e19233f1",
-    "kichThuoc": 1307176,
-    "ghiChu": "Them auto vong quay hu (Van may)",
-    "ngay": "2026-12-20 17:19",
-    "ky": "PXVJaSQNLEJxatde+85AcedPqV40htaw6sroP57pmQtdsPWzZlHdGdwSl2l/IDxDFEDxtKZKpOwVw2v9rhKjx+htAIjlulu4NJ+tjdVbr1cmd9KiTz2Wb1qviZC/iBr7epZ5TJUH1DSJPaYV4wjdL9gA4qHixnhIa8ifW3Qacx5vrk0KtnM6eDjnkROar81NVThz/6s4CwWioSe/l3ySvjJD0BOnm42j2vgrm8nslXpf60BcUIKN4M2GvtJgOcPZxKdSbn7lR7HfGbqltScEbNUC50bbUA7F3/J/txLS2d0tGK/PvH7NgdSgGgJCvTECSGhEJuhd36rS/K232lzbqQ=="
+    "ban": 10171,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10171.jar",
+    "sha256": "b74333182eb42bb2ca4d45d78fc3a379a0cdd7132a657596de9fe1623f3fb038",
+    "kichThuoc": 1307006,
+    "ghiChu": "Vu khi khong hong, tu mua the mua ban o moi map",
+    "ngay": "2026-12-20 18:21",
+    "ky": "nFqoGyYswPJjD1h/VTqubpLpD5QUtz61+kbQ05ZY8PZxVdzfOqxA8YfBaOnyZR4aqEr/06oJ+e6yFQPDaz9A4gwlY6SgZzJCCMc89C7wm9ECzICazLSfScVD5wHeaO6cLavD8hKbFGq/ZjGeW62ZWTKLUABD0u2pfFpKJqeEhkKCG0ath4AGnor/xWhWLsNGOIFetmoGNkDtHoJd+45xwgY8xEhTjuBlrCft00UMkYdTH2h/jxX3I1dFUTuagGPs7akXg+lokzcVMR968xfqKGCNC8OwFZSMY090jHZt5A/wR98XXoYa7swWv3pQaqb6LX/qXY9gJAeHEfXVXQUx2Q=="
   },
   "jar_up": {
     "ban": 10167,
