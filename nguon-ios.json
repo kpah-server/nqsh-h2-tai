@@ -43,12 +43,12 @@
       "category": "games",
       "versions": [
         {
-          "version": "8",
-          "buildVersion": "8",
-          "date": "2026-12-20T15:52:00Z",
-          "localizedDescription": "Auto hoc skill pet khong con tu dung khi mang cham",
-          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-Up-8.ipa",
-          "size": 20633543,
+          "version": "9",
+          "buildVersion": "9",
+          "date": "2026-12-20T17:33:00Z",
+          "localizedDescription": "Them auto vong quay hu (Van may)",
+          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-Up-9.ipa",
+          "size": 20642975,
           "minOSVersion": "15.0"
         }
       ],
