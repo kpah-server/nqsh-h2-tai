@@ -1,21 +1,21 @@
 {
   "jar_chedo": {
-    "ban": 10156,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10156.jar",
-    "sha256": "84ed039d01fc7708dc86bb4b2c2f58b6c4d74ac04eb0a25cd8c11e0f061480d1",
-    "kichThuoc": 1290340,
-    "ghiChu": "Them Auto quay so vao Che do nhanh",
-    "ngay": "2026-12-18 23:19",
-    "ky": "uQKNz2EMDHzLNJSCBD/xpArn6VwpyDX0fEm1KI5rv3YqKp0BDtWSC11iskFfHPL6DxgOP1kJqYNXOO9Vd/FnxHyyKCp2FeNryvDzTqUya04ykqVkX++5bw4enD/xYyB7Nk66Z2xYSG3o1ioqXcKvOBsv5u2/Tpwly4CD6v1mER07la761/g63U4xB3Nc/N8tt3tWEA3HyGD+t0W+q0AjhNUetmkXO2G9RrwlkvC1HjCKF4RXg1qiwBGsgx4bfcrGvvQFJWfInTaxCMMkMAw3R0JCJbASc6s2MTkzej2TGPj/hwvYPerKwxxZ5Uuq8s2JTLqBKOt0EyGdbpCjiAzw+g=="
+    "ban": 10159,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10159.jar",
+    "sha256": "2a627b733e0eeefad9ab4efa8eec130a008d613017a2f75b890383d58719c3ed",
+    "kichThuoc": 1291628,
+    "ghiChu": "Che do nhanh gom 5 nhom, quay so chuyen sang Van may, chu menu mod can trai",
+    "ngay": "2026-12-20 12:22",
+    "ky": "opRfKdd2QvSX9k0zCEgy/IWEcyM5kuHiGBXbW4efHgm6UZ7C2rZSNSf17sniurenyLo7yQDKWFTuHCqKD/Sf3WbhN6JipB+BPq/ihB5oIzkPQ0wnQ6ZeB2CeEvR9jLH3E2gxXTeyXRMuqb5rVLZhq+5psTCWGQEBbUYjov56VCPbjJ4BD15sbskvYIG49VexBCHeC1zT830U4msvp6+OmncuobIa5sQuwgxNyI9lSFNgwhs9h7vQCiyMdnxsqaCNElBtEBsh3XIWMw6Etq8tOm10qVacLzlXc+RuHF6w/575F4eQYohdcield28aq8x404Pr+XmBnBRJZguiXBjfzA=="
   },
   "jar": {
-    "ban": 10156,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10156.jar",
-    "sha256": "84ed039d01fc7708dc86bb4b2c2f58b6c4d74ac04eb0a25cd8c11e0f061480d1",
-    "kichThuoc": 1290340,
-    "ghiChu": "Them Auto quay so vao Che do nhanh",
-    "ngay": "2026-12-18 23:19",
-    "ky": "N73uDclV19+K7Nw7qsnshVYL2X2BKxlqORUT+lQqOSuOt8R/SmnmaJ5vf5IA7shI6KVyVF2HBVplJ6RckexosGKHeh+r5M89gEZW5Agk7QAwQurmlwjlBSTlBEyoU/dF/bi+k1Mw6f+vIPTH/gBmwG2aJoz/imiM9JOES4bksYAmtWZ6I6Pw0tUuoyyclE3TSBgWgd5iStgp3iufBBUu6ycKSlPGfUI9v3lzMztPUNF78nhqI0nVdhX3Cq78pDCSvy7GFXmZRW5fPm+9xT3g3k92pG/rdOQ3kYIuQxapJ1xMLS4V6UImqwweUGhAyU4Y6F1ItOeW0Odrrb3jPLIIzg=="
+    "ban": 10159,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10159.jar",
+    "sha256": "2a627b733e0eeefad9ab4efa8eec130a008d613017a2f75b890383d58719c3ed",
+    "kichThuoc": 1291628,
+    "ghiChu": "Che do nhanh gom 5 nhom, quay so chuyen sang Van may, chu menu mod can trai",
+    "ngay": "2026-12-20 12:22",
+    "ky": "qXqmLZr+9lKDJFvgsOCDwkzBgeRjeJt6cOs/o9p1kg70C6bZtkdL99gNfqj7MADzUSKEyiXhC4bfCZECdqZ8WKzRw8Z4ybMPTK2e+LCn9nA9Bq8O+ahx09+v/WLWCtJsUWKPVdSCe0qsypgCs6gdH0FNI1H9vUw5DqQUWoyMgZxIPhUi/SZoCEpT15YSgRUszMv1wEhAKlCTQsODMHMo72pD8PlKpISakHG1QbuSGLH6EnGHhu2zqv6WJHHUNQvFK8RS2qyW3aUIjw30YagyCZrOXzGjeFfdpD5+kn5I2HafX7QIi705ZPcH2SoXruOWytdRJabGoC9VOl7JhZJlyA=="
   },
   "jar_up": {
     "ban": 10156,
