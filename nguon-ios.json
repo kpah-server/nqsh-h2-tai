@@ -68,12 +68,12 @@
       "category": "games",
       "versions": [
         {
-          "version": "7",
-          "buildVersion": "7",
-          "date": "2026-12-20T12:46:00Z",
-          "localizedDescription": "Che do nhanh gom 5 nhom, quay so chuyen sang Van may",
-          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-PK-7.ipa",
-          "size": 20635194,
+          "version": "8",
+          "buildVersion": "8",
+          "date": "2026-12-20T15:57:00Z",
+          "localizedDescription": "Auto hoc skill pet khong con tu dung khi mang cham",
+          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-PK-8.ipa",
+          "size": 20633542,
           "minOSVersion": "15.0"
         }
       ],
