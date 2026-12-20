@@ -63,13 +63,13 @@
     "ky": "AYCoPO3TUrWraseORWI14axSbBeR4Q6BGHLiQfvNfkV2u0E6OSqpAimkrKXSxA8R2hkzBx13rPFi/7iiIP/EOdLTTfFFgGaDRfOSKE3klBGEpD+e5XFr6MqZonN3uIg+aE2xtd6I2BwhToNBsOpamEL6aN1tH7K3zb98QDOG3alENNs8XDQ/pv9lyn8pJyYsZmy6KULQ3Z+KbCYBVbG8Xz+5xAruo7bL1UsqVxseWvc2ElCNk2qgQ4jmY9exzTMv/kzTHBZibkR5i88CAOU8Sii5ytvwY4RZW+BTyOMZiCxg0mIfQrogr2IQ3/wy5liyA5yT2vHMfv7moBrv/VbUxw=="
   },
   "pc_chedo": {
-    "ban": 12,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-CheDo-PC-12.zip",
-    "sha256": "4e0bb582e1bd9de952ae7d511dbe88a5c8e41b912196d1137e5aa28663d2fcc1",
-    "kichThuoc": 37658516,
-    "ghiChu": "Vu khi khong hong, tu mua the mua ban o moi map",
-    "ngay": "2026-12-20 18:23",
-    "ky": "DxxBA14rOnIDBqOcr1HkSjHPO04zf3zthF6P4HoKwiZetsBsT81pP3TQw+EX6mIXHLbcj8A1WcX/fsDwUao6Owtkt52vJOtGBOy+HHR9ekErhWgMm8Yy//nGRxkLFj+6fHNPUXrCy7spoeYzxbgFCM/0uV9UZAhMv0GGh1NhRoVcQM1ihKycP6nnj2qUV6SmhiasDUgAiGkan0bpZ7oD5nI2lH6mynao/e8Twj+DfNY7aLA7KbCqPoWz3NnxYDJ6XldnD1S50LLtbhp94ZRUQhdj+bcPTEMbBEzMD4+pKiBbaZohjKzhn5Vt3RCtyOFl17+4ykBjK+lmQgTkj+s8QQ=="
+    "ban": 13,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-CheDo-PC-13.zip",
+    "sha256": "cc1502604ee11ae31841d6becb88ccac5f7afb2ceee2e70af78400392b764404",
+    "kichThuoc": 37658517,
+    "ghiChu": "Auto vong quay hu: cham man hinh khong tat auto",
+    "ngay": "2026-12-20 20:04",
+    "ky": "m5cC7ffNquASiUXRfNN6O3GvwsfSp8mvh8bzX9fzUkMAQaRfY+bMIB/xZjJmttUZtVVIq/6CDylyp/xUXu02J22JNHGJioFw5AdKPAIjdEr80hzcxr8u+AK+6M+GkJN53IgNexH7TQZhJrl/JCyaAiUNRMtW19eIHDxIN6i33gn6assAyyFm3GiKBOSp5iTD61dO2xbyb48uD2LEXOYFZok/sxAWg36DaGh8DJS7VsBaLQ+QdcybFAScas7bHeUQuIrVXhq+1BVwpK0Y/RjbzYxNE8cn6R2AbjXvt4g8uk4zr1kSXjE8Krm9K56WKa+4Lus++fKj1kBGwkL4kz32mA=="
   },
   "pc_up": {
     "ban": 12,
