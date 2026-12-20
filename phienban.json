@@ -36,13 +36,13 @@
     "ky": "qTqgzaEdGOmLykqRyBBSOFpUhUR2Jq7bD7c11HpRydHm1no9X1x1yUzTHp+6sCW30DdT5+cxshdGMvFjvGTSX3MCt+suEjOiLBRwYgkjFKey6QU3HJs0t4yHnbRSNGoftXPTXd6jawGrwa3lmShpw25F/adsoqMTwYzNSgb2AzDpOPSnDMnWuIXeg5qB28C1FL8EGam8sy30kRlQLgx4mx4AzMk8ickQhacMWedxDWssz7XgcQXtyYCq2JNhbEVRgL3vzC+0jGqNCWPt9fjcKZliFUSpm2Zb6pT3Tc0yuJNMAOOX+gyKDybuPn5Pw8/gTjPqjdmTk157mmrYQ2xdqQ=="
   },
   "android_chedo": {
-    "ban": 7,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-7.apk",
-    "sha256": "3f2a1788e5265e788fce11ad81c7e7625b7c79bcf351ce9842fae54271f40013",
-    "kichThuoc": 1448303,
-    "ghiChu": "Them Auto quay so vao Che do nhanh",
-    "ngay": "2026-12-18 23:20",
-    "ky": "h+jvslkvcQcoz/nYqFExiDQ+YRGW159Cu4tJj89awUxSDwtyX3xJw4GhJ6jdiyFvhc/FFInxzJ1s+OOAHwjNKO+lo8nf3aSMXsyawHY1NbCI2LVPh1tQDbsIjvhKS68gHq/Pd1jOGJTN/79+Miz/rA7sVBiCnI9EQis/TAGUBn1KrHv3/d70a6+qoQMQQnccjI7FLApAnYfov5vr6LfhxuQORueGKoMYLh69b9U1KdM5M7Afn9S8YT6AzlafwrCl9O5or+7RXt/U5Nz2B6JO84so2bOrSJqLiuU8jOfYuSC2VRmYz5vPSuQfQOcboatiLOYa4C/yyZfcS4LWJNfCAg=="
+    "ban": 8,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-8.apk",
+    "sha256": "1097612bf0d329dbeb4404b3b097e9adc5f0e4ec7a8c51e596930e6696f83736",
+    "kichThuoc": 1448695,
+    "ghiChu": "Che do nhanh gom 5 nhom, quay so chuyen sang Van may, menu mod jar mo dang popup",
+    "ngay": "2026-12-20 12:27",
+    "ky": "QGi6CQjU8+m/1nxOOQHhGW17j/NWrbv55rqtQBhFenAp6AIZgWnIzkluicrBQ530ngzN7Zy7oDIl/u0X8mfTO1Y37fn8hquNe7x9WTg3bE4mCFt7ZbWt7tAkLaVKwBuDw2sTV7c7BkEGlqSpdQEhvknhJGtmUikl5B9zqRRfucyytmcFLfNz3LUTAuk6EY11wt2hZTF14c4gnzW9LaPbLTtFTDMi2hgchfrrkzhKSQSgPa0FDb0PUaVYEVd4BxV5xEpBUbQYUPJzjJKckyemKbxrH7yPiEF/HHsZR85cataxABAhscl6lPn/6NSbgsCWIZT789IZUnnN29vU9/sk1w=="
   },
   "android_up": {
     "ban": 6,
