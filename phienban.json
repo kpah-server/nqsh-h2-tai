@@ -1,21 +1,21 @@
 {
   "jar_chedo": {
-    "ban": 10182,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10182.jar",
-    "sha256": "fd2ea5eab2f561dac3b648053e55415d69f59a8561061cf4e2e5678c4824e9c9",
-    "kichThuoc": 1306949,
-    "ghiChu": "Nut noi moi ben 4 nut, mac dinh an (bat o menu Nut tren man hinh)",
-    "ngay": "2026-12-21 14:49",
-    "ky": "jTu9jeO4Ox5qUI+5T0pY1vxCAE2XgQ00G7DVbRqOoe3VLW3hm+RMPPb9OJkR6by4vZ+t5+O5yDiZWmR1GEbTQVht/mIgs/AWWSf9UdTrspaWfWZoxBmRXhyB5pqI+hskryFXHGc4g246ZZsFob11lFbtu8ZyD8B8rix0IjKqohfW1kW9xDmijQJTvHVg2sFD9Jj21uOaIRBma/rlAAgOqV877P8nz6Km/xR7tTdARxsJhpYySmZ2UTGIaoqbwDKAidccV8+zbLPEW1HwBnUSj43NyByoHiEYMcqzjO/QTbflQMNk1O7OR5lrnPpSBnc3PEc+f8YWA0TO47Ja1WudrQ=="
+    "ban": 10184,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10184.jar",
+    "sha256": "018857570a275f60371b983ba6093474d0fa0e1d7293b09138224f4495232cb3",
+    "kichThuoc": 1306954,
+    "ghiChu": "Doi ten hien thi sang Khi Phach",
+    "ngay": "2026-12-21 16:28",
+    "ky": "24niJeeWOHw1PN30MNwmmH1vM3Gy4kFt7fAgZGJ2BPcdwStpY2L5TYBf84NX4t8ReGOkyavjJ61noy2YKp7BlKFADOsUfdsMSN+df+C7aAmdF8CkytNYnVOxUF5KIeU+GhjlA8zSZbidIUSX2bM4EuMFpv7QSEuGUz+VYGeLSaeXdVF0N2L8vTtqEASAnEWrWNwyzg+S6/rCbj23xrz+5VPDCuKpQpYmx3hq96Y8I2U3JIVnlsSlApSm+GHi2fm3CdKiVwWbOy7+YgMtDdUn3RnkBSSPLijYJAWKEe0kqR3c4xW1HHt6d5qcDW6cFwNlMpRM+MeY1Kai5cUsDxmbQg=="
   },
   "jar": {
-    "ban": 10182,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10182.jar",
-    "sha256": "fd2ea5eab2f561dac3b648053e55415d69f59a8561061cf4e2e5678c4824e9c9",
-    "kichThuoc": 1306949,
-    "ghiChu": "Nut noi moi ben 4 nut, mac dinh an (bat o menu Nut tren man hinh)",
-    "ngay": "2026-12-21 14:49",
-    "ky": "6DbGpCjLQIb3eTUC27Ew4moiTfXKajFU8nFL4RItLwzJQPiuI8dkGSKrRihKingtIeMoGQbEytF86QlWCKU7jiCUoXl0NNMSDeIWS+gli2+pIpSGk1nuymoV4MesmQ/UetwmLahf2e3B/GINs7Kuk9ZgWkWxUFRyyfDAvkG7KvcYRpEVulZnxLubSGOUJYOtdDAP9FAAF9i1hXNIf5/8tGkixv9KjBQ19OoLQnKKcsVxm//amBM1lhhvl+esM2DhwbbzTlGBWDKHFPEzSlFkHQ4+rkD1FyNNLO5f6K4k0SCrVTdgYtf3kMi8Va9kgCAZE20ggqGIfEQKoqxrLuTrCg=="
+    "ban": 10184,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10184.jar",
+    "sha256": "018857570a275f60371b983ba6093474d0fa0e1d7293b09138224f4495232cb3",
+    "kichThuoc": 1306954,
+    "ghiChu": "Doi ten hien thi sang Khi Phach",
+    "ngay": "2026-12-21 16:28",
+    "ky": "fuNiq4UQiTgnk4JB2OhGjKviLL01QUGJ97ZFwmnYEygN/+BqOgni+onn0qpXbqN4MQqroO4pPWaL7IMYH12TArjcD3w6wJFtUayGVUwc9E4f0mzsrb4J6SdQ7c7AvQBBPCFJCKoP5XI4ry0T+M8HEtse66MGlsFv4QMzPNbtCr6XiCpZNywiGgLX/MvDwbX21pXFPzZt/xq/9Q/a2Lf3AziUp05ftgfdVbs/1jn5a9Q4ejQjRg2ANO6HPl+ehRmiINMTsVNwsxuXj0u+3WqGHri+KWFdZLan03pkqh5odkHrcbvMqJZHp7zF+ew64iSBF/+0iUZIop6Bb1RaYlE+vw=="
   },
   "jar_up": {
     "ban": 10182,
