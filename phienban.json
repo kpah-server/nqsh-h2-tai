@@ -1,21 +1,21 @@
 {
   "jar_chedo": {
-    "ban": 10191,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10191.jar",
-    "sha256": "c3619d4dce7d4f82332e9fe4ca92e8319ab88b053946e58cacc1be9dd3bea82f",
-    "kichThuoc": 1304165,
-    "ghiChu": "PK: bo nhom Tien ich + Load map, Phim thu pet ra menu chinh, an nut Ma PK; thanh chon mac dinh mau Tim",
-    "ngay": "2026-12-21 22:57",
-    "ky": "t3bwSSu9PC7RqzQ6zAxjd/TvA2SW0UFtFmYGIPg+bqp8ZdklQoKCDIV/Pw744Z1LZqotKRmCkd/GX+9Dorvju7yqXwcQMJ9joO41SH3attGT0eqOi3r14uwLM19fdKTD2ynkmQNjWxJFh45+Tg2TtVwuPo2VDtsF2COewsl88NAQdQ7zbXSpuPWfq57MyYc8BoWWm7oY2c1J867Om6BgYeE6+dmMLhVqYOvebvlfuxUjKI7UGghOEhAQsvLiFw6FZy4A3TgWAaijhfvokXuWXgqSih4g9aVMLscUsNZriin2O+n+m4pLQcOEdb/1D+zL1LVptrPkLnwTqxbBigylDg=="
+    "ban": 10196,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10196.jar",
+    "sha256": "221df690774e564c868c9320c4ab75a26a98d6185949b0fd0525bd03961bc43b",
+    "kichThuoc": 1305537,
+    "ghiChu": "Than binh 100%: dong dau, sua thuoc tinh khac, khoa bang ngoc huyen minh",
+    "ngay": "2026-12-22 01:08",
+    "ky": "vy9Ne3WEYejSsUBlPgvSxwcd3B6aCOEH3wiH60jmw0jLeR0iaOlmzd6Lex0t6DEVa4+fP1PHd48JlislrE+hV9zWuXJtXVbwS3VvT368h1Gh4RIPApfvwr8PxD7VBA+iCHBLt31ZLzXnn4yOBc1KDtKaQvphiu7QGp1pGZ/uEIOqL95xZS9r2w63rUULXj6Ns1SAnk/zJfXPwb21k6N0pZbfmnh8zMTla54Y6eX0s8PHxM2s9bYwOSIsQRN0gqoysx4trlo3AA7lf7/CJZi+EP9Acb/Y3VzXtRTRYskB0iFJpE3SKi6cRJknlVEi01cfEQgpkPzZZyGLYdMD22Ik1w=="
   },
   "jar": {
-    "ban": 10194,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-PK-v10194.jar",
-    "sha256": "1b41ec1d8a200d6e63e8a3a83804c2ad5999d508f166a47102198d6c7643e5ad",
-    "kichThuoc": 1304798,
-    "ghiChu": "PK: het nhay thanh skill khi auto click Ma PK",
-    "ngay": "2026-12-21 23:26",
-    "ky": "4XeTm88j6CgpUW5n3wtBlxWfs3WwitVBvOPGssIwgwL9YgzA2a+6E5Hdq0xpFIIo/ulHWydOmFiAWgpBwjPI0sUogdRZwnBkUDpe+Z4UR2PRSs3/LnDc/Nf0VsxYiiVekNTjBHVooJ1JI4k37EFB5BjvljySFb8TiXW82aa1aAwrcKQVMhoZUunSyinXdGWqv6ho8u/DgHKx/sIAbvpJGYpuWO2DPLVLGGIpaITgL6fvDqnzsgQHau4A50Mv2yXUiSKFXny072Lcy1FyGQLiWj1hvInK/2nZHEb0JDbBHu4fnsRobDf3yRYtfbm/dMMvcwiJikaArOCExjJ23eAFXA=="
+    "ban": 10196,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10196.jar",
+    "sha256": "221df690774e564c868c9320c4ab75a26a98d6185949b0fd0525bd03961bc43b",
+    "kichThuoc": 1305537,
+    "ghiChu": "Than binh 100%: dong dau, sua thuoc tinh khac, khoa bang ngoc huyen minh",
+    "ngay": "2026-12-22 01:08",
+    "ky": "WyF0pq67xncIxm4IQSIFkCLP/hhDU9uic/WnqYlEtX3U7Y4d1QzyquFZe7TY7LR+5Ue7s5P3hqrHiOL4Vou4l2EfwdwlcAccNWguIB+eEr4qT5X61RehqdCUGEpbrYjfcMX7+tbGwphHAXcr6augLIdS/VUzdEs2kJxvZHP4BB1lfiS1w1C4lWb4wmZ+H3vmMrv7KPUZ5fI9as6DfeqgWifv9xok/oTDNJnRDfKRjoJ+Aw5lz7gUoFi31yQxUEFoeFw4F7616stjpSG5Md8jH2sCiQGxFc17an5Z7/4Q4oNHTsv5xYBPv/BYhgkr3jC98Z3OXcMHy0ibcMV+KqnAxA=="
   },
   "jar_up": {
     "ban": 10191,
