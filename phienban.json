@@ -45,13 +45,13 @@
     "ky": "RNHjgRuTHuxhfYFqwKEbOgWO42QlAmfaEiUz7Jl5E/zM2sG1dG4tPYAwFmIbphpCe79247G4+1roe21VDwRw1nM4q47ePPQ8602Du/+hlA0kh7PESSWUKuahCbiXvdH9w4ClrtkFzkIpwb9Izxh9YMqyGsrNr65F9HPM4MjwJBRAu4dFkdThW6WMx0iYQZAKd982WRqVyVyQxeFPiZvRgFZNxhwvwn/mOmpbCMTDSHbZAxEKhOSzqZppS2Czw+v94SMq5X6i/aLcXSivn3C8CTxIEVWh/bghUhWaeP74pMcyjVTWKWayGvKQokdzzHDxytc72tSqNYurtmk8VgsxLA=="
   },
   "android_up": {
-    "ban": 18,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-18.apk",
-    "sha256": "1be00856a4c6357cf0b19c6febad425bd169481962727ca8b0e78892d9224e28",
+    "ban": 19,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-19.apk",
+    "sha256": "127da975a1575245923b99071ee350a6617fee5b451cf43e4ec5502ad7305451",
     "kichThuoc": 1461195,
-    "ghiChu": "Nut noi moi ben 4 nut, mac dinh an (bat o menu Nut tren man hinh)",
-    "ngay": "2026-12-21 14:51",
-    "ky": "NTmMN4IRc3bCAwvcxaM/q8fMmsikQaPpb1AqUQ04VOPlt5x2J0pHNmARgzlusbQBxbvxzcBg9jaqzXmHMYFtU9KzWWJ3tZhTt0rjGcSJbcRtRlsa6VVsWpmDEKku9TKV8nYlmx6q4i9cq4zqa98Qpla1Of76Cove9oH+fVkl6s48fnlZM5nARh5XcqVZvBsQ/lV9zP2IKkSXXuoRwK+WBC/CHDur393G6txsDVyzpn7as7gl4ZR4QU8IiYsUHeI4uBM/0tcf2GjW7ItxfaM78WKLxmB2Vs04cffMjN9syW0TiQCEmCJs3XT3/3sf5XMVtXy4I7OMhuvcFEjF8pX4lA=="
+    "ghiChu": "Doi ten hien thi sang Khi Phach",
+    "ngay": "2026-12-21 16:30",
+    "ky": "g40zlpmX5QO00PK/HiGAjke5vHMpWChbRGrfbcu+Oz7eZ1opwhMmTFda8NDzNwFHuDROLAeyAigK1ZDNIrDbBCKXU5fK9mMpAFfghZNgB2xFVpmdEOZepZ4esrSQUJIdabRDLatpAfCY8ZU6lZg3KjbBYk73sKt2Q1xb4nPLQ5gDPinOFGfOEpfz4YFiK9gthNbVTuxSTVxguPfzFF2dW9UkjQvreVh4Sm7gYrEG1Cndi4V4edWYhdkCZKbZYWrVh88BHtbvLKpgZJwguyCYyALJT/T0Wldp93zCRQPCsFW92FFZGX0h3q+zREc6TIa3FEWzJTrdypfvz7y4Z5jn+Q=="
   },
   "android_pk": {
     "ban": 18,
