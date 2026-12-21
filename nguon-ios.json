@@ -43,12 +43,12 @@
       "category": "games",
       "versions": [
         {
-          "version": "14",
-          "buildVersion": "14",
-          "date": "2026-12-21T10:00:00Z",
-          "localizedDescription": "Tên nhân vật nâng lên khi cưỡi Harley-Davidson",
-          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-Up-14.ipa",
-          "size": 20642508,
+          "version": "15",
+          "buildVersion": "15",
+          "date": "2026-12-21T15:04:00Z",
+          "localizedDescription": "Nut noi moi ben 4 nut, mac dinh an",
+          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-Up-15.ipa",
+          "size": 20642438,
           "minOSVersion": "15.0"
         }
       ],
