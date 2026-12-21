@@ -90,13 +90,13 @@
     "ky": "WVoYggz+EyPvlkiaXDfwcMitZqqtHbH6JqxxYgJR0TxNjyYlpEDBlmiHZdOqmja0p2zqxCGALut4g33eW/C4NJtyPXNnlzYj72ZpDbGHTAJgBoEowFxD7ySoarvwDjNc/L5PdgpDkwYoX1n0Ht0L6KHwbQcBLyo5qPYkFkfgKeRbmQDoNdYWjYUlj/eAOpWiO7pbdF9TUMMHM9Mi4spneYlb4XOnmkQa9RA636nzRqQH31rAdE8cWe5v4tQAY1jYpEewyWzwNoPkI8uk4eBJy+o7mPgJTmkVB63zDBXe8yPjK+UCZRCy00bD8pb1pnJGNS1Ul+8WDUigMbjn4QdC4g=="
   },
   "ios_chedo": {
-    "ban": 15,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-CheDo-15.ipa",
-    "sha256": "3e8399ded49d7b5f0c9046c2aab03b8b4068b8b60c8032b0b17b4c7fbf804abe",
-    "kichThuoc": 20642480,
-    "ghiChu": "Nut noi moi ben 4 nut, mac dinh an",
-    "ngay": "2026-12-21 14:58",
-    "ky": "FodqJYEofnnHnRZN7QmgC/iLUCNYxi6bbhnPaAOdVXVQgGJkbs0SfAkr/9ihcZ+Uaxqo6oE0HJjwsSUkCaj+3qvcNS+IjVEwa3mvXP4FRe8WR2cZEqGjFWP4gk8negKb2TLzOoxXdmNEVxXZ/LNzHvdUbLadlxQHDeZreAcAE1G5X96wY8jLn0baw5Pd62YizTKvZ266RdcVD34oVvmnjWvij36GV7UzSX4ZcrCc6v2305/jF3A7TzFxwE0gWK3BxL9M/wnm7deiz5Hk4pu8qHDHW9IGnNgF+KBm4CZ6zUfZuLj48ir/jb1+uZ0WOxTua2zR4CmhF4sb2Bpmg1qpjA=="
+    "ban": 16,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-CheDo-16.ipa",
+    "sha256": "7c5e3b7477c72f3cbaf88882b463b1b45149175eede115c75d21edacf625e033",
+    "kichThuoc": 20642785,
+    "ghiChu": "Doi ten hien thi sang Khi Phach",
+    "ngay": "2026-12-21 16:39",
+    "ky": "M1CHWvFKbvLJNvY0yhD+z6BXNDxlhC0gceNEIRWSKjHKjcW6YsDqeb55QgJpfKM4Kw7NGYnzSmLxs/kHe+nJzmh/70WnzfpQea3tRZGXD4rC9XJqU2IODezBQ/R76K2Je0DT5bEIoxHxgL53C1iFPipvCxdxj2XSbXWmkfwfZTYM/lUqxkH+MUzH/z9sgGJ+VJCetZpUlx//8skUp+LpSb87ey2BUZk/vhFxHnCphAawlPx4f9c/r9hsBgTi3rVjRemPzW4TNBMTX+ZslbTFXcdNms6nO5pE8Z3aiRRkmpqLo9fn1bWGIA2RdGwnOLAgnKjWkVhTcilEPx6uWmr7Pw=="
   },
   "ios_up": {
     "ban": 15,
