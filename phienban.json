@@ -36,13 +36,13 @@
     "ky": "i6b/Gm4mr/MB1lXOrjJT1aDf++Qa4N7niApDUXBdrsz0LsUS/HSSO4A1rv/0O2jL9pGoHZhEsci2zXTWWhAlA96sotbtRQcheeJhAsO6684AfUQ6GxZkEqMd671IIs41KrZfE+XT199I42uUppIT1Zsv6rTKG01lqOLDBRBdp3lBCS5+hl6uYM8tb3Uln7orVsNSVXWrqtGJ8EaeSQApR0n0FsqMLmlfMgR6gLrOXAsegIdMc6k/CGPTbBX37tD1VLmkuO41eqTSc15O9BionX9c1QKvoGJFpNb1lN/vII47ArjjdzfA6ckaznawqsroc1tGgnNiwHDKHrkJBeDEZg=="
   },
   "android_chedo": {
-    "ban": 18,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-18.apk",
-    "sha256": "493c59037637202ff02c73866ea4fb8d87d4d37b107654365d1a740744bbe809",
-    "kichThuoc": 1451547,
-    "ghiChu": "Nut noi moi ben 4 nut, mac dinh an (bat o menu Nut tren man hinh)",
-    "ngay": "2026-12-21 14:50",
-    "ky": "hYQsJTEXhTGKMJGFMMYBEzFY49nmXOAnWSZbOKblTOqVy3HZpCSWQYi4BX1HyeYzsHSYPUkVxSDSPdKFo/81N4hZsrK+6Kxk7LWsN7Sy7We1w16+p9fzR+azAqEMLgkKU7zZRsVRkMBg/EB+9Q9R8fzvhmJe13swgN3JGTIgoOikJJ9soGNrymlY2HhPgKr11xr6KPYqTxoj9dHlpur6RY7NyDIrtpWIa2emVuDGNCO6EbUBUKY/fAVsNVIBkaEUYfM9pkRzp7ArfkAbql4y9PvKku+103n0p9AijAvrBt9bou/yd8MJ0NcJ3QNu+swt6ruylw9BkapL2uU53FDSiA=="
+    "ban": 19,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-19.apk",
+    "sha256": "11209a859b4c2bf19adda8a2edf7d2288c8d1e7d9c059a51ad7cf05e137d4a23",
+    "kichThuoc": 1451555,
+    "ghiChu": "Doi ten hien thi sang Khi Phach",
+    "ngay": "2026-12-21 16:29",
+    "ky": "RNHjgRuTHuxhfYFqwKEbOgWO42QlAmfaEiUz7Jl5E/zM2sG1dG4tPYAwFmIbphpCe79247G4+1roe21VDwRw1nM4q47ePPQ8602Du/+hlA0kh7PESSWUKuahCbiXvdH9w4ClrtkFzkIpwb9Izxh9YMqyGsrNr65F9HPM4MjwJBRAu4dFkdThW6WMx0iYQZAKd982WRqVyVyQxeFPiZvRgFZNxhwvwn/mOmpbCMTDSHbZAxEKhOSzqZppS2Czw+v94SMq5X6i/aLcXSivn3C8CTxIEVWh/bghUhWaeP74pMcyjVTWKWayGvKQokdzzHDxytc72tSqNYurtmk8VgsxLA=="
   },
   "android_up": {
     "ban": 18,
