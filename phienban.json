@@ -36,13 +36,13 @@
     "ky": "uTU0ZYl59T2EwCf91CFymCuY94jjEdb7V2AkQpjo38dxqYe4xokY2VUDRaFfwHIj5HdMyPG0KIabuDlXnvKmga+rPwXsBf7iTrZ58dpvPKLey4z4f6z7AIT5uo7/iHs+SDULEqaOXCJdRXxN0mz61OYI774pC+n3AvkDvBo7vhaL8W/u43JmF3UGg8xV91QsK2LtAd980htTwejS1Iv3urlOsvpaNxIHmYn659jY4t8Gt49QVrRBGwWWxQgftYgZH90nU6pqOpS7HMJ4sQncH1KYkForiG24sgCatD2+IIMDm4Hn94nMJnZ+QmNMwA3AF953lBA5RwlTzuDDJxLZaA=="
   },
   "android_chedo": {
-    "ban": 16,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-16.apk",
-    "sha256": "d109b97d7e88acc9562d5ae5c992ea14dc6a40a06f0bb45d143413c15ca4e8c8",
-    "kichThuoc": 1451531,
-    "ghiChu": "Người cưỡi thú ngồi yên khi đứng và khi chạy (xe máy không còn như đang chạy bộ)",
-    "ngay": "2026-12-21 01:25",
-    "ky": "JAZ4QhHK79NhRApZk6uSaZKt7MpW0uIRE0srGwKDZi6b2xbvIezYJiZrEOrK8RQRRS878SPZUbTy3oLh1cCLK25VPwjhcn+AzYaRbSaA02lkNPu9L2BrCO6BIQigSivs1NUGPfRSPf/xzCr1SEoEo0MZbmlcQ7modfoZ1ml9N84tSg8TID+JCkJoyWSQCueYqvG78d9gQ8wjROAvhRmjiMRJSf4i6hukUkgT28oecf17kWHssNFV44Hezd0ojXg8W8088sbCZu6+pNx2wTQDo9hzLrVCwT7LpLVptYR8JKNwkF1s2outBYN+QU6rymLsfAPC4A6UTYUTCX0UWWKGQg=="
+    "ban": 17,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-17.apk",
+    "sha256": "1afd9f8c3c375d2c9721c7c2f28b514d0a5edfe859fa22c1b501b7948f38df83",
+    "kichThuoc": 1451547,
+    "ghiChu": "Tên nhân vật nâng lên khi cưỡi Harley-Davidson, không còn đè lên đầu",
+    "ngay": "2026-12-21 09:46",
+    "ky": "CAfe5YE7Uu+Sqiwz6gJiVaaEOX4xihEtv5fsj2oiYZvf3xrGyu14wzj9urvPFM5gS6hrIHiHI91c3DLS6cqa9mp/E/CV75Q0CLAsnLnM6LTh62OzAkItk7CJw4TNYUm+0+jz5r3bwCNq2MwlVYMTxCJFECwwwiYqNW9sd2uvBWQJoydDfdgxBFwi5jroFAh3SSQK1vExtNj1A99MM4gqM29FjrjZVGsL5RRc+TuRqV4ATGKnHSaRuP6UtLnsWwTglfjnrXF9q3dM5iuHzDdf1A0XBDqSpx4gJ61vkj3BfENx1IRdgxst0PVP9E8t97+1Yfo6aDMkYHv0BFc3+OxWBw=="
   },
   "android_up": {
     "ban": 16,
