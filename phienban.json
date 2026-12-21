@@ -36,13 +36,13 @@
     "ky": "orYsxCDQJqtwPyHHXIjWlSyJfz15+pbAWsrQjz/tCcskSNJ1DjoZNQ23JWMGrzt1FTE/WiQk/tV0IOf2dlJ6GW/BW+402IPiAe/yuZJ2srq7gUX6gnGSVL2gBM/yZQCIjhyXWFxCJ+UDuwrjDJi8NAYHXsld2egA+8LVdzDlk4KemcaC1yruaYtQgdbKvNQ7n0/8TSExT8W0Ad8bof+UEQSIIXouBZ3rxG3u/+q65qtZKLMD/deE48hZtecUj49vaf/laUKVwAgDvHakZo0Z43lpLgohVqmfsoQC7feYstQr2miT+10Uu6jpXQ1yBwB4WYUIBz9NRfudTPCnqaUz3A=="
   },
   "android_chedo": {
-    "ban": 17,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-17.apk",
-    "sha256": "1afd9f8c3c375d2c9721c7c2f28b514d0a5edfe859fa22c1b501b7948f38df83",
+    "ban": 18,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-18.apk",
+    "sha256": "493c59037637202ff02c73866ea4fb8d87d4d37b107654365d1a740744bbe809",
     "kichThuoc": 1451547,
-    "ghiChu": "Tên nhân vật nâng lên khi cưỡi Harley-Davidson, không còn đè lên đầu",
-    "ngay": "2026-12-21 09:46",
-    "ky": "CAfe5YE7Uu+Sqiwz6gJiVaaEOX4xihEtv5fsj2oiYZvf3xrGyu14wzj9urvPFM5gS6hrIHiHI91c3DLS6cqa9mp/E/CV75Q0CLAsnLnM6LTh62OzAkItk7CJw4TNYUm+0+jz5r3bwCNq2MwlVYMTxCJFECwwwiYqNW9sd2uvBWQJoydDfdgxBFwi5jroFAh3SSQK1vExtNj1A99MM4gqM29FjrjZVGsL5RRc+TuRqV4ATGKnHSaRuP6UtLnsWwTglfjnrXF9q3dM5iuHzDdf1A0XBDqSpx4gJ61vkj3BfENx1IRdgxst0PVP9E8t97+1Yfo6aDMkYHv0BFc3+OxWBw=="
+    "ghiChu": "Nut noi moi ben 4 nut, mac dinh an (bat o menu Nut tren man hinh)",
+    "ngay": "2026-12-21 14:50",
+    "ky": "hYQsJTEXhTGKMJGFMMYBEzFY49nmXOAnWSZbOKblTOqVy3HZpCSWQYi4BX1HyeYzsHSYPUkVxSDSPdKFo/81N4hZsrK+6Kxk7LWsN7Sy7We1w16+p9fzR+azAqEMLgkKU7zZRsVRkMBg/EB+9Q9R8fzvhmJe13swgN3JGTIgoOikJJ9soGNrymlY2HhPgKr11xr6KPYqTxoj9dHlpur6RY7NyDIrtpWIa2emVuDGNCO6EbUBUKY/fAVsNVIBkaEUYfM9pkRzp7ArfkAbql4y9PvKku+103n0p9AijAvrBt9bou/yd8MJ0NcJ3QNu+swt6ruylw9BkapL2uU53FDSiA=="
   },
   "android_up": {
     "ban": 17,
