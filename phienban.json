@@ -1,21 +1,21 @@
 {
   "jar_chedo": {
-    "ban": 10180,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10180.jar",
-    "sha256": "755fa4f26406133843f56ae86e3f6d98b5b6d8c83b3691c10367efa435b0aeca",
-    "kichThuoc": 1306941,
-    "ghiChu": "Tên nhân vật nâng lên khi cưỡi Harley-Davidson, không còn đè lên đầu",
-    "ngay": "2026-12-21 09:45",
-    "ky": "gNATTazOPow+J3gzsLVYkOKdYLTwLnco1JmWyD92g+VbRubzQ5NqbyZf4kER0BFuwbTzPple6weHFUa9M+unqRWLz6CM1O0tK9N7bdYPZhrwisGPq0vvsca0RNfv9Ctp33EbJkvJnLk62q32bcCXawXL2BSLAreahjtkE6msC0tut6MEJIPrduS/zJkvRIB+ZUvar9GbVYzCgcdH+YXOGRyIJ4c50evBHDXId6bKZNOdScXXpUp7iqPwo1oBGcV+ApsIK684HqbuTiNIqM6jMkogJGGvikkSTk5hLr/Z8HoOCcO82NK1WjM1w4dbqR+pTmS0KKgWdvOEZqNGLb2G6w=="
+    "ban": 10182,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10182.jar",
+    "sha256": "fd2ea5eab2f561dac3b648053e55415d69f59a8561061cf4e2e5678c4824e9c9",
+    "kichThuoc": 1306949,
+    "ghiChu": "Nut noi moi ben 4 nut, mac dinh an (bat o menu Nut tren man hinh)",
+    "ngay": "2026-12-21 14:49",
+    "ky": "jTu9jeO4Ox5qUI+5T0pY1vxCAE2XgQ00G7DVbRqOoe3VLW3hm+RMPPb9OJkR6by4vZ+t5+O5yDiZWmR1GEbTQVht/mIgs/AWWSf9UdTrspaWfWZoxBmRXhyB5pqI+hskryFXHGc4g246ZZsFob11lFbtu8ZyD8B8rix0IjKqohfW1kW9xDmijQJTvHVg2sFD9Jj21uOaIRBma/rlAAgOqV877P8nz6Km/xR7tTdARxsJhpYySmZ2UTGIaoqbwDKAidccV8+zbLPEW1HwBnUSj43NyByoHiEYMcqzjO/QTbflQMNk1O7OR5lrnPpSBnc3PEc+f8YWA0TO47Ja1WudrQ=="
   },
   "jar": {
-    "ban": 10180,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10180.jar",
-    "sha256": "755fa4f26406133843f56ae86e3f6d98b5b6d8c83b3691c10367efa435b0aeca",
-    "kichThuoc": 1306941,
-    "ghiChu": "Tên nhân vật nâng lên khi cưỡi Harley-Davidson, không còn đè lên đầu",
-    "ngay": "2026-12-21 09:45",
-    "ky": "vfHpfqlMP8AL6CXfpiDWxZpbloYGFbLlANcIJ5PqNnuLEQAgI5aFFDji3ap+t3j4V+xnBadLr6aNyyp+oA1zbdQnwyFi3PVCyV0CjDyd9kRwO2g5iTbhUf5Yp8yPwn72QZFznId2WKTJ+b6vwJFSYWhPJPLJG/TiqFfUbAJLAdLwFHoLrmYb2wVS7UC+dzz6kwgt8Z9VjDUSKgDbBOFGUCamRPbK1UYQwazEFnozg4st0MLVOd3bhl7WrjzZ/4YVLO1doXtkAqZBXa4TJPJErinxWGITCHy8a/taVOTfzPnmnqlrdWewNEc82yjl2VeZKbtlHu8PXO5T7KpOaAGkaA=="
+    "ban": 10182,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10182.jar",
+    "sha256": "fd2ea5eab2f561dac3b648053e55415d69f59a8561061cf4e2e5678c4824e9c9",
+    "kichThuoc": 1306949,
+    "ghiChu": "Nut noi moi ben 4 nut, mac dinh an (bat o menu Nut tren man hinh)",
+    "ngay": "2026-12-21 14:49",
+    "ky": "6DbGpCjLQIb3eTUC27Ew4moiTfXKajFU8nFL4RItLwzJQPiuI8dkGSKrRihKingtIeMoGQbEytF86QlWCKU7jiCUoXl0NNMSDeIWS+gli2+pIpSGk1nuymoV4MesmQ/UetwmLahf2e3B/GINs7Kuk9ZgWkWxUFRyyfDAvkG7KvcYRpEVulZnxLubSGOUJYOtdDAP9FAAF9i1hXNIf5/8tGkixv9KjBQ19OoLQnKKcsVxm//amBM1lhhvl+esM2DhwbbzTlGBWDKHFPEzSlFkHQ4+rkD1FyNNLO5f6K4k0SCrVTdgYtf3kMi8Va9kgCAZE20ggqGIfEQKoqxrLuTrCg=="
   },
   "jar_up": {
     "ban": 10180,
