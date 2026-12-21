@@ -68,12 +68,12 @@
       "category": "games",
       "versions": [
         {
-          "version": "13",
-          "buildVersion": "13",
-          "date": "2026-12-21T01:45:00Z",
-          "localizedDescription": "Người cưỡi thú ngồi yên khi đứng và khi chạy",
-          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-PK-13.ipa",
-          "size": 20643896,
+          "version": "14",
+          "buildVersion": "14",
+          "date": "2026-12-21T10:06:00Z",
+          "localizedDescription": "Tên nhân vật nâng lên khi cưỡi Harley-Davidson",
+          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-PK-14.ipa",
+          "size": 20642512,
           "minOSVersion": "15.0"
         }
       ],
