@@ -99,13 +99,13 @@
     "ky": "6hseEOja7tTPBdx+2PpC6yot4/mqrgOVXX6xlcA4Z7ROAnu5gFkKgfFXd++Bct2c4ZjKjn9C9aVNJNJHbhLDX0xoGoJ9V052H7IyBMoZxkljQ+mb+L8L9NGhiTZ0sEulxN8Iv7TAQN1dDKefxQw0F+Q7HJnC9V4I6CmKRkahSeAMgCD300eTAW6PbIxzqbGa95NlqTP8tiHBin++IP9nEPqZH1zCw/3WfCKAT4udQ0G5020HHqNw9qwUo/9uXCWMNMazFlPHjmXSvK5R8ywUCHdzBZkIqyO4Xv8bM/GF3LhrzZUU00j9SvMOPgrLXNhT2Fg3T4pJqQQWD2fL+KMaZA=="
   },
   "ios_up": {
-    "ban": 16,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-Up-16.ipa",
-    "sha256": "8b27fdcd58e081c957a487edc42258578bd6868052dea8ab4678001e67df8161",
-    "kichThuoc": 20642762,
-    "ghiChu": "Doi ten hien thi sang Khi Phach",
-    "ngay": "2026-12-21 16:44",
-    "ky": "pRoj6TdfuGA/qFroH1Y8xMrk5z/LHk2EC0nQagqLkwwebZ1ARMvCOFDwuT1VlKUXHLdCq0UCQEhGX6qkcbZFXGtUkQBJFTC6csBPn4v/dZJL1RHhuaQqHfhI0meFmfEhDqxkx4J+ceSVMVJ6HpBa/zOYhcoJXvA3CQdMSiMzqA1O1jw+KDj7u5k0oyCAe2FIieOCpBpPG+wNyLxSyUsgl6Zq/0kCTAnINIKLNB+Wrt60MHWrDJtA9xBWkiME87xommriZNzkD8PndvAmMdnv+C5aIYH9OWlR+buN+IvS2N7h5cpWcyd5fl33x48F9zXvy+pk58hn5JnYqNBC1aqx8A=="
+    "ban": 17,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-Up-17.ipa",
+    "sha256": "8592d6b246604d7a85bdac0568a94e09f9babdb358db338ecbe0bde8e6d0e844",
+    "kichThuoc": 20648950,
+    "ghiChu": "PK: tu tay do sat mua an + dung luon; sap lai menu phim #; PC ghi nhat ky do loi man den",
+    "ngay": "2026-12-21 22:35",
+    "ky": "KG9xR3gIiE2ZkHirY1C72ZfSCOSUWicRDmf+ga1MAbCfbX0o7AHbDVssZm93wAfEhyOuVyZ93Q7esQaKxGBAU3vvWV6b7TYW4eKTo/5p2VcpyvXZkmRX1ZZastzFK32py+l1jsVbaCUB6oLPXyT+iyEUETLw8ACLkRBZbEHOfGh40HQRC5lmZ6nLXv2edandargNPkxUu3jq1rNQOxTwK+I3rMK+seQSaH38hED30NNtkfzY0et41vHrre4i8amTnH55NLzdUuenzBIo4QZZvjoTVodBXWi0ECyAkkKzyj4WXv2AHgmoyygjatmJ9eSUS1LIySVc5Qm9jOhPqfOe7g=="
   },
   "ios_pk": {
     "ban": 16,
