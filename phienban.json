@@ -36,13 +36,13 @@
     "ky": "ki6IIoiQ89Kau4bW0KXou10adcCgZQyz7WYJbZHh+1ERBUmUBZ4KxhblV0GZ2U4QEsom9RXVGPKuikWYQGZY90Qwyol3ggzJqMqwKIO6wZzN9uIbJb2tcoIECIUHBvd5AlUGp7OnC6lrzH11HcoCNWftJ2JuPc3MbmqwdEtQNTH9N/7nVkHoOX0xKP0d+ya+iuGU66uMQ6y36WKJ4DiD622iJdHoiX46stJaq6Hg+xfj41JOq32b/TXFqAzYe2PQKavgl25h9B7a8MNuj5oAltAaeti12CtY+9kviHiYDRk2hBqmVQj5uhN2cDCUQgKJVsKIYAinVZmqG864tNKBOA=="
   },
   "android_chedo": {
-    "ban": 19,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-19.apk",
-    "sha256": "11209a859b4c2bf19adda8a2edf7d2288c8d1e7d9c059a51ad7cf05e137d4a23",
+    "ban": 20,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-20.apk",
+    "sha256": "39e65970ab6a53212b7758efd52896ac31a3deb1adb10aca36c7824814ac6fb8",
     "kichThuoc": 1451555,
-    "ghiChu": "Doi ten hien thi sang Khi Phach",
-    "ngay": "2026-12-21 16:29",
-    "ky": "RNHjgRuTHuxhfYFqwKEbOgWO42QlAmfaEiUz7Jl5E/zM2sG1dG4tPYAwFmIbphpCe79247G4+1roe21VDwRw1nM4q47ePPQ8602Du/+hlA0kh7PESSWUKuahCbiXvdH9w4ClrtkFzkIpwb9Izxh9YMqyGsrNr65F9HPM4MjwJBRAu4dFkdThW6WMx0iYQZAKd982WRqVyVyQxeFPiZvRgFZNxhwvwn/mOmpbCMTDSHbZAxEKhOSzqZppS2Czw+v94SMq5X6i/aLcXSivn3C8CTxIEVWh/bghUhWaeP74pMcyjVTWKWayGvKQokdzzHDxytc72tSqNYurtmk8VgsxLA=="
+    "ghiChu": "PK: tu tay do sat mua an + dung luon; sap lai menu phim #; PC ghi nhat ky do loi man den",
+    "ngay": "2026-12-21 22:14",
+    "ky": "CsJC+8AuEQMrtec/QePW5QEKU/KxEbWC2WjucsjLjdyOK35lj6zs4E2j1PjOW7KgEGHUX/Qz3Xs+VDSIxZ0Y/Yn1WWvDBbihvoJKF/+pe8xM5NVEAvFamfAt8ZnlbygCd4tPt4K2jXw3YYd/DbA7gWW7mRHNym/OL1KVaSjmaxx2YKz8ZgYfxLasxKOTdeGqkxacCtYlp9xLUjyKIqb/1znHBDUv5MzlK9q5SrZQaPkj54fyfti7GMtgTCInl3mSbjyoh5HRe/w0vTKfXAwDVlIeQ8amymYSIIx3OLQdTBMisb/eDiyehuh6A5dxysTPZd3/Yl6tLJfA6yPguSiL+A=="
   },
   "android_up": {
     "ban": 19,
