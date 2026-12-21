@@ -1,21 +1,21 @@
 {
   "jar_chedo": {
-    "ban": 10184,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10184.jar",
-    "sha256": "018857570a275f60371b983ba6093474d0fa0e1d7293b09138224f4495232cb3",
-    "kichThuoc": 1306954,
-    "ghiChu": "Doi ten hien thi sang Khi Phach",
-    "ngay": "2026-12-21 16:28",
-    "ky": "24niJeeWOHw1PN30MNwmmH1vM3Gy4kFt7fAgZGJ2BPcdwStpY2L5TYBf84NX4t8ReGOkyavjJ61noy2YKp7BlKFADOsUfdsMSN+df+C7aAmdF8CkytNYnVOxUF5KIeU+GhjlA8zSZbidIUSX2bM4EuMFpv7QSEuGUz+VYGeLSaeXdVF0N2L8vTtqEASAnEWrWNwyzg+S6/rCbj23xrz+5VPDCuKpQpYmx3hq96Y8I2U3JIVnlsSlApSm+GHi2fm3CdKiVwWbOy7+YgMtDdUn3RnkBSSPLijYJAWKEe0kqR3c4xW1HHt6d5qcDW6cFwNlMpRM+MeY1Kai5cUsDxmbQg=="
+    "ban": 10187,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10187.jar",
+    "sha256": "256a151ab50dc37e8921013c0ec3b866ca43f61d45116d03949298fc0a0a43e8",
+    "kichThuoc": 1307048,
+    "ghiChu": "PK: tu tay do sat mua an + dung luon; sap lai menu phim #; PC ghi nhat ky do loi man den",
+    "ngay": "2026-12-21 22:12",
+    "ky": "vkGvkOMCBfE1pOKHF20F9XhPLjRjb6lFr/4Oha9fVqhbamP85RJ4U0paUoRhHq2lGT6g5IVkwgNQLndne4PuZbYdL9ZlLgsVUgWePU5DpqN3YZelcVyd5JLpd5WUJAvpFFew9J/L9stv38TVmafTWem8vyLw4jcc3fjrc/SG1LOIM0sPV+/pbf8gDkIDqh5E5Rbd4v4dqJ8OU95498bDkMjTOn5LNiQf0/fXQ8cKE0o4DiNx7h6Z3YCuShJsSetaaGvotPIwv1JcIFAgbnh0RZqjCS9zg8r8s3CfDGys1GpUgCphpaY1NEAtLpUw3RtHv5eXGQqAKDpisrcgRBC3hw=="
   },
   "jar": {
-    "ban": 10184,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10184.jar",
-    "sha256": "018857570a275f60371b983ba6093474d0fa0e1d7293b09138224f4495232cb3",
-    "kichThuoc": 1306954,
-    "ghiChu": "Doi ten hien thi sang Khi Phach",
-    "ngay": "2026-12-21 16:28",
-    "ky": "fuNiq4UQiTgnk4JB2OhGjKviLL01QUGJ97ZFwmnYEygN/+BqOgni+onn0qpXbqN4MQqroO4pPWaL7IMYH12TArjcD3w6wJFtUayGVUwc9E4f0mzsrb4J6SdQ7c7AvQBBPCFJCKoP5XI4ry0T+M8HEtse66MGlsFv4QMzPNbtCr6XiCpZNywiGgLX/MvDwbX21pXFPzZt/xq/9Q/a2Lf3AziUp05ftgfdVbs/1jn5a9Q4ejQjRg2ANO6HPl+ehRmiINMTsVNwsxuXj0u+3WqGHri+KWFdZLan03pkqh5odkHrcbvMqJZHp7zF+ew64iSBF/+0iUZIop6Bb1RaYlE+vw=="
+    "ban": 10187,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10187.jar",
+    "sha256": "256a151ab50dc37e8921013c0ec3b866ca43f61d45116d03949298fc0a0a43e8",
+    "kichThuoc": 1307048,
+    "ghiChu": "PK: tu tay do sat mua an + dung luon; sap lai menu phim #; PC ghi nhat ky do loi man den",
+    "ngay": "2026-12-21 22:12",
+    "ky": "ljoLRjnXrUvkeFvxW0JF74gNhzn54/oe5xX9lWIh332iIafOm/4Qk/0kif6xb2yAKGvK1F4amcL8XhGUKezbMwpYsLBIp+AysGdpm9Wm4WGwHUaHPQUDYqWU5gsjrzLWdVuZKr3RSfwQl/qIO5V/AglTUXL4UT2VWLZYbte5hCSC4jZ7yW4p1AtPx0FQz58k4OVmAK4PNZgpd11W1G7S+6b0O5Ur/zIkjzkbo1WDMVK1Cv53FWdyaYBIkPJnDF5ZKP0cQqkh/hv4mS9FBdjUwU3gb/mVuYJvGc0h2F2x/V1ukcfUyBdKIIBcAiWTBRfOPjP1P6vtK65W2gEMk8YU9Q=="
   },
   "jar_up": {
     "ban": 10184,
