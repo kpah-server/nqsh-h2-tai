@@ -54,13 +54,13 @@
     "ky": "HxBG0JqqMazzJ6TRPtPjPp73YV4FcRqrw3Eq/GiePJpAH8a721WYk4Iz5SetZ43/pfHnIZnX4GIfoBKox/75EhKSnRWh5HwbIbGdsjesKVuhn6CknWDPIbbOdH2JeY9oD/dcDd/GRCRVWpA98ZPvE++tG1kL/FskAqV86scZq9GIsrxrLRW847LsdhUpKQ60OILVsdRQwEMHmBlb/KAsoUBWj9D5yrodJOJWV8jzl1XQrMhyI7xz3zjRhvJXqXoJIsR0WLYnvw4W+KLapVarW0v6xiYUvd7YEIlqgjVV0A41wd6ANXMH5lNB+Pvu+vGW1x8lSeRny5GxlyRvpE5pjg=="
   },
   "android_pk": {
-    "ban": 22,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-PK-22.apk",
-    "sha256": "9428295e669fc133bd2c916de6b6e31fd7ed2d6b9968afc43e6f5b566a92e6d7",
-    "kichThuoc": 1466795,
-    "ghiChu": "PK: het nhay thanh skill khi auto click Ma PK",
-    "ngay": "2026-12-21 23:26",
-    "ky": "iaEmlPUDMr7blS4jdYUYb3xBHW7LEuQxp1M07lMAYv4eA3C69A1/W8m+AG+gfZYqdoOgzcPBQLdfuHHGiu5DQwOvqnrFjt+je09gu7OIMdvb5Ps4um0+t6jVp+SbEVmEGKcKYTp0ea1/Hl8hJV9zShuvANhRsiYvxwRvKQhqB31YWp27NfoUZecNzO+Ew8uwGZiTObx2GC0a3xP0c39ILKZBXC4kVlRDupaYNsBQs4rvVKlDMTgPq9R7TuGgfBmO+33+vdnT6jsstR4SfiCs89d9MnFuT+n+no907bWy4bl5bAxtEPAyKkQeqyUjvRQUT97xlH1u6ip0Gb5w/n5hyA=="
+    "ban": 23,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-PK-23.apk",
+    "sha256": "6b67ff4fb438063c36e5003708f7aaff08df642fe183a5093be689a0397b8c1b",
+    "kichThuoc": 1466991,
+    "ghiChu": "Than binh 100%: dong dau, sua thuoc tinh khac, khoa bang ngoc huyen minh",
+    "ngay": "2026-12-22 01:11",
+    "ky": "V/1e8/ZkxMYlibIYtqZ9zQJuiXWSHXpFx14Y4Vw0fMQRMOGPLTic4/SlyZHexho0S0K/wH1Q+IuSErAWmXcouLvU76jov0bGYRcO1Dj1G87IIjqvV4KP+Vkdub3QO3hsJGYiqyudzvooXyEDfbIy1slbLcvQNVWdT8kJwz8CPVunptksJ0b8+F3LUqjtdjBIoqmnofLyFMq/R4xTTLQ16AGRfIuOMj3iR5p2wRbQxeXTUqPVG7bdSbKujrPfixqaZGEIuKxs+CrmiURuhi2WbUrbUXzr5kPJW2IPGaUqzMiSKKjQ62b20WjoOhTASuJOKXqg4HOLGEX1leHgXaI3bQ=="
   },
   "pc_chedo": {
     "ban": 20,
