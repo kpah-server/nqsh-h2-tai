@@ -63,13 +63,13 @@
     "ky": "V/1e8/ZkxMYlibIYtqZ9zQJuiXWSHXpFx14Y4Vw0fMQRMOGPLTic4/SlyZHexho0S0K/wH1Q+IuSErAWmXcouLvU76jov0bGYRcO1Dj1G87IIjqvV4KP+Vkdub3QO3hsJGYiqyudzvooXyEDfbIy1slbLcvQNVWdT8kJwz8CPVunptksJ0b8+F3LUqjtdjBIoqmnofLyFMq/R4xTTLQ16AGRfIuOMj3iR5p2wRbQxeXTUqPVG7bdSbKujrPfixqaZGEIuKxs+CrmiURuhi2WbUrbUXzr5kPJW2IPGaUqzMiSKKjQ62b20WjoOhTASuJOKXqg4HOLGEX1leHgXaI3bQ=="
   },
   "pc_chedo": {
-    "ban": 20,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-CheDo-PC-20.zip",
-    "sha256": "459d9049c10dfa976e72aa0d3fbe3cc9e97dd3d96f8727717be8b115fb861221",
-    "kichThuoc": 37658512,
-    "ghiChu": "PK: bo nhom Tien ich + Load map, Phim thu pet ra menu chinh, an nut Ma PK; thanh chon mac dinh mau Tim",
-    "ngay": "2026-12-21 23:01",
-    "ky": "cRiOpYd2kPbya4pekz8CWaIaIkAUg5S887L8u7dLZczby5b9xvVrxb+hzXIHQVDzgAOnAp6dpgU8BF056bK0KIZS7EOXPLtR1x+RvHTayBF9bOb9M1dVwrQls6TwgbruCyrq7o9JieDIoQ7WGcYni/6zqTWEyNniUB79eFMUL5zPUy2GkQ6KjMnWMirI30IjJ5R1jxOyoebYOq+YJo01ZFzWDUlLVDhe4trso/jocZZxUxmugp52leQIxKJKbwohJPcW7nrVKJwQiKhHM5TzY3VGV8w0U7iVdmlZ40UFgeYMtW3fSeiX1tdcTl92FItoD3oBsru9Y5zs8bwMnTIxUQ=="
+    "ban": 23,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-CheDo-PC-23.zip",
+    "sha256": "ed3f8a438121617e11eb7a231c5113e011131b830edee13450e9831e8f246f5a",
+    "kichThuoc": 37658728,
+    "ghiChu": "Than binh 100%: dong dau, sua thuoc tinh khac, khoa bang ngoc huyen minh",
+    "ngay": "2026-12-22 01:11",
+    "ky": "nl6bcLiLK/2qFUb0QO+Zo4QbY4nFIudUTFz0gAVmM+rRI9qMfbiJqHW0/yavmwZM8ZhdqRKZ9tCF2b8udSWd3e16Yp9YYnkUi+/AAJj5L9PlaglJkIYRR5M3DIDfzlInhVFQ0tndzq+H+jT3FMeQaFwQJqXN9KAUmbW80t6jMT66Pl6MF0A2VT6OoTNnICgkzFbOVxiToisRz82w/Ec8wa+e/eigHSeM5/WtGvHFCZ46VBqpBdX4WSptjn018/9DNninjBED9qi3wJQRDYrfZiLMZtwtGOXttmcKZSjC9nf7MacysyKzhi3H4JJS/w3aiQOWq09PUbr91bzRJEHHsw=="
   },
   "pc_up": {
     "ban": 20,
