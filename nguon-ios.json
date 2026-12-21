@@ -18,12 +18,12 @@
       "category": "games",
       "versions": [
         {
-          "version": "17",
-          "buildVersion": "17",
-          "date": "2026-12-21T22:24:00Z",
-          "localizedDescription": "PK: tu tay do sat mua an + dung luon; sap lai menu phim #; PC ghi nhat ky do loi man den",
-          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-CheDo-17.ipa",
-          "size": 20648974,
+          "version": "18",
+          "buildVersion": "18",
+          "date": "2026-12-21T23:14:00Z",
+          "localizedDescription": "PK: bo nhom Tien ich + Load map, Phim thu pet ra menu chinh, an nut Ma PK; thanh chon mac dinh mau Tim",
+          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-CheDo-18.ipa",
+          "size": 20642843,
           "minOSVersion": "15.0"
         }
       ],
