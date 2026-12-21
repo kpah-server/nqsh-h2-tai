@@ -1,21 +1,21 @@
 {
   "jar_chedo": {
-    "ban": 10178,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10178.jar",
-    "sha256": "f57e64a02246647ee60ab81c0988edf7cf9d49563e7cce9fcea3e36ea9606160",
-    "kichThuoc": 1306917,
-    "ghiChu": "Người cưỡi thú ngồi yên khi đứng và khi chạy (xe máy không còn như đang chạy bộ)",
-    "ngay": "2026-12-21 01:23",
-    "ky": "zaP4L5Dlum0QwjMKTeG982r8A5lQW/sxZjM8eQ8oaErgyty8ZVGYIcGN/ELjbMVpfePLXdWeSSQy0qZ9dZePIk/kHV+ZY2M7CvgLPAN97hjtGc5FwAwXCx5ohlL7b6O03NliGkFGOMxn2PojIPF69rqBY18kXGM9drpacqD8j7eBU9BZ1Hg+JyoIDTrI4pLmpWagvuyucKlqAh+FgT/UJPTkWLypzx78AoMevXGovoFW6DqFs5bCvmpOi3bO/G+Jf+PPk2gbqVUf+ROU7rfXTnvL+vdQMSMpGlCVojS9RhZpeYJSKSQgj5hSN67U33O6wxdPvPx+ywSAH1PxFXkJUQ=="
+    "ban": 10180,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10180.jar",
+    "sha256": "755fa4f26406133843f56ae86e3f6d98b5b6d8c83b3691c10367efa435b0aeca",
+    "kichThuoc": 1306941,
+    "ghiChu": "Tên nhân vật nâng lên khi cưỡi Harley-Davidson, không còn đè lên đầu",
+    "ngay": "2026-12-21 09:45",
+    "ky": "gNATTazOPow+J3gzsLVYkOKdYLTwLnco1JmWyD92g+VbRubzQ5NqbyZf4kER0BFuwbTzPple6weHFUa9M+unqRWLz6CM1O0tK9N7bdYPZhrwisGPq0vvsca0RNfv9Ctp33EbJkvJnLk62q32bcCXawXL2BSLAreahjtkE6msC0tut6MEJIPrduS/zJkvRIB+ZUvar9GbVYzCgcdH+YXOGRyIJ4c50evBHDXId6bKZNOdScXXpUp7iqPwo1oBGcV+ApsIK684HqbuTiNIqM6jMkogJGGvikkSTk5hLr/Z8HoOCcO82NK1WjM1w4dbqR+pTmS0KKgWdvOEZqNGLb2G6w=="
   },
   "jar": {
-    "ban": 10178,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10178.jar",
-    "sha256": "f57e64a02246647ee60ab81c0988edf7cf9d49563e7cce9fcea3e36ea9606160",
-    "kichThuoc": 1306917,
-    "ghiChu": "Người cưỡi thú ngồi yên khi đứng và khi chạy (xe máy không còn như đang chạy bộ)",
-    "ngay": "2026-12-21 01:23",
-    "ky": "btOix8gMDUq/+hQsyqp9vpzrp6+gMYYbyrg0U/zhY1BmKLEpWXywO0rdnNubf6Z8xz9zXfRqLLEvb1KuqGUg2ctcpNoCZFeqHWm89q6OS3dC/n42+DiR7ig1fWdNaSq4F9bpPX0aWdUocYJhtzJhvrQ8nxmVogpiNAfR8dAYOnuvr4D9Kyd32g6c/fb0zigJIcWaPOP2YcPHO/V+Q8fw4d1J8GGHevtnAtEgQVL/Dp6WqW1l22Q3lIicSLnv+Y14T0p2ltogFxgfUx1UucL/+j/XihUOEJkVC75Ac+GWx2etw4cYnAeRidlwJQR5SFV+j5GNXCSicBI4qW/wBeX2Vg=="
+    "ban": 10180,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10180.jar",
+    "sha256": "755fa4f26406133843f56ae86e3f6d98b5b6d8c83b3691c10367efa435b0aeca",
+    "kichThuoc": 1306941,
+    "ghiChu": "Tên nhân vật nâng lên khi cưỡi Harley-Davidson, không còn đè lên đầu",
+    "ngay": "2026-12-21 09:45",
+    "ky": "vfHpfqlMP8AL6CXfpiDWxZpbloYGFbLlANcIJ5PqNnuLEQAgI5aFFDji3ap+t3j4V+xnBadLr6aNyyp+oA1zbdQnwyFi3PVCyV0CjDyd9kRwO2g5iTbhUf5Yp8yPwn72QZFznId2WKTJ+b6vwJFSYWhPJPLJG/TiqFfUbAJLAdLwFHoLrmYb2wVS7UC+dzz6kwgt8Z9VjDUSKgDbBOFGUCamRPbK1UYQwazEFnozg4st0MLVOd3bhl7WrjzZ/4YVLO1doXtkAqZBXa4TJPJErinxWGITCHy8a/taVOTfzPnmnqlrdWewNEc82yjl2VeZKbtlHu8PXO5T7KpOaAGkaA=="
   },
   "jar_up": {
     "ban": 10178,
