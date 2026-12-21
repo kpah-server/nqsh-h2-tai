@@ -18,12 +18,12 @@
       "category": "games",
       "versions": [
         {
-          "version": "15",
-          "buildVersion": "15",
-          "date": "2026-12-21T14:58:00Z",
-          "localizedDescription": "Nut noi moi ben 4 nut, mac dinh an",
-          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-CheDo-15.ipa",
-          "size": 20642480,
+          "version": "16",
+          "buildVersion": "16",
+          "date": "2026-12-21T16:39:00Z",
+          "localizedDescription": "Doi ten hien thi sang Khi Phach",
+          "downloadURL": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-CheDo-16.ipa",
+          "size": 20642785,
           "minOSVersion": "15.0"
         }
       ],
