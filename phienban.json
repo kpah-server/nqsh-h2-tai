@@ -90,13 +90,13 @@
     "ky": "MKGLOhOuKEFn22NpLZBBtqSkDdedsRiB+moApkfbeTPYta5gPS0UM7VtC4do8vKkzILGkosBdFdMAYHWoHNovveHubqLBazVSUoK0p1hOaLP3WfaSDBL3E8uA4dmbWO7AYPzb7fXKuP4h1hndp5vymxHK428HCZ7xZfCNkR8O7XvFGMHrpRlao4Pfcmk8ZzkWwxmDkmHaeQcoRiAzpIH1yVgE+sidrrfVFIXwLOURcPd9poMNtnDUVrUsO4ouwAxm16j/d+HYjNjXmcYqEwKcrD8I2W5poYCzq8pQa2k6DfTxxq4/hi0/AfabAyUZIeJOCkyV7y0DXs856d14pRTow=="
   },
   "ios_chedo": {
-    "ban": 14,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-CheDo-14.ipa",
-    "sha256": "c4f5735302368ba1f476f812131067bf4bf0c926aeab51db29f668d3954ce2b5",
-    "kichThuoc": 20642547,
-    "ghiChu": "Tên nhân vật nâng lên khi cưỡi Harley-Davidson",
-    "ngay": "2026-12-21 09:55",
-    "ky": "tD1Puka57AxxiO9mpZqj7tKPZablNcJdggnlT8kN3gP3zbCM7jf+jnIX90s1UgoZExnmQukG+8J8nd9OOITH2i3SvAqpR6pDY95CvTD4GRD7Dp4ElkCUq/b4Ii6Cj8K21TZRWeLdkmz3/Czd9rwtgW8EukPr2+13lV9uKN9Zu81mkEE5E/+9fQ57zSbO9BssyG4uuDPQK9FPzpTiR3k4bt1G1pOW/HjjXtz5sQc9vzy9V3ymz6ixm1LiGqnYWEHvtLTClS7IPnFU0+8A2g4QanwNe1J31SMXYul+2lWOXtY2vdVE8IH77tuulXRG7VP2HsEC/cVNfX4vLfvXl4rx0g=="
+    "ban": 15,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/ios/KhiPhach-CheDo-15.ipa",
+    "sha256": "3e8399ded49d7b5f0c9046c2aab03b8b4068b8b60c8032b0b17b4c7fbf804abe",
+    "kichThuoc": 20642480,
+    "ghiChu": "Nut noi moi ben 4 nut, mac dinh an",
+    "ngay": "2026-12-21 14:58",
+    "ky": "FodqJYEofnnHnRZN7QmgC/iLUCNYxi6bbhnPaAOdVXVQgGJkbs0SfAkr/9ihcZ+Uaxqo6oE0HJjwsSUkCaj+3qvcNS+IjVEwa3mvXP4FRe8WR2cZEqGjFWP4gk8negKb2TLzOoxXdmNEVxXZ/LNzHvdUbLadlxQHDeZreAcAE1G5X96wY8jLn0baw5Pd62YizTKvZ266RdcVD34oVvmnjWvij36GV7UzSX4ZcrCc6v2305/jF3A7TzFxwE0gWK3BxL9M/wnm7deiz5Hk4pu8qHDHW9IGnNgF+KBm4CZ6zUfZuLj48ir/jb1+uZ0WOxTua2zR4CmhF4sb2Bpmg1qpjA=="
   },
   "ios_up": {
     "ban": 14,
