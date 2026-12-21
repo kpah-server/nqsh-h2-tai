@@ -54,13 +54,13 @@
     "ky": "IhH55eoVZ7KNaWCLml/rxjzsG47ZFDFwqXonPyjSMFe64wIu8XWLEqJrLrZN9sM6uXbwXfpOwOtaFz+ALMxIc066nGgDpPRw69kjwu5cmcX3TTS0ri7mHtXy2LKRSatfwjpJJo7TicRSYtQ9JzJYUWDdddZfnksieZBlQMGpL1UGyhtAW4z3EsDdcEFIT7+a7M47FN1zNOvd0HeNAMWEgIan3njrwqqktAvfzvqaF4Sy5zlWtiOI4fcgTbe8WBfpB7qvPgaqM2aDvfKgwULQFqvwmj1htBa0Tgp5usUQGH96OOKUtdt/totGrO/KyqIfDskkfTmdRAJgwtVgny3ULA=="
   },
   "android_pk": {
-    "ban": 20,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-PK-20.apk",
-    "sha256": "d7aa41533558005efcf5f8fc3882c90e38fdb4112c857af5727a820804b6cd39",
-    "kichThuoc": 1467707,
-    "ghiChu": "PK: tu tay do sat mua an + dung luon; sap lai menu phim #; PC ghi nhat ky do loi man den",
-    "ngay": "2026-12-21 22:15",
-    "ky": "nGDUNDiK7Q7ZboPr8Mpa3RpbzwjsByAJc26cX+2qfnwEsKTr3YmjFI6Zwwan5ItKcKiWdCmflAXZHHaOcGShpwmn/M2vOGWHgY2QY7ONkKDRfi3TO45kYPf6eT5Z6JpBVZsfd0MeI4l/BaV1s06JJ6Ikt7dhI6N2A9W7OF6lhvqzLX98YVGrJLzuK/VfSxRo4tYIKI41upgbuqxTCq03iTVwLYKv5/IgphwPT6Bs0MNn0WlyxzAqdL/Jtz6lbqTAk3XoWUATrxCb5miKVIwSc2qYNyrXz5hNAoZSVofb0kT+HNWOet4gMNbsxqrpt0tGnNAjl/10/dTvTXBHTIaeCA=="
+    "ban": 21,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-PK-21.apk",
+    "sha256": "ee7e6bb25892c93271a5579c6cd4a1e65b6444b335fe343d86fd2d85825eff42",
+    "kichThuoc": 1466943,
+    "ghiChu": "PK: bo nhom Tien ich + Load map, Phim thu pet ra menu chinh, an nut Ma PK; thanh chon mac dinh mau Tim",
+    "ngay": "2026-12-21 23:00",
+    "ky": "dTAeelCqZ97vg+ubvhtI3S7OtP5WLpSf4m0Y6CrBGsm+eROpaez8r5qZXys9wdceWt0KnoM3RK6Qy0Sb+xcdDCefVZ6De2lE2Gd+jaOrQGLZZdUFr5caBqj1CPd3hLw8HerpEi3LPJ/qNjwB1J3qNdyVIxliE8Ot6lCPiqRFUhEMISBMApCO13azCpDMj56KNIAXe2s45lbfHhBcLdIx9G76GIZKkD7FAs9j6oKGrIMfte5us2N9tP/dR8QOSUphu1XEG6TVA9fAwagn6NgOKle0PdIxTHjYBH6hbd8Ee9CFhzW1LVvTtdVQ3njlLwtpcVHTEzN4Cn4+wZKNHfo0lw=="
   },
   "pc_chedo": {
     "ban": 19,
