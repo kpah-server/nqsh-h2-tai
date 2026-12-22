@@ -45,13 +45,13 @@
     "ky": "yk7xZAk1BewJ5jRdjImRxs6jeyYQF1mix9Y5zqodPw2xHxq74ZSBySmn2Sjnur0ktJmUhllqBh/sna3a/CISAya9AIACHxVl2JYJ73/SydSdyFHYJkwKQT51cyBBAZGICrnTgF/cVFgiTYQ7KtMUOiTVjhMFVeGWMxmTAqpmYqDmdKVOATQdGIEMCJp1gjFiMkpzeyuf++UKOMUggnkQs1LqXYNCOykIA4UIAqYCmfEFpUm1eHFI6W+CeYG7qtMfOzbASoiKK3tbhu+zz29rtALz0ntlt8Bd8GkZeT5UppjMjPlmYfF4e4kLikCi4dSR5e8rF651bZnaRkSPqacAhw=="
   },
   "android_up": {
-    "ban": 23,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-23.apk",
-    "sha256": "ac46b59a42d4ac222b068710e2d7f25c78287c742388e383994b4fbad9df14c1",
-    "kichThuoc": 1461467,
-    "ghiChu": "Than binh 100%: dong dau, sua thuoc tinh khac, khoa bang ngoc huyen minh",
-    "ngay": "2026-12-22 01:10",
-    "ky": "HxBG0JqqMazzJ6TRPtPjPp73YV4FcRqrw3Eq/GiePJpAH8a721WYk4Iz5SetZ43/pfHnIZnX4GIfoBKox/75EhKSnRWh5HwbIbGdsjesKVuhn6CknWDPIbbOdH2JeY9oD/dcDd/GRCRVWpA98ZPvE++tG1kL/FskAqV86scZq9GIsrxrLRW847LsdhUpKQ60OILVsdRQwEMHmBlb/KAsoUBWj9D5yrodJOJWV8jzl1XQrMhyI7xz3zjRhvJXqXoJIsR0WLYnvw4W+KLapVarW0v6xiYUvd7YEIlqgjVV0A41wd6ANXMH5lNB+Pvu+vGW1x8lSeRny5GxlyRvpE5pjg=="
+    "ban": 24,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-24.apk",
+    "sha256": "32d7250f014b0c7d7199cab2d50a36bcf5c48ad5d59524f2ff5eb2349f2d0143",
+    "kichThuoc": 1461591,
+    "ghiChu": "Sua chu vat ly, auto cho pet an chay voi ca ten mon moi",
+    "ngay": "2026-12-22 11:48",
+    "ky": "vh3LlWwC6k4L3gM4MLtBmVbyBcEMr8VWnBcehEFlZV48L4PQ6vwy3rZfrwx8UDw7ZY34zQ7vRojQXHMS7W3SEWdJ5H8CvGlzr5elnNQeICiUHdIzfsCvZBNYksADTk9zvnYe2DymuQCPXOASDO/jaIrjH83PPaWktfLhNc99Pxw5utaYEox3Hlxcut/4tt9O0nMzlnM3jZCYXioLo4zUHr6RA8AlLVX4SLdN3nYurScVwpE+hl461nzS3cNZB74vES8stwAYg0UlYSYODDwTugTA68vrHMKwn1VNntHLvXl/ea1VGpqduj3Gn82hgsaadBR8K0TxSdgytqCaOcVX2Q=="
   },
   "android_pk": {
     "ban": 23,
