@@ -36,13 +36,13 @@
     "ky": "y8PQf1WqM4ruVJLfwsL1Y0ybw+7QVEn7hT0lLDYZKSMS12tX7J/BlOJRzf7Cy14MSpkIct5wIs3lOXd7Lb5D/J8kailOfFbNkNdJ3940IAUriSED9BKnpyRgOLVQpeg4WOAg6AMnCOu5Zqyy4vdN6eK8zWgIzBgJCZDPpPt8k/xVuyNX9zcPZ7AoXfEO07/QM+8e0hsSJiGtiy0KCuFck/hqjxkH8brTDQkj+/ouaH53+U/yBmB26Qk3qdFxifNaQy0Hxn9iZ/hmK0BN+1oqe9txLfyo14PRiq8rhEPB2kEJaj63mWLNdFgXOPGirxUEP+iPZjv0n0Vo8DurWLKJ8w=="
   },
   "android_chedo": {
-    "ban": 25,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-25.apk",
-    "sha256": "f94c7c8ea6ccda252ce2a36950d72dbb0caefe4dd90f3ed87e481e2c85d09f88",
-    "kichThuoc": 1453219,
-    "ghiChu": "Them Auto an nhan sam trong Che do nhanh",
-    "ngay": "2026-12-22 16:42",
-    "ky": "Gq4IQDxTBh072caB/8fuWMmHV2tBdpJlPJDgxoawgHmdVAdilG9c1XnbPM2pE1UoP1HHeaZJPDtjtkxQpBInOJDvAC4e7PMdN2rV2MC1HaE7eGFhExWF1W1SkhQ9EWuWylFW+EZBcszdZVPgcp7yDz8B0w+2zTSDaJqsLR3Uog6PJDW/YVMp9VtkxjriG1VXdylfJDCy/JbAP8VO1ZPOm+2f8N7bAvK9JIrac+pEOw3X6oStlk6B//TqLSmcPsII/kSYzP8Of5nV6Nbq6IxUsiawk/f2My1XEB3Wyu+ZS05Te8S0H5EDOZbqtuoQkSk9d/VmitkwyPj+02UJ/fGjPg=="
+    "ban": 26,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-26.apk",
+    "sha256": "fa63d2796777667780dbaaad462c7129af3c26a3e4099e9abf211b048f1f618a",
+    "kichThuoc": 1453287,
+    "ghiChu": "Chu cap do khong con bi nut chat che",
+    "ngay": "2026-12-22 19:04",
+    "ky": "dXJdUobMTHCUX3CTS9y61yz/qoeLZCfSybC+7o6+J+3WQ/kwQDMEaKZhUUF0eSBfpDLRadzUuMPFczA5fqpFfi3cJJ8G3QeO9l0k8/QL6QnY2jqrXqr4ih4FzbxIjrDHQEZq/pJ0JvOwIet4Sbdnc7AZdoQaVN+atrNXmDZH/tWJtX4eMGOoiribAY+Wa5t8/DCARtCfHEQRRsiLLQcBr3vL7FEBQW5cFawuglMiKWOEbeZkCvA0hL4OEEeQvoPOzp7CdjHnDySRKXkhA+dKy0QvfC4Bmr/mmzfEidDe4AzsE8rzZtZM33QEx+baYq6SWPl93xKODCW7yRlBIxxYuA=="
   },
   "android_up": {
     "ban": 24,
