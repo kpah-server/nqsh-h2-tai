@@ -9,22 +9,22 @@
     "ky": "zbajoBnrUsplfTiv/XfDT1WC0wN93nWia0lFQyhsXgnDdmFfXyWfg2RSJBEHLFgW1l5/jyaT7w1EebH9xV3TCa/Oqb2JANr/Q5M5lDd3kpad8qKVkI/ROqysppENg+cKfTjGm9GAbDRncWbwfQDHl47Ic7InfXO/dxlhMG/lJjfFkFkinFukQIh4DkJMLCRkDIhGcI41XLSSholvJ6ltCxCZ0wRHiAlV5TVAFXlNdoJJg0+H9W5/sY/PjNiRE8Y1wPWg+ko9dJeIWfHSXqYXBTkKWboCP5ptKdMo9hiQHZILnEgo36jajiL1RlgDhstH29vb8ssDtLrJqL1MlDXwjg=="
   },
   "jar": {
-    "ban": 10935,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10935.jar",
-    "sha256": "5d4310a7050723d720b14fb9c4cf77dd8993c8d78398d4e448582380b340cfa9",
-    "kichThuoc": 1308824,
-    "ghiChu": "Sua che do thu, sua loi mo Luyen do tu dong, sua cham lech o da khi dap do",
-    "ngay": "2026-12-22 23:17",
-    "ky": "w48i1un+CTmPrTMqPNmkKa98ysce83P5BVX8GdnvO1W6MSu+gtJG3BdOz8WwMFH5xJd2Z2YAsbG+Y/+5WNzgG4BYyeFsNdoXxcggH6WBFzAyj8TL9haKKmrWENNOwPQHqgxiYIg4WUONja/bIwp6v/tgcRtQxRuOnSVZv1GagRhc9fMCZCRM3A7tFdgYPVxecNNANeopwzIIgViMX2AetdiBHggk66JGBdq/IDj5838idB5ktKM87WhKpFQa5OvZFv+pLobDTzr+5/beaxfm2OBw2I9dSsacQ1Vtui94o3bNbA2F3AQI+iWW70m1tFo4Vzs4IQHLfJwwwSAWHOfA9g=="
+    "ban": 10936,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v10936.jar",
+    "sha256": "9bb63285b35dd17fe34b0095aaf15e7d4c89e5010255b55db876d12ad47471c9",
+    "kichThuoc": 1308822,
+    "ghiChu": "Sua loi mo Luyen do tu dong, sua hop do thu, sua cham lech o da khi dap do",
+    "ngay": "2026-12-22 23:51",
+    "ky": "3G48/gJKiJyobev3Q7hCBr3UW1vHFIxEyMNEEzBfYi/maiKkuDDyHlJ68yEETPFKoJb+1Y4cmlYjLvnJBeVIvc1Pq2jW2n/9JvQDXcL3bFcyCHDiilkEVxN+MW4pDSF4QZbHXlKo+42Mw+YD61RaNk//BSU1O7CKMzBWdEzOm3oJ4pGG/7DdbdfJts9z5f5q8JRS1Q1YpQzfJznx5raCcRL9NnZajeJxoOPjR61x/EtkeyffcndUsUwbOzXsjpTUmOjsjaEzWmhFIq5UArh8tqMUEwQb8rq6mih5HHEf+j6MxIZrn9VYrSxuk4L+ZXB/7BZO2JS4ZDiMxx9OHOe7+A=="
   },
   "jar_up": {
-    "ban": 10198,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v10198.jar",
-    "sha256": "c64a101d71d7e18126029902f68996a65d9cd2350e5c742a086c11eae0fcdd84",
-    "kichThuoc": 1305613,
-    "ghiChu": "Sua chu vat ly, auto cho pet an chay voi ca ten mon moi",
-    "ngay": "2026-12-22 11:46",
-    "ky": "hZEtQlDfTKw1pQG0muQqkVlicvB2xNibkzEleOG8s0bLo0Y60bUM7F/xSJPfMTQZt+NLyzr1H61MdQI9i2+qOkHQJU439vep1T7vhBkDoAzQHjUJuPauw3qdYg98Wa5bBvdSgFVd1NsHzQ0ybXDjh9YQFK/4aL/ryO3cYHpU6Q4tVBT2DSlPBd4DCyVuY6fdFizEXdRFRAsi1sWdRlWNQl9ZrWMeHGbqNA3WPbwLSYJQlQtgx++l0ySAg38LDmc7QOiom4d/eOCSosTAKCxoTJ1wYm5lU9Vhn0sSMOwnVX9xGdODpdbZWdVet7ohZ69UG18JgnuabIWhthlc4WnMPQ=="
+    "ban": 10936,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v10936.jar",
+    "sha256": "9bb63285b35dd17fe34b0095aaf15e7d4c89e5010255b55db876d12ad47471c9",
+    "kichThuoc": 1308822,
+    "ghiChu": "Sua loi mo Luyen do tu dong, sua hop do thu, sua cham lech o da khi dap do",
+    "ngay": "2026-12-22 23:51",
+    "ky": "KpOis6GMbB9sEgZK+fo1wwIs/c2JWe6vbLvk8aHAkV0CKQyj5wn7L0xIx4UTpfUX4RBjcVuLYi4jlvqEzwAGJR4AzGyGD7dcbMEICpQhAn5MRXEM/p10uWUFnyLICZfwj/d/UXd80/OLaxnRql5PKu4X3o9lu0AFtlqUBxbLVKpUKiRftQe+LP7xUpig743kkg/RTwvPS5rxsefvtuki2JgzpX3KwoQ5R3n/loVWBPlup519Nc8OdUP3dgI9p/dt3L8qEq1NQmRjleDLyx/MrAqLyCjSth5WKe5eTP2slVDvY8Qky5SnNDkFFJmSGIZ4aMrUlnU1ETbfuJalL6Zu5A=="
   },
   "jar_pk": {
     "ban": 10198,
