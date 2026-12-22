@@ -63,13 +63,13 @@
     "ky": "xN3vt7up1J1UWZiGIWUOc02x1qUnNNhwg6t3DH/yZliqyb3HapBNCiu786fTEz4Jtkok3JnmqJhODO4ryN/DSXiWpse+3bFgRFO+/Q5K4RlwsNMPQRzSUaJgNFZaMTduYcmpdut6hI3V35cRx7zrwJDfPNAkygGpJiDGOW5AeRJe2S7pV2uYYJaRpctdKY6f29l2unUr940AgWEqxgXWDT1PMjrzP/Bln6/97RULT9gseNrNCv14m/32tALfyrOhMqSGQkgkm9NqPSPnJ2nHB9uEDJWdRK1v44+y7V6+NP1j9M0JACRfgwr1GJRSTYZBDnQ5AAjshLw/MVPHkRZYug=="
   },
   "pc_chedo": {
-    "ban": 24,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-CheDo-PC-24.zip",
-    "sha256": "7ca83dd2da33af5a7009687cafe50fecae67d42ea773dfda35ddff3f86bb470a",
-    "kichThuoc": 37658699,
-    "ghiChu": "Sua chu vat ly, auto cho pet an chay voi ca ten mon moi",
-    "ngay": "2026-12-22 11:49",
-    "ky": "NnUvB+SNVCeacYn9WFeB0OujICph4hDqnv0rWLs8Cfed2PvSMQJvFOXp+1WZPkLTwDU9GpyxIRFZK6CRqmBr/uTZIW2Eau7JAzb0Ev/NvnZ0WX+GKVCfNkRsQxc9ewQv3+4zR2b77eQMqEMzmomO1eE7dc7WLzpQxY0Wis5f1NS51eypJuHotQ6kBxiQHpH6Vzba+md30a45FOwghPjjPPpFPFCUV/TGgb8zur/6CGKblGqx6X2mg9skLYbftIC7Xi1jLNkaMxzIZCNeCiI4nBvOgs0u4rc/UqZD6Zup+Zsn6Qhc+3HwskRx9XByOFl1U5KDXOza7D72Y79QOI3ssw=="
+    "ban": 25,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-CheDo-PC-25.zip",
+    "sha256": "e2fc3974239400f5f5489a4a8b1065e42910ed396518cab7b1e195c540bf79ca",
+    "kichThuoc": 37659680,
+    "ghiChu": "Them Auto an nhan sam trong Che do nhanh",
+    "ngay": "2026-12-22 16:43",
+    "ky": "IDAj1ogU8/x8MlQqoCvy4tY4Vfh8Q+ecYIrMM8/Qs3TplO00RVjEntsR7yMHu1+pHLL3e+9GgZOlQ89lMHe5VXRqIMvO1tqXBpjNEVnnYKykXkkXOjMvFacS0K8U1cMtePwaHma+jyTEN+EzpMBxekaVyvXTAvM/QRbc57qV8s+vkRxO52FLN+MtShmfX0mp/Wn4E4ZeyEmzxUqPC03Th3OCNMIaPeEr2+n9b2Ds0QtjeZRbOR9SEI7mk2F9tLbw8p1AUN85gMHhcFVrSC8d91F9SHS0HLhL57K+sy3/9YLXN/DNccsVyxDqKfisZ9CIKTOfUe0U6X8O+S60LuDi6A=="
   },
   "pc_up": {
     "ban": 24,
