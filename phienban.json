@@ -81,13 +81,13 @@
     "ky": "goqbrKVrKj0CjOr2ZYIQei2wDUMN+lGlrxonvFljP9HbLjbysRt0aQ1tHoTMSNkJnE8lugTs2HNuAoIFpoTI8uVQV78aodao1sgI4aq5sFTCTDzFbPQw04vkowFcubSU7OF4hUb2bX3D449gK56jqZ697kT5rzIeLuUOfnVS6S/yUW3JIi8+SG40rNsXMrIwwyq+uhyq6efb9YFmEPhRK80fo8C8oRbfuxN25NS0Zf5nMBwWgpdaSKW4cNAVApB3Fw1u5MnwbSpMwy/VGHFtxLSyE3kceIdNMx9bvldIqiyoTtvwuA0v7jgT2nP2FiC6MCDTAh9zttfIHmFapoSw+w=="
   },
   "pc_pk": {
-    "ban": 24,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-PK-PC-24.zip",
-    "sha256": "f671fde98660510b6c8654241d3aef188ebf98168a395575e6eca5f91691038f",
-    "kichThuoc": 37657907,
-    "ghiChu": "Sua chu vat ly, auto cho pet an chay voi ca ten mon moi",
-    "ngay": "2026-12-22 11:51",
-    "ky": "j8auAFYwU2v+iszVluEPKvG+FeI/CKHgmlcPp2ROlBm+0ICBTtIoKrCdSxPvyebAtsgcq9WUQ1ejSSUiytWtge4nslgr9EFgQMwNttYLV6jy/nbF4BqHggcHeJz5CVrt4vczSWy7PE7Wva1x0sCSOyf1RD/4fr5H6+mWPZEzp4bh7zVcK5Et6MwST2WM6G+t6uxtm5/t6KWfAmZVAkXo3FW85BO0P2DDQMlW/j55FB9MeNyr3UqqtfHNb3czCpF3u4j+mR+NMZTaiDfMl3gJdK0E4kJS9Lz5YFKlulH8OJh6sIlGo0Qxr5EvsL1/QPI4XnyvbKyeqBuD7scpM6BjWQ=="
+    "ban": 26,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-PK-PC-26.zip",
+    "sha256": "e41c5a06aaaef55c364c204cee505c5fcaaeb6468dd744a6340a1988ba8d970d",
+    "kichThuoc": 37658863,
+    "ghiChu": "Sua loi man hinh den: dung yen treo auto qua 10 phut khong con bi van ra",
+    "ngay": "2026-12-22 20:46",
+    "ky": "wI9qSJiQ4PQ/L7UVi1DjK6VhY/B2WsMtNUHkeLhyQm/hHGkRHFjj7KULCH2aqgoPZh4NxD4iN10PBh0iuo6Of0gxr5E2BjBWuSZV713rVr8mVZM0JCa1rcuem/r2tUQ4T1J2kCPl1XCLWAvbaNNja8F2N9YWhAsz01wQ428MgeXdegLWU6hfP7T36FffSAKdxtwp4u2Ujhx69NrsQkvxVkD2sFDFFcMAZb2xXAWHUKZvkMHrEpPQvesdwEgjdib3wyKGmnvuEIZht4cR/IMrXOuig8mi17iiv3hxNPPwPsHDW88n1eMVtiFPXKL52m71i0784OmUjy6xA7EyT0jJxA=="
   },
   "ios_chedo": {
     "ban": 18,
