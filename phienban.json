@@ -1,21 +1,21 @@
 {
   "jar_chedo": {
-    "ban": 10198,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10198.jar",
-    "sha256": "7b9c6400c58ae951fefb00fa60eac3382004f84dccec1afca09a1a1abb7c3ec7",
-    "kichThuoc": 1305612,
-    "ghiChu": "Sua chu vat ly, auto cho pet an chay voi ca ten mon moi",
-    "ngay": "2026-12-22 11:46",
-    "ky": "BYaYU8rDKWrRl6mQM5nOerb1f8fQvNPsVeSmzsLg/D92lulznvDbPQWTvBvOCn++vvms+R/yFDzN2LpKZPZ2Pv4sfrWMgdKsju2VclLsPMCJXstcAbNvHD5e8psmS/kegHivDNDIYn9IZsehgskY9NYcaEPu2GDPpjcM2MaUVQVyjV+kX2IPzVfjusMmgqhlNLQ2nrTRl5oRwzC4qCCc47tNTpURrvYeGweQGyxXDQE8GrhAAV+8rGmJ0Z1LuPfxxvxP1LlvlSgmtxVkMsiI8w0DVoDBiKnOiFrO7R9ooHab3L8GKA3yOgx/Q1IvjrRlNNOPVv+lmlxSeLPPuSZ0hw=="
+    "ban": 10202,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10202.jar",
+    "sha256": "1923e9928dcd636d74577c50f6afb1b3d039ee074362998e187b9aa0469d70f1",
+    "kichThuoc": 1308521,
+    "ghiChu": "Them Auto an nhan sam trong Che do nhanh",
+    "ngay": "2026-12-22 16:42",
+    "ky": "SnRtsBSAmw89LygU9LrzYlFin6tefahqwzZEPOUICFBFTy6PWCKoUH99vmh+36g0JKij8X42jZLAci4vpJd/4vg64nELlcywRB9r3JPdwvf7sdVq6MV/c4KzpYiumIOWWRAYM1JfAx6Rng3tKlUxNKAoZwMzZZRrm6yr2jBdTL4LArgq4T3OqaYL3dATwaGkHho+G0+XkyOgKHe2LQqFkNklRk9TWVJsKkL1WY5tg12qKPzR1TzePGSQiOvqdHATCRbVR0NYhQRdlOEIfhJg17PZ7+Ceg5OVxwHB3FVF8MDgoqPUNp/NuaBQXnQlkK1kxsah7Qk6ncOjfMaB6vlW4g=="
   },
   "jar": {
-    "ban": 10198,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10198.jar",
-    "sha256": "7b9c6400c58ae951fefb00fa60eac3382004f84dccec1afca09a1a1abb7c3ec7",
-    "kichThuoc": 1305612,
-    "ghiChu": "Sua chu vat ly, auto cho pet an chay voi ca ten mon moi",
-    "ngay": "2026-12-22 11:46",
-    "ky": "VXcstYHr/8WlpyJaaJvCdrTu8yX2lhlt0/TiCT+zRaCz2COtu1Q7eS4cgvVyZoKZWPH4rfA8fzoJkIcZusjLTPGbr+G8Zbi3jFwKgXiGhMVZfplWeONMdJ7AZYVGmMx3i3kLTumOUJRV3e5+wGW/pfl5hJgLzUbyrVj8Od4aQvSY2FXrJ7bwN65FzGUqZRNCbAv26ngsn4d8mO7ZDTPdjArmmH2FV++sqdjzeYzivLU0q4r7oR6UOA3Qlh+JfeYHK8Jbz9s2b/PvYmtBMSn2HqYdOaZLWljaY0MXKHfPQtaF/kVfByS7IMHopxCrcEaz58AekQEBWjlBQIBJP0bv5Q=="
+    "ban": 10202,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10202.jar",
+    "sha256": "1923e9928dcd636d74577c50f6afb1b3d039ee074362998e187b9aa0469d70f1",
+    "kichThuoc": 1308521,
+    "ghiChu": "Them Auto an nhan sam trong Che do nhanh",
+    "ngay": "2026-12-22 16:42",
+    "ky": "fCloAfaB/qUQzgAyjB1llfr4RZcwTVKTTHJ9n4KlHr1knXWyfgUTfSFLbG4eFXG2/0Rmw+ntV/Negm8AvnmU2dpIR7qL7Za73oiDxnIiJetVw1EA9yS+pk7CSG/cSUlv3+aU/BCQt0o1NrZw+ZsO9V2zcP05CkjuabYznHShCkPzJCgG8zB7eRJLFgAxSD3sRUJBKxCHuAjIJWjfQCBvLjt4RQzlMJFAS6VaEUAm+Y4DucaS5cAkqasOedpDx57y9U8eL6bhGOJ3/8o7VlkPGYshB27DRhOyGT4GWTpy3NlgIFBuoxFUzIUTbKsvmwQtVEKuaN2333Rt0bzqUahZXw=="
   },
   "jar_up": {
     "ban": 10198,
