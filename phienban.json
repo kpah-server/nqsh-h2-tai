@@ -54,13 +54,13 @@
     "ky": "xUpp4SUT9bc/+YZ0L5d9vu8MaP1ExIT/28EF2BNGqgpUXef3vEfpmcyv16nmgW5aSZlLif97GNhTIbnBrdVAeF3tiaL8XNvBj54AsQ5KvoJkGRvi1PuU2n+COset9fKCmGEmh7sINUp/IlNAe7XUADJOalW5nymYAaba0X0/GWzyBiRmFzDyh8f0MQdsF3ZRLX/iJNm3kTRFynRxx1OoWnvMbukxnBFdO7tC+QWS/Nk3dxvkG8SvPsnZbk+/qL7B1hGGEL7xMOXRwdNtHhha7Z+7uMbLW+Ato5b4NPfDqqkSHqIoGQdlGVGj+K5MBTvMnvGzRzZBSPX1g9uI2xFM1w=="
   },
   "android_pk": {
-    "ban": 24,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-PK-24.apk",
-    "sha256": "b5da7bf5732923d1a954aee2d1ced19f020d697344196451ccdfc1a99cd6a455",
-    "kichThuoc": 1467175,
-    "ghiChu": "Sua chu vat ly, auto cho pet an chay voi ca ten mon moi",
-    "ngay": "2026-12-22 11:48",
-    "ky": "xN3vt7up1J1UWZiGIWUOc02x1qUnNNhwg6t3DH/yZliqyb3HapBNCiu786fTEz4Jtkok3JnmqJhODO4ryN/DSXiWpse+3bFgRFO+/Q5K4RlwsNMPQRzSUaJgNFZaMTduYcmpdut6hI3V35cRx7zrwJDfPNAkygGpJiDGOW5AeRJe2S7pV2uYYJaRpctdKY6f29l2unUr940AgWEqxgXWDT1PMjrzP/Bln6/97RULT9gseNrNCv14m/32tALfyrOhMqSGQkgkm9NqPSPnJ2nHB9uEDJWdRK1v44+y7V6+NP1j9M0JACRfgwr1GJRSTYZBDnQ5AAjshLw/MVPHkRZYug=="
+    "ban": 28,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-PK-28.apk",
+    "sha256": "467df0ffa614b213b428108407de8cf728dbf22e810681b7e881363bfd40611c",
+    "kichThuoc": 1468279,
+    "ghiChu": "Chu cap do khong con bi nut chat che",
+    "ngay": "2026-12-22 19:06",
+    "ky": "xFzBOeh+MS+v7CPqT9BtGT9TwignZMb5SS627WOojGcmohOnEJacBXquGpwfmW5Kxbs7W9/g9SWSGmki1js+2MUQT9PmlshOcmU0UDjjERAnIlXI7raN1qRxKYXIEmZ+sMw0klOS9vWvr4cjpjlT7wGvjo+eVYZrMBvDoblNRs4+TVHWn9a7bwE0gL0imkpz/vhZbJcj9WMtOeo+jJrL28Dcw6JKXbGfjnyzXdEepLVvLjh22FYHn+jm0Dq/dh8bes65ZwmYCqXpTVpP9yyuR8QbBHT2tV71+GsNR8+nGfA8nMbtTx2Mcnvvoyv7OMamZQ9eEtLW+tA6mVRHodAEdA=="
   },
   "pc_chedo": {
     "ban": 25,
