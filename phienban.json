@@ -36,13 +36,13 @@
     "ky": "sEd6jkKjjeS2ZaftkhGrQEKP4EslD7zBDD+3/+5OSMs/RZLSN0i7IDbDyjJmIUPoWlBPCiuxJ/HvcQrR5NW4Y6PiRHEB590aBrqpXwMVvqoso87vsb+/mvosgMc1j8HQ8+KG+Y2SX9AvuRhiIuUcvQxvKO/EXxwD65tkYMiCoP3RU41BDRn5vwxlnr5zmeNLjAQZpo9GUpxBTlTsd1wWnX4CwxIFLN2T46FPTzG7sIFk9QwyArC+KXNhiK5h8YQ4EpmLhd1/uIhKYvJGH6Sn9Vi7LRH462XFh3SpVrMaE90m8fDqk/mkMGeGapTjNuhWKL/vEIrVi8CUNo6qfc9fmw=="
   },
   "android_chedo": {
-    "ban": 39,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-39.apk",
-    "sha256": "57cfa06eda1b6fd1c3e464755954f9150e9030523c8f648083b35964c5a61d05",
-    "kichThuoc": 1453699,
-    "ghiChu": "Sua loi Khong the ket noi khi chon may chu, nut Dang ky mo trang web, tu vao lai game sau khi rot mang",
-    "ngay": "2026-12-23 17:00",
-    "ky": "yCe5Up+w2sC8veb/fxSJp6d5w8faPbF2XU07DHpMWKC4VmAckwxy0V4ps4m/YY0IjK5KC7eyalpjHRU/cCRO73JnLXs3++nrCMIa49pf3tyeO8ChfPzNtsMLUE2DB+7s/nc5IwJkpBromCk0jmNZl1gzNerZPzFT5vUHrV0WhSoGaqQoY7z9SjqTh2B77JLWBgt8QD6zJk93pVYNaO7tTRDh0jxEBmEkE5l3SnywQrginOsKnWXRr5PAo1IJCsp7dE1tQoyj1iUJChEHdFMAZxMRokSzrSwoi/Ofw76I0BkwIDA+zfgvkphInLL2u+ZqyEnT4BdoUqEbSD+9Sx8YLg=="
+    "ban": 40,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-40.apk",
+    "sha256": "4bca5451ffd3dc4aae816068831d777d59e4462a3cc006f232d5f647d1aa1a41",
+    "kichThuoc": 1453935,
+    "ghiChu": "Auto nuoi pet khong cho an than khi, than binh, Nguyet Linh Truong, vu khi co thuoc tinh, cai trang",
+    "ngay": "2026-12-23 17:53",
+    "ky": "yvgsmiOmkGCay96iY3MRji852N3tp7UnXw1VhM8dmYlSF3krQyqKsr03IeSkgfdQM4LqzGnPKlYJH2N3HeDHk/41KmmTi0Up4Wh1p4x4UNmG6aKdM5iPh1FLaio0TjqiP39H0r9JvUF7wN0Ey9UA+mhhb4cl1y5QpozEgJzaIxtps/vpIbDpHRLil9r/h6qMLiYrkDsbfBtbM9TRdJaFFMp2ZZLLcWBqnO+VZvKd0Ntj620hO8hoKIU7t/EEO3hiJpDRyyRafasZ92j2kPMLMJIib9gGrMAMYpz5nlePX8/t4PmYwaKmE1svltFkdXEHd1ndcyBlylDxM3bhT/BgEg=="
   },
   "android_up": {
     "ban": 39,
