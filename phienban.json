@@ -1,21 +1,21 @@
 {
   "jar_chedo": {
-    "ban": 10948,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10948.jar",
-    "sha256": "c75b96dce812d0b9beb41d0c8bdb7fc9bc12ef4f7c3957116af79d8c2b269e32",
-    "kichThuoc": 1308000,
-    "ghiChu": "Sua loi Khong the ket noi khi chon may chu, nut Dang ky mo trang web, tu vao lai game sau khi rot mang",
-    "ngay": "2026-12-23 17:01",
-    "ky": "Esb1Lx2XVZ+k70+tj/GT2CbHrunBSi5X/0VQd/w2YGonEViCC5dnhYipa7dBsVr3yRaMo1FrY1INqK+GaFJHc5OM7fdJfiW9GA5GxYFhD0q64tPOEzBtN489jhUPajx0i68mAHtoxQ6NL0QC6WrvR5OKPd6tKKZdQRpTKocHemxBGzgVXO1L16LN78YNVx32sQM7m2xrJ8SmB5mC+onwZQtX4MCjn+Frw2yR9qdGVLQSWlwiYXq7wUncjZUssRA/AoSD3YVoLct2W3OPvOgy6iC+Uu3NxFBLSYYKuVpLLvXiZjYihfEmbrvanz3ijWaHq7WblOvrLmx1fy2vKpZtlQ=="
+    "ban": 10950,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10950.jar",
+    "sha256": "9351d5fcde2fd55b4121514a369c707da06a665e323703da6b8fce2ac75ac9dc",
+    "kichThuoc": 1308208,
+    "ghiChu": "Auto nuoi pet khong cho an than khi, than binh, Nguyet Linh Truong, vu khi co thuoc tinh, cai trang",
+    "ngay": "2026-12-23 17:54",
+    "ky": "RdMo6808XbEP0v5Muc39CFdePU2qdIZRz5kvZq6h6JdcxMI759KR2Ie6S0KD/KtlPwsJbyTfsBxhLZjOOMsmlbkPhbYWwjWUWh6cUf9DGgnth1Doezsf6YAk5MMns6bN0svLC2049iyILO8D0PJUrimx4eblrl8nvhps2/dP8OEBytze1Z3LtjIzcfk2Op0JvnEb+taY/uxEbz+vOagpWmjy0X4OpQI5DlnhSoW5SVQTsYQwxSoyKmtFrPdLfOfffyvBosN4WCuKhOizKhsicduC3AfJyuaqwAOTg3RujN3sy0MHNxoRVb11Rj18cfEWFHUQAii0TTzuCuHtMrTWqg=="
   },
   "jar": {
-    "ban": 10948,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10948.jar",
-    "sha256": "c75b96dce812d0b9beb41d0c8bdb7fc9bc12ef4f7c3957116af79d8c2b269e32",
-    "kichThuoc": 1308000,
-    "ghiChu": "Sua loi Khong the ket noi khi chon may chu, nut Dang ky mo trang web, tu vao lai game sau khi rot mang",
-    "ngay": "2026-12-23 17:01",
-    "ky": "6bSKe85SEeFbrtUXgMf8MfeMaguQxHE+RHQL49rtODBFx4oTmzOQf1+GlPNBpSrzi7r6fh37/mUuWA2nA+Kydd+A21R8ajGi8/3KH1dDtEJc5mEHFv7Qh1SAm515a/qHlgLosk1ADhfpeNKUeMYhQMHd3i6DGf9oLbwIlPSKYSNEyQWUtIXB1WlEHZtY48E1h7RIVUpI/SoOsZSOyWzqpFrAj1nGIoZc/dF7TnY4vrqE7P1EzVCjQBjqBSWnN/TVFOWn84Nu6HfzwHvZ0lzv6+wuJw4whkjBjim2kej9nDOnARJ0r7HPXOeNsUH/i3exUBiF2a7mXH7V/YIxCjg08w=="
+    "ban": 10950,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10950.jar",
+    "sha256": "9351d5fcde2fd55b4121514a369c707da06a665e323703da6b8fce2ac75ac9dc",
+    "kichThuoc": 1308208,
+    "ghiChu": "Auto nuoi pet khong cho an than khi, than binh, Nguyet Linh Truong, vu khi co thuoc tinh, cai trang",
+    "ngay": "2026-12-23 17:54",
+    "ky": "HYRwMHKeb/WwMxO2YomoYQuUJzLMNh0H4fSiJHjtHz+EhtYgj27+9IXWdI+0mDcrl7sS6472EPEXQYRDnoa2eVQeEPx17xPMlWZVf6kcoJ53t99r2l98zyaP9mW0HZDYDoqaHnC9En2EuFp0mC0dLFRcJNl0akBWXxXSki9h7MWH396J4qBVp9JXR75azRpRh02ONDl00NDAlSsoQCJZNdVBM9wL7PJ/+WzvOhM+Ug8UcoYibvjrE2tKuhHr8hSUcIBDwSCGpDP1VH+rN3+2sbTyzyvJ+bCzEbK0lgVXV7ZsCrtk7FAmRa85z1R5/vz6gCC4qh/OSM+ObgM1jWL7Vw=="
   },
   "jar_up": {
     "ban": 10948,
