@@ -54,13 +54,13 @@
     "ky": "dsKL4HDnV+RN9SqaWhSgB+ApWhz9S9lGpBhj/y2aJRNNpRep9SBrhalLcjnNyoy2OJQFxj3Cq4xyP17xn3fIfv2Ql5lvxv4V3+i1Lzjx3fdVeHEDt4NMrkvRWik6AVia3nHpLijjaDVP8XISNdprvqYnmS9QeA9gVC5mN/qj6USamEqiERAV57IZVu91ZgysWRDLnWMGUwTt8G6StdSmvsb54e7hHAI17WO52qQw0YstVAYx+kUfgQJjO+vnw18U6D9ZwMfqW8+NoG6torXKCWasUbi8gUoWFLgeeGZBeo4aAnsqGnoPWiHaiPLcVsrpzNk9QmWynvCzSH/kCAeRxA=="
   },
   "android_pk": {
-    "ban": 34,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-PK-34.apk",
-    "sha256": "415c66cad06eab553fbe2671735e7f73e1efb2baf0303584951dfb23283f0935",
-    "kichThuoc": 1468407,
-    "ghiChu": "Tạo bang được trên APK (ô nhập tên và nút không còn lệch ra ngoài màn hình)",
-    "ngay": "2026-12-23 14:15",
-    "ky": "JEudeQsovKEoYDQ5MipE7sTHUHpYQl/z2d0nyLCM9K9CyF9R4xT1mA5rpMmGA/cE/SkMoEy+vXgX9C9AIXjK86BuYbcEg1sKCGd2WsXPNfkWMl/ap4XoRQLELTlj8hj7smEPEIZ9dg+LDhysz9DWdQJrAjjrtwCRJlo5FC570qo3bEH+IuPd6sAhSabTKKIStHUORhghrPEin50HRGkM/LYWtDwQpW2qh4tfwdkKzelfv0Gfb8xqrtFe5OGBTMMjpDsMhxRtv6/UayWDHH4n0RP5jPzVxzJ3R9nLbSb5T5CfuPsqtpYpVTLWIxXG2K8U31h3lZw3mPY44V4wKYijlA=="
+    "ban": 37,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-PK-37.apk",
+    "sha256": "1390182fa10b2e36271fb5dd1498ffe0c083c577122bc611bf2ec16c7e2722c8",
+    "kichThuoc": 1468467,
+    "ghiChu": "Bảng Nhiệm vụ không còn trống trơn khi đang nhận nhiệm vụ giết quái",
+    "ngay": "2026-12-23 15:08",
+    "ky": "0XYDAFWfgxyyqkTT5pK7utwgD8qOz8e1CdOTjOBoQAl/0bSSOHh8Gcv6VoXfRV/16CtsF9bUmArVYhyR3qmKWf3wdbQJzDRn41vKroG6w7A3q6lkbfzEZaaCg1Xbl1PGWniM0fV79PXvSTgoRGDva++iH/Y5hAElepf/N8+oSZSVT7IVHD3Vj8bqCCVpdkVlSiIN/BEyI7pH9dznPP6lSZsQcCOaWobVGLlL9vhCmCUEVsMQFatwOc27ir3kKZT7ChbHvILeoQyh/x7IjdoQwYuK6Tk0Kcwn50ScDQT7ImkhnV9sKcS5gAPby1uA0pBWaRIxIAOakNdslyxp1CBSTA=="
   },
   "pc_chedo": {
     "ban": 31,
