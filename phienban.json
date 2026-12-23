@@ -36,13 +36,13 @@
     "ky": "r0UsAB5dYrxbLiiSWXL6R/cV6obu96erMinv4u8xUwdgsSV4qGQAnCkOIp2/XwI/Q11tYPCLSFKWr9dzfpxNb/ACG3Idjt8i7lZsWw9A1WtvN4HilP+Gm9BCes+RoGjNinxLGK7odT7r8kMlAS/Iry+cqBww+6Br5YHAwjAExBMFHdXetEud82DpD8Lu+W9dQwWz7k1rrfuvMVuJRsTq2gFrtP3QamPqJz3eYHMWS9+xaDTLo+GPLUM7E8j74rhHH5pydVuC5NNl3DaKvWguutXrT9slcb6LgZT6iCjL8hiHl6ijxcTfco9TRMSMUbcoJ0qRxeEg7wk0GCj5Rhqjrw=="
   },
   "android_chedo": {
-    "ban": 29,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-29.apk",
-    "sha256": "7767e8723da21170414174fa8592b8593581acda87bd4c787567131526f3d65d",
-    "kichThuoc": 1453243,
-    "ghiChu": "Sua che do thu, sua loi mo Luyen do tu dong, sua cham lech o da khi dap do",
-    "ngay": "2026-12-22 23:17",
-    "ky": "KGgtZx8KknqwYflABf43Cq6TvkeGQW42sdtORxrQmp+u1nC4BHU5RSCoW/gDAoWxgrDS+/zbhQCshQAs8FAn8WA+yumwh/J+2gg334NBUd6ma6kKtt9yGCL31IfugLntENd9sc5BXVpQOAlf9E84FOsBUTub9VVRk2U1Psfa2vOR58jokw4oqNaEA60WZ6/yL+7JaOrNEfPikEsGvbYK0d4DE1kMwEB2nIQUc7QDxv7KvTvD5FkszDPQw/YMQdFSWm6/sKX5pX0TXtWNo++zwGCUpH9vZo+Gjp6Z7y8jgysQsZzPPq9ypKsDhRow48krhVlwX9MMBd4SkdZZLKLeYA=="
+    "ban": 32,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-32.apk",
+    "sha256": "0e0374d59375ce97e7bba1408a6d659f9bbc44cf905d19bda0afecd197f07b1e",
+    "kichThuoc": 1453323,
+    "ghiChu": "Tạo bang được trên APK (ô nhập tên và nút không còn lệch ra ngoài màn hình); Auto nuôi pet không còn dừng \"nâng cấp pet không có phản hồi\"",
+    "ngay": "2026-12-23 14:14",
+    "ky": "EhYlRxv1D2qsCXO4NBjw5hSXqvtsrseMjcE9b7wbgEjPsqw4PlJl2L/chGoI/vRWxvti3RyF+qtoiQ6eexWVDL6D9wbJjIBuJ/ljfZFBDYvdMVk5a1/gGMIMUHITAHIphIJR48FFpn4CLtL7o4SPKgUmZgMEDdwUG+YjXPVfSQadD9oG4b75Qe53yW5N5aimsXUUfSqSiDz7KTSxnDLZXgsNBuujUt6Cq4UBoQpAfuDfnnNk6V2pYdfVwb2D9EWXsB3SAItzVZ96ZnXCCt35sK9uaxRA2OKHP+/fKcnedm1hJcbm7cEm27ZF/hH4i/RntvNnA1AQDm8pI/U1eCUv4w=="
   },
   "android_up": {
     "ban": 30,
