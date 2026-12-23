@@ -36,13 +36,13 @@
     "ky": "sEd6jkKjjeS2ZaftkhGrQEKP4EslD7zBDD+3/+5OSMs/RZLSN0i7IDbDyjJmIUPoWlBPCiuxJ/HvcQrR5NW4Y6PiRHEB590aBrqpXwMVvqoso87vsb+/mvosgMc1j8HQ8+KG+Y2SX9AvuRhiIuUcvQxvKO/EXxwD65tkYMiCoP3RU41BDRn5vwxlnr5zmeNLjAQZpo9GUpxBTlTsd1wWnX4CwxIFLN2T46FPTzG7sIFk9QwyArC+KXNhiK5h8YQ4EpmLhd1/uIhKYvJGH6Sn9Vi7LRH462XFh3SpVrMaE90m8fDqk/mkMGeGapTjNuhWKL/vEIrVi8CUNo6qfc9fmw=="
   },
   "android_chedo": {
-    "ban": 41,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-41.apk",
-    "sha256": "4d4072ec647275a8c78bbf9dca6693b777019854b75015e9e23f323213d097cf",
-    "kichThuoc": 1453951,
-    "ghiChu": "Auto Che do va Nghien bot khong con ban nham do quy, qua vua nhan",
-    "ngay": "2026-12-23 18:56",
-    "ky": "FwN+TgG/jdC2Y+YIuQSEo5XWJJBXMVMCdzKL1c9TAxKslIvhiQkMdqwTmEG0ZaiJFml9yXT60qQfrZaBVjiRy32Q8ImxvUir6zvkzYsgtgq50FaN8lXcMQvHMSlaRza4L0ugl0s6HJgl5qEdLCX068+xhKpzNK+FoSKu+5t3dDCr3BVm4KMMiroZhkW10Ldo9Zzzy1U138scaSfrPfB3OvVwVGAl1KawL/hZY+iI0+VOAAtp+WCCcnS33uNNtcbbaRWSCboa38omgx09I+2eNT0V0EtKJpr8y7+1BcG23lwP3ARF2WT+cxtPuzPS+hYfguCXeyz/PVaikC7Kkhd8OQ=="
+    "ban": 42,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-42.apk",
+    "sha256": "0c4b073898c9090b09cc23dbb85a19082237d71d42332652d7cbdb91dddada50",
+    "kichThuoc": 1455623,
+    "ghiChu": "Them Auto an tranh ngam trong menu Che do nhanh",
+    "ngay": "2026-12-23 22:19",
+    "ky": "iaCgvCep0PrUuA4Vh033qDL3BvQtEYloeKXG4XdLXj7hH5SgmgNOarLyGnt+STzzbOnzdpEBjfZ8cOpqA98/zmSORxN81liYAKpHP1baTPni9sncE9y9XdNzXEpNuaoZrHdmH4cw0B8CVYVnPkkO59EMEXKZ1VfdwfeIfbsAXltZ80Auj3OaLAvLwSc43rDn2kO7+NDBMndP4q/eBToj4Kd/XB04z/JjUiHQpMam9gAIOQBDDfCMRkt+zCA5pcnDSXq5XbbS26zXW7A1rhKDlJnhzoifCnXUFjSyld+Y8R5BO8sTYQhoGNajPXkQDPFJ0/tyayEQCY3TstyVETyiUw=="
   },
   "android_up": {
     "ban": 39,
