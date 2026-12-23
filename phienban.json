@@ -54,13 +54,13 @@
     "ky": "zh5/bcBXzNfEKjPjKsX6cvaGQuRxOIBbWfbmPLmQ7dBIsR8Hiqlu6GMTPkOW4RNShbiYYNWUzUua9GskMDV6PNWO90V7x7tL8liUQD7AT8jgwuoDAS+hTleJp0lWpqAtd1VDCZEnY7Y5yatLKeOAzO3GbevxCQJ6/w4YYSvpT1k7mtmIit2phumAZYzDLkdSiiSQ6lkHT41m8VKNDDnGqUL6yjDE1eC6yK9VOKdJxCcpnevv/JM8c6RaHzJ1PdS30gu4eOQ+ftCQxzYrMqTVdfPXovPxMxSu27JHcEdlVTOZ2rklZgMljFzV+bhBfsABn2AWXWaI2PtmuX3IBAxblA=="
   },
   "android_pk": {
-    "ban": 37,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-PK-37.apk",
-    "sha256": "1390182fa10b2e36271fb5dd1498ffe0c083c577122bc611bf2ec16c7e2722c8",
-    "kichThuoc": 1468467,
-    "ghiChu": "Bảng Nhiệm vụ không còn trống trơn khi đang nhận nhiệm vụ giết quái",
-    "ngay": "2026-12-23 15:08",
-    "ky": "0XYDAFWfgxyyqkTT5pK7utwgD8qOz8e1CdOTjOBoQAl/0bSSOHh8Gcv6VoXfRV/16CtsF9bUmArVYhyR3qmKWf3wdbQJzDRn41vKroG6w7A3q6lkbfzEZaaCg1Xbl1PGWniM0fV79PXvSTgoRGDva++iH/Y5hAElepf/N8+oSZSVT7IVHD3Vj8bqCCVpdkVlSiIN/BEyI7pH9dznPP6lSZsQcCOaWobVGLlL9vhCmCUEVsMQFatwOc27ir3kKZT7ChbHvILeoQyh/x7IjdoQwYuK6Tk0Kcwn50ScDQT7ImkhnV9sKcS5gAPby1uA0pBWaRIxIAOakNdslyxp1CBSTA=="
+    "ban": 39,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-PK-39.apk",
+    "sha256": "ff367876c127c5a25cb787f55f724ec222f3a95cce9d67b2ca5898ed4094f265",
+    "kichThuoc": 1468839,
+    "ghiChu": "Sua loi Khong the ket noi khi chon may chu, nut Dang ky mo trang web, tu vao lai game sau khi rot mang",
+    "ngay": "2026-12-23 17:01",
+    "ky": "Q3nnL32g5mT9Xl6WL9x85FdS2B9AScWM0h5SR3evrpzntQQ7pFSpI5AMpBubNdRuWspLTYBIrMVm+871GgJs4CEjeaHgCJqnCl6WDU4798R+VUJSjajiMCo3weueP4VFxs+wsXamSzdu4GukrvHjbHuCUyWmB2k6iQGg2WUbs43AusX3Ib6si1Mibmn4PjLBSShOUT1JZrFqvQawxNpWMudpuEdos8jm4VXnBGJASwwZpJoyXi4Wis7tYtMmt+cbis53JCxmvxp6ABpM96l10VwjFWOFKiatSMs4ywtFyUq4PR9aIQSRXsP8GhqWCvRv/ekb9ethzVnYvbGbCI5rnw=="
   },
   "pc_chedo": {
     "ban": 35,
