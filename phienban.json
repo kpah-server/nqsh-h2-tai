@@ -81,13 +81,13 @@
     "ky": "N276Gq+1Z4UdNzyljF/jLlLNiQv8jsqv0R4c2MjPp/DOx7hI0s9wnboQSbUrg/mkEyZir0jaj9mXDDP9ZUAsuIbX6GIEHaSuCoFsASU0NVwWFYCSXwSNZoGMpt38O1qQ8lI64ZyEVSb31tMHlSksH/sO+u2K1PuN1jdivN1q6HttTjZBGuxL/X+bb2lNribuzgcn87cNnQ60wn826NB0NyJQMqAgsaMvVD/kqwfJ2EvBKrFX7/GYzqUspGj9OBUGJAIKxNFcAm65EXFjR+As8kIEosFtoRpSvMYElM70/qyS+2Q2Ib+TD9fahpE/8kqd1G5gX5q0JCtQFwlfynVCLQ=="
   },
   "pc_pk": {
-    "ban": 34,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-PK-PC-34.zip",
-    "sha256": "6c7a5fe25fe27163b1d1266b4020bbfb347d2336eb902dd4094141051ccc2a45",
-    "kichThuoc": 37658994,
-    "ghiChu": "Bảng Nhiệm vụ không còn trống trơn khi đang nhận nhiệm vụ giết quái",
-    "ngay": "2026-12-23 15:12",
-    "ky": "vL9c3boWRSG/jLkyjHpCafIGLoz3oMkgQNLg3iafFQemWpx0HH3eqqQFhyWrwtnJ1J6fpjb5r+Ple0BbGXKfq/WjKlHmqLznEEYshQRbZZ8p20uAbC9EqNE57EN1TvcmDLNwJktuaHTDQnxihncOZ8lEB+0P6s5ySWrxww6pHkRgBG8+nX5a7UnSBkz5iIhALU+poVEt/itRlBYLchY4E3K5KjI5KBeomaYaUhPq2N2ERCUtTGH/CBTsepWLZba91H/gPmoX6IGxmN45+wTaZ3u45OKTdVYHvkENvdl4XZDu7tsS/sa0U45pMGEbP4RMdVfLIr6CWtCDLd8VJlDlpA=="
+    "ban": 36,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-PK-PC-36.zip",
+    "sha256": "e0ed5b263743b4d78c46d1af16e661ce7db24fc1ab92107cfdb453f1deeee1a5",
+    "kichThuoc": 37659218,
+    "ghiChu": "Sua loi Khong the ket noi khi chon may chu, nut Dang ky mo trang web, tu vao lai game sau khi rot mang",
+    "ngay": "2026-12-23 17:05",
+    "ky": "rcr3i7lYH/0KbjaDS+Wb6XK3gsIa0WkwGbfqdI61l1hk/pjFGa0HaCa3Qd+kTO1C1j90uTV/EG55EVbh9VN3SBz2ztS8sk5DNSIIx1Qv4WLRsLFDbjJ6Ot0/D3Cq0bOkUfcFq5g7IZ7LmCcc83fk2G7RHhPOuOwGDZXg6BRn1U2Wv3/fzWEZ0F3kCRMRxqOjxbZTryU7GLPwsDzGaeH+taOALqCSJcPvPW2YAOtn3Ag7BSlgQXIfGv4DuASKxqW9WXWu2GzvCJpO8ajozHkP1WZInZPqtA7pXDv4yFB48iW9dHn7UFLLBNVD6U1mufdDpQswWFKclMm3uu3RZkgYBQ=="
   },
   "ios_chedo": {
     "ban": 18,
