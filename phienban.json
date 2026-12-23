@@ -36,13 +36,13 @@
     "ky": "AGwHD26hqBwXK67O5LZqjkIwuytDhreRLWAezQ+gTsxUdaJkscR7zH7xqWcqXr2nIdPAgaShdfu1eod/5s/dECdMLNUvEpPUt1MLGwXJmgUjBRrQxrLEPqlFAheFnJauyOyDs6uaBmkCFj1hOx72b0aQCWFOhETjV6EbXC4ga8IDuf2T+CMQJsH19uFtdUUCDEBhsRP85E3lOQUrrlqbFp56QVdSoqgcNDfmFo7MbXPt0GJsVfb2J1nN4MJv5qwXlbzBoGHWEqTPKhK+knJukKCOlYOHmhoyoyKLT2GgiMobbvWBWc5orYClHPf1g6FZazykdMYFAD3pUH1xkEHM3A=="
   },
   "android_chedo": {
-    "ban": 35,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-35.apk",
-    "sha256": "304d0a70749820682b3c487c0f0ee9c9d66b3ace9fa7ddbd6f98ef23ed0c8f60",
-    "kichThuoc": 1453383,
-    "ghiChu": "Bảng Nhiệm vụ không còn trống trơn khi đang nhận nhiệm vụ giết quái",
-    "ngay": "2026-12-23 15:07",
-    "ky": "2haCXMEGXOKfW9/J1v431RUVkNAqCQQA3Ua7tZOcjjedZikkOqTr3TUDmJICvQDIMf1pya38RehYyTwdNE06aGzII6cUMN8Zt1Q2BcvwtWK85Zw0+qNROX7H0QOEsbrrC9v01bAEdHHCs0pBVpgcfnXeWbAAFDep0MdmYXWntwAT+Y3oGS0zD6YW09WClM+lGionVl0zOUvN58m+TD5+6in7YZYQdqofsd2S7a0hFoA0CmE/+P987H2UyC+J+hviddA1kAjv8JXT66pXcocwCu9Lu8FShrXP9cEzRQ5aGpAoeHTcxp3D6hMdHldRqzJ5bxf2luiQCYAT5RCatmjGuQ=="
+    "ban": 38,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-38.apk",
+    "sha256": "5900ea6fc5b0c361d3cd89c66b7f0f1f05500217c4ccb1009f1054a74caa1899",
+    "kichThuoc": 1453543,
+    "ghiChu": "Auto nuôi pet: pet no thì tự đăng nhập lại rồi ăn tiếp, không còn dừng \"Bị ngắt kết nối\"",
+    "ngay": "2026-12-23 15:38",
+    "ky": "mVJf0ikzXN5L+0eZh46WanI5Mn8RYuVdR3BKS7Agq+D0EK8B9xNCmduK4GnZCD8ecNGSQ7hg0hJtlLyf+BSJ229D2k7q6OE3qcRbDJ04sqW1WQrthxZG1wtlaoIjyrviMdCepC51kkmxcspeF0/jt8yrHiHpsqytUVkI7s6VJuQBXEqYIJmY5hE9yfSlQomOl1dcV03OaNA+tV0+ncjTk6pUEjctcvn33W5wfZg1YOFaN5KDa0qg5Zv9wPFstXVzAGPzU085jJ3IlwFFwuB0WiytzzOeAGUSkqIgXqPiHm84pSV63bWf7YhHoWbafi4SvNi1EuIgsH2ktwQA87dVrQ=="
   },
   "android_up": {
     "ban": 36,
