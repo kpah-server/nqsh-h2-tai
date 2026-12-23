@@ -63,13 +63,13 @@
     "ky": "Q3nnL32g5mT9Xl6WL9x85FdS2B9AScWM0h5SR3evrpzntQQ7pFSpI5AMpBubNdRuWspLTYBIrMVm+871GgJs4CEjeaHgCJqnCl6WDU4798R+VUJSjajiMCo3weueP4VFxs+wsXamSzdu4GukrvHjbHuCUyWmB2k6iQGg2WUbs43AusX3Ib6si1Mibmn4PjLBSShOUT1JZrFqvQawxNpWMudpuEdos8jm4VXnBGJASwwZpJoyXi4Wis7tYtMmt+cbis53JCxmvxp6ABpM96l10VwjFWOFKiatSMs4ywtFyUq4PR9aIQSRXsP8GhqWCvRv/ekb9ethzVnYvbGbCI5rnw=="
   },
   "pc_chedo": {
-    "ban": 35,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-CheDo-PC-35.zip",
-    "sha256": "19b43d9ddf60adae8ece502e2463f338c5af2adaee101cf4cd7e6ea749aabf9e",
-    "kichThuoc": 37660139,
-    "ghiChu": "Auto nuôi pet: pet no thì tự đăng nhập lại rồi ăn tiếp, không còn dừng \"Bị ngắt kết nối\"",
-    "ngay": "2026-12-23 15:39",
-    "ky": "xrhoNfe1PaE5KYMICD2VjjmT055mfKhcVoINXNr7SpjS2vbtlkl7QXS8nJCiKmSU85D2JTKO7M/m3p1RJDBjXonivCSqWis+bd8N58GxGK/bhhdzIjRq9h2c8OF/38cB0IfmTeWTS0wlk7O+SuEzDDe6rcpLKsRFwOKURdlF/95ik4q9ZuVWQmhcCEJGQuiKdRIXKHp/KhzL/oSUvMJkcUiL547vM4hSji8m4lDugvRNR9ud/ui5SQmCi8ZU6dCyCIJDfzP7PjFFT8/BkIIo5kbTncRqZPd4qTX5eAWylTPljxlSZiGEvIX0IK3A0TtxfYt1PZrMws5qVOfkDUNPQQ=="
+    "ban": 36,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-CheDo-PC-36.zip",
+    "sha256": "7a6e6eed8047ee95611aa914499efb2574185cd8938412da801db3b368900cc5",
+    "kichThuoc": 37660010,
+    "ghiChu": "Sua loi Khong the ket noi khi chon may chu, nut Dang ky mo trang web, tu vao lai game sau khi rot mang",
+    "ngay": "2026-12-23 17:03",
+    "ky": "LvqZ/g8/AdkfQDJVK8PKRNw8Hr7/OWelLVK8m0x9KuGtwZ24SSNOZqwhjHZy+fxEPKUEGnMOCefCtrmDPG8KRGEhICx3IBJQ1Uq8i4PP59Ff53v7uXQ+gfb6tp740jW6S0u+dsGTSMfp1hmM4Z9Klzt4s8957OS/EJDYwk20ouLPjiMQt6QR2uyFcOSN3VMSrT73ibSlmN4nbjooGKGHw7y0ve0ATzho16qw/0QifwP9XqDPaCCjzVijWuqaLwJkpLQvm4/XvZNp7fANmgsOR9bgcBot/O7qpFFhKB68zr8tVfDd79TGL5Y8FKpwM2krP9PxOAkwsJXzdpIUF/P41Q=="
   },
   "pc_up": {
     "ban": 33,
