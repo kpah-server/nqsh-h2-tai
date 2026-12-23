@@ -81,13 +81,13 @@
     "ky": "5jfp1qqx7TOkW4Hf/BedX94xB0HTMvQzFBNa9GpcNRW6vnevAFqOHgVMVEsh53X7CI6mQI5NegBMIFrluTyHwGsgMMpNLilT2CgK/QUdurzoQSoKaPaswMVg85qthLLGvSdyBGGSHh3ipPHWdUrBpA8c3It9IiygYVcbl7wBiOEtMvWDyWmhBkyy6LWdRweXGFBi9K5XJHU/WaLo+nSBM8o8C9Ds1plilY08/YGNrzDMg3TbM3NOvNZZB/Y4Ff7A3jF/CISWIVwHvsghrAdcXy3nXTdYUCmMR9bE2SUcAbTVHu+P7mGhC5eIQf+54mLK58JGB3xGX2zeqp8A82DfBQ=="
   },
   "pc_pk": {
-    "ban": 30,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-PK-PC-30.zip",
-    "sha256": "1e6d34b4c28e8869eb3f2468a6d77afcd63abfd8ac9e14f4955abfadd12efa91",
-    "kichThuoc": 37658991,
-    "ghiChu": "Sua loi mo Luyen do tu dong, sua hop do thu, sua cham lech o da khi dap do",
-    "ngay": "2026-12-22 23:51",
-    "ky": "Za9tkfFUERYFJnePlNE9Ky+w3NRWtXG1LN9sE83/3mBPe+jx5XuLmjuc4ohNjjC7wjkmuikzpRmecfSxrrB7tMwVUya8VAJs9AyP+AEbGxStF2Hy8isplgO3ng8WhBSZtcfFKhfCDxg3FF0cDfGHFO2Txla/yYpKlWJ1uNV8rjc5xBGEkU3luMlOyrKagn1SQNNCO428WPYiLG4LB8qsO9KFFqmRHFXDe30tqRFqXe7qLS1SV68Ptnd73P9ZNvdRyrKcHEdE/DEKhDrJ2YUeNbIkKEPdfvM8yOgZ2riyH70RZyLcca5EHVftt2rsZn1H9j5CSsOgaxMIeCSsSJvz0A=="
+    "ban": 34,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-PK-PC-34.zip",
+    "sha256": "6c7a5fe25fe27163b1d1266b4020bbfb347d2336eb902dd4094141051ccc2a45",
+    "kichThuoc": 37658994,
+    "ghiChu": "Bảng Nhiệm vụ không còn trống trơn khi đang nhận nhiệm vụ giết quái",
+    "ngay": "2026-12-23 15:12",
+    "ky": "vL9c3boWRSG/jLkyjHpCafIGLoz3oMkgQNLg3iafFQemWpx0HH3eqqQFhyWrwtnJ1J6fpjb5r+Ple0BbGXKfq/WjKlHmqLznEEYshQRbZZ8p20uAbC9EqNE57EN1TvcmDLNwJktuaHTDQnxihncOZ8lEB+0P6s5ySWrxww6pHkRgBG8+nX5a7UnSBkz5iIhALU+poVEt/itRlBYLchY4E3K5KjI5KBeomaYaUhPq2N2ERCUtTGH/CBTsepWLZba91H/gPmoX6IGxmN45+wTaZ3u45OKTdVYHvkENvdl4XZDu7tsS/sa0U45pMGEbP4RMdVfLIr6CWtCDLd8VJlDlpA=="
   },
   "ios_chedo": {
     "ban": 18,
