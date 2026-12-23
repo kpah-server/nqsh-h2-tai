@@ -1,21 +1,21 @@
 {
   "jar_chedo": {
-    "ban": 10950,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10950.jar",
-    "sha256": "9351d5fcde2fd55b4121514a369c707da06a665e323703da6b8fce2ac75ac9dc",
-    "kichThuoc": 1308208,
-    "ghiChu": "Auto nuoi pet khong cho an than khi, than binh, Nguyet Linh Truong, vu khi co thuoc tinh, cai trang",
-    "ngay": "2026-12-23 17:54",
-    "ky": "RdMo6808XbEP0v5Muc39CFdePU2qdIZRz5kvZq6h6JdcxMI759KR2Ie6S0KD/KtlPwsJbyTfsBxhLZjOOMsmlbkPhbYWwjWUWh6cUf9DGgnth1Doezsf6YAk5MMns6bN0svLC2049iyILO8D0PJUrimx4eblrl8nvhps2/dP8OEBytze1Z3LtjIzcfk2Op0JvnEb+taY/uxEbz+vOagpWmjy0X4OpQI5DlnhSoW5SVQTsYQwxSoyKmtFrPdLfOfffyvBosN4WCuKhOizKhsicduC3AfJyuaqwAOTg3RujN3sy0MHNxoRVb11Rj18cfEWFHUQAii0TTzuCuHtMrTWqg=="
+    "ban": 10951,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10951.jar",
+    "sha256": "3218ee8fc33aaee2743f10352a13c159c432bb842d93d5160dcbf9f5d50949cb",
+    "kichThuoc": 1308238,
+    "ghiChu": "Auto Che do va Nghien bot khong con ban nham do quy, qua vua nhan",
+    "ngay": "2026-12-23 18:57",
+    "ky": "xE7f0ANi7oPgbLjY0SA98KX5RRPxor5Y3bjrcQVeaRHZ5xlBLNF9NmcmAWeyDbOIimTsaiD5XCT3ylAIDm3K0o68H0JMrpPT5ZpPj/TaRaIVSZqHQPzgwDrjiVpvp1HAEzHYvB/f4hv+WiBLtVk14tbQ2IiJmCilw/rzhxQLy0NGH+8T6hB5XyYth2m3AIhxEEsZVNBAvi+XzcVcunDcgsgCqTSWa/HIMlSHoOwolyTKnuwRrAJEYbfaW5+ddYnHep4SPiE9/s5wOjlH+cc/WAlu2XFtB+kGTfexf905qi5ISFa7HA552TWThSPhDM06VhWltd2hT8bClPta6020Bw=="
   },
   "jar": {
-    "ban": 10950,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10950.jar",
-    "sha256": "9351d5fcde2fd55b4121514a369c707da06a665e323703da6b8fce2ac75ac9dc",
-    "kichThuoc": 1308208,
-    "ghiChu": "Auto nuoi pet khong cho an than khi, than binh, Nguyet Linh Truong, vu khi co thuoc tinh, cai trang",
-    "ngay": "2026-12-23 17:54",
-    "ky": "HYRwMHKeb/WwMxO2YomoYQuUJzLMNh0H4fSiJHjtHz+EhtYgj27+9IXWdI+0mDcrl7sS6472EPEXQYRDnoa2eVQeEPx17xPMlWZVf6kcoJ53t99r2l98zyaP9mW0HZDYDoqaHnC9En2EuFp0mC0dLFRcJNl0akBWXxXSki9h7MWH396J4qBVp9JXR75azRpRh02ONDl00NDAlSsoQCJZNdVBM9wL7PJ/+WzvOhM+Ug8UcoYibvjrE2tKuhHr8hSUcIBDwSCGpDP1VH+rN3+2sbTyzyvJ+bCzEbK0lgVXV7ZsCrtk7FAmRa85z1R5/vz6gCC4qh/OSM+ObgM1jWL7Vw=="
+    "ban": 10951,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10951.jar",
+    "sha256": "3218ee8fc33aaee2743f10352a13c159c432bb842d93d5160dcbf9f5d50949cb",
+    "kichThuoc": 1308238,
+    "ghiChu": "Auto Che do va Nghien bot khong con ban nham do quy, qua vua nhan",
+    "ngay": "2026-12-23 18:57",
+    "ky": "N5L5SGoHiLQxeXirmiOTu5HqAFB76JyUuasMSxYtNACzrgpTNu3X7h6AwlzwAXDTO1Qzaa1n96177CZ8AOQGGdHD5A+cIcbHAtLQYY8lCI13Dm5v5mpmUnyapaKrLGPFPAZ3ZEIjT0QNR9x/pQz7WMx8zIPCLoeUMDW2d+i7wC/FZ3g9zrFtInLyGPcsOyHIYMYNxBRp+L5o1BZm0QQ/51bVuGm3IOtfxQ0snTK+m+0mrMlYMt0JRMDuw5ZiMtyHFDFrtVeWABD/53Ls/W8IpIiUmtk23qYAWe7iNCj3gz94HNdqWvTmjcpjYtHFhXtx6G9l8sPSvufstE9RJ5iCww=="
   },
   "jar_up": {
     "ban": 10948,
