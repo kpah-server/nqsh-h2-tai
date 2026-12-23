@@ -1,21 +1,21 @@
 {
   "jar_chedo": {
-    "ban": 10935,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10935.jar",
-    "sha256": "5d4310a7050723d720b14fb9c4cf77dd8993c8d78398d4e448582380b340cfa9",
-    "kichThuoc": 1308824,
-    "ghiChu": "Sua che do thu, sua loi mo Luyen do tu dong, sua cham lech o da khi dap do",
-    "ngay": "2026-12-22 23:17",
-    "ky": "zbajoBnrUsplfTiv/XfDT1WC0wN93nWia0lFQyhsXgnDdmFfXyWfg2RSJBEHLFgW1l5/jyaT7w1EebH9xV3TCa/Oqb2JANr/Q5M5lDd3kpad8qKVkI/ROqysppENg+cKfTjGm9GAbDRncWbwfQDHl47Ic7InfXO/dxlhMG/lJjfFkFkinFukQIh4DkJMLCRkDIhGcI41XLSSholvJ6ltCxCZ0wRHiAlV5TVAFXlNdoJJg0+H9W5/sY/PjNiRE8Y1wPWg+ko9dJeIWfHSXqYXBTkKWboCP5ptKdMo9hiQHZILnEgo36jajiL1RlgDhstH29vb8ssDtLrJqL1MlDXwjg=="
+    "ban": 10939,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10939.jar",
+    "sha256": "322987a7125aeec721bb76ef8dd8beef8caa5a08dca8a8e7ef30232fe13ddad5",
+    "kichThuoc": 1308841,
+    "ghiChu": "Auto nuôi pet không còn dừng \"nâng cấp pet không có phản hồi\"",
+    "ngay": "2026-12-23 14:15",
+    "ky": "e4TpoAeiKSvpFGevr4RH59DmFEYsrPiWSB//IakCuuwxPmrMRtqDQtFiYI1my3lXec3Mo0/ti1upgR+NwS1AsA4GLNVmHaRBz0eKguTcTwdIMav4HNx/p7oQpWdV9LXq4EmMbtAcUNguBGcElqs7EXqiSfPw1JF0FkipElEcJbugn3U/6JcPkZwa4QR8OaSkkLLiQoyvmwjXkStG4nQwWJ2gzzaRwID2QBomPemHD+iAbvj0DLUpeT5Fn6hE9VsZcql7eOs3RZy8OV9Vakb+wXZf/3Mt9XuFMIdnjjQTf0ER2bCB+aeqVi3dPGbCdNenIbN9OU2iWKRT1FzK6uuKew=="
   },
   "jar": {
-    "ban": 10937,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-PK-v10937.jar",
-    "sha256": "a148d42afdb48caa88494451179dce2a4e59bc5f4da7685d11c4d052ac205091",
-    "kichThuoc": 1308821,
-    "ghiChu": "Sua loi mo Luyen do tu dong, sua hop do thu, sua cham lech o da khi dap do",
-    "ngay": "2026-12-22 23:53",
-    "ky": "rcAJtGq6ZcawPC1qcOoSkXgL64WESyVWuvVyJIxb+tqM082RgDIVOfJHiVUMWt4w2ynQtgJ6iIFTaojQWty25G6I919U6yGpa0uwbS4OKeps7tSssEbdhJKr+fto49wuPDEymmsMowzjSMeG2vnpRVWWo4ub45AKlBrcUFesH2XVcy39oborQlWOpWgVGSAKUjp9EaNjok2tMO8oEH82vMviIy6p+S9zckPwXXPzCX+ontzRBv3mtRmvwno4NblrbVyMAqpNz4TKF3XKQ2rs7ImoWyqs7ghCNM/7NvkhMfjDQxcQM1tSWid6CWEqivtpBMcj67OyzLnXYMM6Rvk4SQ=="
+    "ban": 10939,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10939.jar",
+    "sha256": "322987a7125aeec721bb76ef8dd8beef8caa5a08dca8a8e7ef30232fe13ddad5",
+    "kichThuoc": 1308841,
+    "ghiChu": "Auto nuôi pet không còn dừng \"nâng cấp pet không có phản hồi\"",
+    "ngay": "2026-12-23 14:15",
+    "ky": "ZKjoM9cSkhkYghkBMi08J9bXOp+DKCzPjAipAK+yquHGzsMzcMEfFf5/RbtrinCc/1CzH0Iuq9bbKPVmhDQ1BinTvOHC0bIRsz6bG8y+eWGQLGWudqbAlKBQlrqMcoXeOBMCFwS2Fsf8prs+swEbyfp7gDYzS5p+a3lliuA/H5NGw+m5Gyxa/lfvArETKrEOTOctm3LdqlYilCdcKZDoMmLeQ911Hkzwq80bpARPWB/Jo4Oom9e53SJrs8BUAi9CcsRTR9ixr8E0C0jSPWx8jK7Jq8zV/ddv9w84F/c70pdZU0DiAdj05L21foRKRa7Limn442nEID4hEqHM2rgPVw=="
   },
   "jar_up": {
     "ban": 10936,
