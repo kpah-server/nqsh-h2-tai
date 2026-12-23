@@ -63,13 +63,13 @@
     "ky": "Q3nnL32g5mT9Xl6WL9x85FdS2B9AScWM0h5SR3evrpzntQQ7pFSpI5AMpBubNdRuWspLTYBIrMVm+871GgJs4CEjeaHgCJqnCl6WDU4798R+VUJSjajiMCo3weueP4VFxs+wsXamSzdu4GukrvHjbHuCUyWmB2k6iQGg2WUbs43AusX3Ib6si1Mibmn4PjLBSShOUT1JZrFqvQawxNpWMudpuEdos8jm4VXnBGJASwwZpJoyXi4Wis7tYtMmt+cbis53JCxmvxp6ABpM96l10VwjFWOFKiatSMs4ywtFyUq4PR9aIQSRXsP8GhqWCvRv/ekb9ethzVnYvbGbCI5rnw=="
   },
   "pc_chedo": {
-    "ban": 38,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-CheDo-PC-38.zip",
-    "sha256": "fa15ecbfd2c40ee89bee781a1fb0522dcc5c95671648f60090f219b74e4c986d",
-    "kichThuoc": 37660297,
-    "ghiChu": "Auto Che do va Nghien bot khong con ban nham do quy, qua vua nhan",
-    "ngay": "2026-12-23 18:57",
-    "ky": "VUol5NVZcypmZi6rMR4bWmJ2pqCIMmciDpnCoO3MXyA7TaY9xZMuej/lW3WRMA8e4Flq49Tw70VfmTWFNhtNSkB2RM+N/mRLIHGONdRXDwLV8pNWj4PZyjVE9Gd3cAH2BaLX/XwNop0da4Yw3Z9I+UDM0hcQrBeMPZjGobrT0W6Ps+N3Ao3RZLUGzTlDM8KPLfL3EtyFfc1LnI7q1GPr82/b+HMIiPYfH9oj0TjOpan2YyChg2z4b9zhfkViFvtSALBAeSnhlj410Ss0dZwOZ3RmLtJeErK7wfOM+emJ27+f6upacsepxC5VztPrDEh1VM7beHIQeScAT1IgSO+32g=="
+    "ban": 39,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-CheDo-PC-39.zip",
+    "sha256": "15704fcbf46a2fdb7f8708691b5af5ea697099c2077b1175bbd910e84ef1e009",
+    "kichThuoc": 37662237,
+    "ghiChu": "Them Auto an tranh ngam trong menu Che do nhanh",
+    "ngay": "2026-12-23 22:19",
+    "ky": "MujfWmh4sNQi1iHjbgOs26hi0JZDMMojKuNuwAcIxXf2Xx9a5M4hQn6NKBZyLo0WW8gygd3hzMrsTMwOhMh9ukkbjGKWg4i4bAfgC0pI1UuAXHx4ZALhEdqGoIykiwMqXd70K3Wn/EWss1sMJ17gAZc3AM/IbhMtfNrv4sdAIyYOPa3jzx6dvIoUgCcPbUW514Sk+40+1iFglnO6JkkyYOUA1YGIACjAzr8kSrf4g6nAqWThI75bS078oHcdKXXRc1f3cDcjRKUDyfYfCMXKwcJFAtc+6bk/57i7AvGTlf50cGbQarc8KgidFko3+zImQzTl4ihNHHFg+FgZJSIM0g=="
   },
   "pc_up": {
     "ban": 36,
