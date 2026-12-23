@@ -63,13 +63,13 @@
     "ky": "Q3nnL32g5mT9Xl6WL9x85FdS2B9AScWM0h5SR3evrpzntQQ7pFSpI5AMpBubNdRuWspLTYBIrMVm+871GgJs4CEjeaHgCJqnCl6WDU4798R+VUJSjajiMCo3weueP4VFxs+wsXamSzdu4GukrvHjbHuCUyWmB2k6iQGg2WUbs43AusX3Ib6si1Mibmn4PjLBSShOUT1JZrFqvQawxNpWMudpuEdos8jm4VXnBGJASwwZpJoyXi4Wis7tYtMmt+cbis53JCxmvxp6ABpM96l10VwjFWOFKiatSMs4ywtFyUq4PR9aIQSRXsP8GhqWCvRv/ekb9ethzVnYvbGbCI5rnw=="
   },
   "pc_chedo": {
-    "ban": 37,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-CheDo-PC-37.zip",
-    "sha256": "b1cae539fd0201f2c40d77ddf3d341c742db33957bdd71b68c65167aa16a3d14",
-    "kichThuoc": 37660255,
-    "ghiChu": "Auto nuoi pet khong cho an than khi, than binh, Nguyet Linh Truong, vu khi co thuoc tinh, cai trang",
-    "ngay": "2026-12-23 17:55",
-    "ky": "E6kZxpMMzU5Z/6kkLm0mkwuTWivbSyvbGSYivU+J/AlNO39ZnXCnVuWRdSDLVZST4b4qBO4+x0juV0jHuBgwfwQpCGrkkltQjUInkCqpYXOhCAeswt8Fo4YDsu3+CNheexGlio61RqVk5VyGHGbq58qAHKQbPdu0rOUYQ2nqxUfobBT6cDZjOE7CUwMWsjntEW2DAtLrvKNzi/VJueGcI/Bs7b776bf45ldv/FuMLxH6V5KYV4V97flPbnsh/hthvFt9yWj63sASoBj5CTLRjC/tpHy4sTSWfkeTHpGx8FfdkYHTYWAB9RsIFkFrwFL+OMMUPcYrGrxa4SzHVj8VpQ=="
+    "ban": 38,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-CheDo-PC-38.zip",
+    "sha256": "fa15ecbfd2c40ee89bee781a1fb0522dcc5c95671648f60090f219b74e4c986d",
+    "kichThuoc": 37660297,
+    "ghiChu": "Auto Che do va Nghien bot khong con ban nham do quy, qua vua nhan",
+    "ngay": "2026-12-23 18:57",
+    "ky": "VUol5NVZcypmZi6rMR4bWmJ2pqCIMmciDpnCoO3MXyA7TaY9xZMuej/lW3WRMA8e4Flq49Tw70VfmTWFNhtNSkB2RM+N/mRLIHGONdRXDwLV8pNWj4PZyjVE9Gd3cAH2BaLX/XwNop0da4Yw3Z9I+UDM0hcQrBeMPZjGobrT0W6Ps+N3Ao3RZLUGzTlDM8KPLfL3EtyFfc1LnI7q1GPr82/b+HMIiPYfH9oj0TjOpan2YyChg2z4b9zhfkViFvtSALBAeSnhlj410Ss0dZwOZ3RmLtJeErK7wfOM+emJ27+f6upacsepxC5VztPrDEh1VM7beHIQeScAT1IgSO+32g=="
   },
   "pc_up": {
     "ban": 36,
