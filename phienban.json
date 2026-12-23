@@ -36,13 +36,13 @@
     "ky": "r0UsAB5dYrxbLiiSWXL6R/cV6obu96erMinv4u8xUwdgsSV4qGQAnCkOIp2/XwI/Q11tYPCLSFKWr9dzfpxNb/ACG3Idjt8i7lZsWw9A1WtvN4HilP+Gm9BCes+RoGjNinxLGK7odT7r8kMlAS/Iry+cqBww+6Br5YHAwjAExBMFHdXetEud82DpD8Lu+W9dQwWz7k1rrfuvMVuJRsTq2gFrtP3QamPqJz3eYHMWS9+xaDTLo+GPLUM7E8j74rhHH5pydVuC5NNl3DaKvWguutXrT9slcb6LgZT6iCjL8hiHl6ijxcTfco9TRMSMUbcoJ0qRxeEg7wk0GCj5Rhqjrw=="
   },
   "android_chedo": {
-    "ban": 32,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-32.apk",
-    "sha256": "0e0374d59375ce97e7bba1408a6d659f9bbc44cf905d19bda0afecd197f07b1e",
-    "kichThuoc": 1453323,
-    "ghiChu": "Tạo bang được trên APK (ô nhập tên và nút không còn lệch ra ngoài màn hình); Auto nuôi pet không còn dừng \"nâng cấp pet không có phản hồi\"",
-    "ngay": "2026-12-23 14:14",
-    "ky": "EhYlRxv1D2qsCXO4NBjw5hSXqvtsrseMjcE9b7wbgEjPsqw4PlJl2L/chGoI/vRWxvti3RyF+qtoiQ6eexWVDL6D9wbJjIBuJ/ljfZFBDYvdMVk5a1/gGMIMUHITAHIphIJR48FFpn4CLtL7o4SPKgUmZgMEDdwUG+YjXPVfSQadD9oG4b75Qe53yW5N5aimsXUUfSqSiDz7KTSxnDLZXgsNBuujUt6Cq4UBoQpAfuDfnnNk6V2pYdfVwb2D9EWXsB3SAItzVZ96ZnXCCt35sK9uaxRA2OKHP+/fKcnedm1hJcbm7cEm27ZF/hH4i/RntvNnA1AQDm8pI/U1eCUv4w=="
+    "ban": 35,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-35.apk",
+    "sha256": "304d0a70749820682b3c487c0f0ee9c9d66b3ace9fa7ddbd6f98ef23ed0c8f60",
+    "kichThuoc": 1453383,
+    "ghiChu": "Bảng Nhiệm vụ không còn trống trơn khi đang nhận nhiệm vụ giết quái",
+    "ngay": "2026-12-23 15:07",
+    "ky": "2haCXMEGXOKfW9/J1v431RUVkNAqCQQA3Ua7tZOcjjedZikkOqTr3TUDmJICvQDIMf1pya38RehYyTwdNE06aGzII6cUMN8Zt1Q2BcvwtWK85Zw0+qNROX7H0QOEsbrrC9v01bAEdHHCs0pBVpgcfnXeWbAAFDep0MdmYXWntwAT+Y3oGS0zD6YW09WClM+lGionVl0zOUvN58m+TD5+6in7YZYQdqofsd2S7a0hFoA0CmE/+P987H2UyC+J+hviddA1kAjv8JXT66pXcocwCu9Lu8FShrXP9cEzRQ5aGpAoeHTcxp3D6hMdHldRqzJ5bxf2luiQCYAT5RCatmjGuQ=="
   },
   "android_up": {
     "ban": 33,
