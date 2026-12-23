@@ -54,13 +54,13 @@
     "ky": "0veMpSM2vHQ3VstOw75O8QF/0YYvbiGA7JlEKJBGnXdJlSubaZnHWbYBzRT2m+u7g0VFkJ94JejNo5QyAhiBspoZYQ3mzOxhN7jKz0FgDF7zIn3vfNOns7ulsQUXbu4IZP7bp6/To5piiNazuraStkJPkTFwj2r+wBJvQfPGO/789h01JLxS8SXTTSgKs/uMpJ6p/lRZZcxepK1lmJHKMcFTplXHYeWXi2JxnF2FW6+17d3UemSvojjzzKw5Ly9kM/mRjiRInUJhfcbWW6keVph2IdOvfbsfXxPzsVFsH2FCeeseWd82OB8KVqxgd5RpgHe1Wg+kyBbgXkwAQ+3G1A=="
   },
   "android_pk": {
-    "ban": 31,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-PK-31.apk",
-    "sha256": "7a2433b36a7c132ad6866293cff8bfeab73e4ba68278eafb0c1a28f048e1fb29",
-    "kichThuoc": 1468207,
-    "ghiChu": "Sua loi mo Luyen do tu dong, sua hop do thu, sua cham lech o da khi dap do",
-    "ngay": "2026-12-22 23:53",
-    "ky": "qinTFog4C39QPF1hqB5LMeV/KPkrRWu6hjQQ89WxBqJXzU0XWqgyWUiynK6L7WqiIFZOb+ezqDvtlKpR9ZqaVX1D8eCKq6PLlrpZYjzMzL10WRu1OxAtm8EXeyuPD1Ux318lwbeiNSF2Nb+yTLRHgtWDpTZiHLIV2cnPQwDT82T0iJPWA0qlWpK9V1ozbq4OP1jEXi1Ta8WxJlqso+bMsktHlI/jaHVZtTiH+LwDlrCxGkl56pgqYuQvC6dJyiYjYeZZO+Q47lQN/uTtQZDIddpT0XYAAxw7n/KsRdjFPINL9WEQzPQt49+5SOMtHtC0/ABPuQaoiv9ieMGAAFIDBg=="
+    "ban": 34,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-PK-34.apk",
+    "sha256": "415c66cad06eab553fbe2671735e7f73e1efb2baf0303584951dfb23283f0935",
+    "kichThuoc": 1468407,
+    "ghiChu": "Tạo bang được trên APK (ô nhập tên và nút không còn lệch ra ngoài màn hình)",
+    "ngay": "2026-12-23 14:15",
+    "ky": "JEudeQsovKEoYDQ5MipE7sTHUHpYQl/z2d0nyLCM9K9CyF9R4xT1mA5rpMmGA/cE/SkMoEy+vXgX9C9AIXjK86BuYbcEg1sKCGd2WsXPNfkWMl/ap4XoRQLELTlj8hj7smEPEIZ9dg+LDhysz9DWdQJrAjjrtwCRJlo5FC570qo3bEH+IuPd6sAhSabTKKIStHUORhghrPEin50HRGkM/LYWtDwQpW2qh4tfwdkKzelfv0Gfb8xqrtFe5OGBTMMjpDsMhxRtv6/UayWDHH4n0RP5jPzVxzJ3R9nLbSb5T5CfuPsqtpYpVTLWIxXG2K8U31h3lZw3mPY44V4wKYijlA=="
   },
   "pc_chedo": {
     "ban": 28,
