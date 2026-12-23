@@ -9,13 +9,13 @@
     "ky": "a3O2O2l2WA+U9FTWDzq/H/NIh8Fq39LRwlcsbN0hbwo7oJT0R/fbbSifXnezOmnHssA2Um3+ZUK8iUDISlPKT6ef4qYPwe6ry0vXFGO1WLvBRY0YDeYePxLxhDh0HgWgleOkN9JhJk5nnR9ioipZ0/RVBa4FsL96DCXdVGAt5TsQ6lViCnTWysBP+nMnVDtEUqLJ4jpgt/tIjcgE4prieVaTiCG4799FyLAMtwLg8XTIiHf9ec6UypvKIL5fKpTdofxvp9WEfroRBCF/pLbbJsoRi1dPAydD+3LHkLRh4eEpznWmpMowZcXaD1PandYQo+bPMS1259+h4+9FWcs14g=="
   },
   "jar": {
-    "ban": 10941,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v10941.jar",
-    "sha256": "4c1b0d50aa50a7d944ce0d5faed534bb29705690fe6eb0efcd3d48f13f0ef81d",
-    "kichThuoc": 1308910,
+    "ban": 10942,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-PK-v10942.jar",
+    "sha256": "b619ffda642ef741f3628770053b9ee8104136bc011cdad711878a6603e1cffb",
+    "kichThuoc": 1308907,
     "ghiChu": "Bảng Nhiệm vụ không còn trống trơn khi đang nhận nhiệm vụ giết quái",
     "ngay": "2026-12-23 15:09",
-    "ky": "336eG9VUwV4iwGiq5+881ZAQg8MIexsLnTzCFLcTzIzYHzq0WrA5FfDiE7gsepBMR27jlNiqpFt+/xR0TbYFYQojUTRRufemqQweU0tTi2tSJYOjUSotHCYhq/BRRNflACP/Gm1uZ0vhQwDahmWLfzNvJzHNNqxdYuKBZ1dyrHfSWjtW8IUtI7fX6h/+vu3y7HBB3wGS7eNJsf77Bxh+wvkQJok+tlvCY1Ywswb0W5h2usCPbe8WWZfZ1KjMyLTuESt0MwgfwZCTVLwK+2VhmwdpOVpeClrklwKCIbMstEFib+eUXTAFRcEwZn4yvQ4U8ERw0TGzUKyMPEJ14Ah7bQ=="
+    "ky": "B6Nj5YiXWaLOhH0acp4tOtHCCOY1isyHgXMRJbpRx2qMzrOjTRTG6pFs3TG7wy4Hz4N9q2wfVPY4bfpCz0OSowPSH0uhCbsdfkxdYEhkn3PDDEcEaR/HkgA/7zJCOhNtu/KdvXTIH4i9PtVzRL+vbA++QtSQ1aOUrHDVbPyya9DKFXggi4OVc0MVAI3KN1w2GIAG4LvddZYWNKrLKUKcZwtNU4Cp14wWKd6OnSOvGQ9m/N645OoU1ZIeb4m0E9Kf8lrZBiFRqeAkSaEsxNPkntE95+XLXnov9OsabnC+UkpRey6DrJ1Fgfj/jLEW2wYIUB1jNsu/c5fvCQDEqpukyA=="
   },
   "jar_up": {
     "ban": 10941,
@@ -27,13 +27,13 @@
     "ky": "ZVyXs9kT6ewfpF0ZQF8gJ7S60/XUOGUu19IXHA0USdGTQPtVwvdFwrMuutlUkYTRUaQsydiCJJMa4i0kMFHFOKzgD+X3vhppZZs4P4MAjpPe07ctlDnXo5Y/2/cST+heCzVm+N4w1j1bgSt5em0QHyQDLCTx/hR4cXYcaHiOxxRUpD4WvuRiIRSsvJ5J3CGTXJx7lktlDd/JfuVlKesFnoipPDUAF/IzSeYzwGCqHEZjxuGTdWlhOqlF2KGfilbxgUNJgFPwgwotj6cKOdp5zgMJU5hQRz9G6hQ2AbGX+AzolZ3kc+gNS2vaSEhF3wL1m7O498SpNcaLIqirGKuKOQ=="
   },
   "jar_pk": {
-    "ban": 10937,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-PK-v10937.jar",
-    "sha256": "a148d42afdb48caa88494451179dce2a4e59bc5f4da7685d11c4d052ac205091",
-    "kichThuoc": 1308821,
-    "ghiChu": "Sua loi mo Luyen do tu dong, sua hop do thu, sua cham lech o da khi dap do",
-    "ngay": "2026-12-22 23:53",
-    "ky": "r0UsAB5dYrxbLiiSWXL6R/cV6obu96erMinv4u8xUwdgsSV4qGQAnCkOIp2/XwI/Q11tYPCLSFKWr9dzfpxNb/ACG3Idjt8i7lZsWw9A1WtvN4HilP+Gm9BCes+RoGjNinxLGK7odT7r8kMlAS/Iry+cqBww+6Br5YHAwjAExBMFHdXetEud82DpD8Lu+W9dQwWz7k1rrfuvMVuJRsTq2gFrtP3QamPqJz3eYHMWS9+xaDTLo+GPLUM7E8j74rhHH5pydVuC5NNl3DaKvWguutXrT9slcb6LgZT6iCjL8hiHl6ijxcTfco9TRMSMUbcoJ0qRxeEg7wk0GCj5Rhqjrw=="
+    "ban": 10942,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-PK-v10942.jar",
+    "sha256": "b619ffda642ef741f3628770053b9ee8104136bc011cdad711878a6603e1cffb",
+    "kichThuoc": 1308907,
+    "ghiChu": "Bảng Nhiệm vụ không còn trống trơn khi đang nhận nhiệm vụ giết quái",
+    "ngay": "2026-12-23 15:09",
+    "ky": "AGwHD26hqBwXK67O5LZqjkIwuytDhreRLWAezQ+gTsxUdaJkscR7zH7xqWcqXr2nIdPAgaShdfu1eod/5s/dECdMLNUvEpPUt1MLGwXJmgUjBRrQxrLEPqlFAheFnJauyOyDs6uaBmkCFj1hOx72b0aQCWFOhETjV6EbXC4ga8IDuf2T+CMQJsH19uFtdUUCDEBhsRP85E3lOQUrrlqbFp56QVdSoqgcNDfmFo7MbXPt0GJsVfb2J1nN4MJv5qwXlbzBoGHWEqTPKhK+knJukKCOlYOHmhoyoyKLT2GgiMobbvWBWc5orYClHPf1g6FZazykdMYFAD3pUH1xkEHM3A=="
   },
   "android_chedo": {
     "ban": 35,
