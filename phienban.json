@@ -1,21 +1,21 @@
 {
   "jar_chedo": {
-    "ban": 10951,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10951.jar",
-    "sha256": "3218ee8fc33aaee2743f10352a13c159c432bb842d93d5160dcbf9f5d50949cb",
-    "kichThuoc": 1308238,
-    "ghiChu": "Auto Che do va Nghien bot khong con ban nham do quy, qua vua nhan",
-    "ngay": "2026-12-23 18:57",
-    "ky": "xE7f0ANi7oPgbLjY0SA98KX5RRPxor5Y3bjrcQVeaRHZ5xlBLNF9NmcmAWeyDbOIimTsaiD5XCT3ylAIDm3K0o68H0JMrpPT5ZpPj/TaRaIVSZqHQPzgwDrjiVpvp1HAEzHYvB/f4hv+WiBLtVk14tbQ2IiJmCilw/rzhxQLy0NGH+8T6hB5XyYth2m3AIhxEEsZVNBAvi+XzcVcunDcgsgCqTSWa/HIMlSHoOwolyTKnuwRrAJEYbfaW5+ddYnHep4SPiE9/s5wOjlH+cc/WAlu2XFtB+kGTfexf905qi5ISFa7HA552TWThSPhDM06VhWltd2hT8bClPta6020Bw=="
+    "ban": 10953,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10953.jar",
+    "sha256": "d3b34c4952d2bdc55b55d8bd741486437b1f8267302b86c5b04414d11dabadcb",
+    "kichThuoc": 1312285,
+    "ghiChu": "Them Auto an tranh ngam trong menu Che do nhanh",
+    "ngay": "2026-12-23 22:18",
+    "ky": "nFqPw5ypJKw3dkpSeGbBEY398OX+IhPWsnKCtGO/FBJPSWikfhzyt/real3t/lQDXH8Ruc9UwNOBty48Bcyq44RQ0msQq4orPNrPGlBEOz71wB43VfKV4acNe75W10NYWzw/oT4vdAkimHFW5tbhePA/v3ckYqz8c00DTI6vilgalNaD7OXHFK6DRUgt3DXsNvkmpEg5KU4j3J21tmMSpyckjZzAMFiYCwrKgVUCpJ6ySfErmLi3RR9/KlLCK86H4679su92Tzl4qx19R2xlASixSoO+7Kl0Y8PHykYw41SzGd/WAaGTyRIdCbXCsQuVMuAQ5U7HE68w2rYZTBgLRQ=="
   },
   "jar": {
-    "ban": 10951,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10951.jar",
-    "sha256": "3218ee8fc33aaee2743f10352a13c159c432bb842d93d5160dcbf9f5d50949cb",
-    "kichThuoc": 1308238,
-    "ghiChu": "Auto Che do va Nghien bot khong con ban nham do quy, qua vua nhan",
-    "ngay": "2026-12-23 18:57",
-    "ky": "N5L5SGoHiLQxeXirmiOTu5HqAFB76JyUuasMSxYtNACzrgpTNu3X7h6AwlzwAXDTO1Qzaa1n96177CZ8AOQGGdHD5A+cIcbHAtLQYY8lCI13Dm5v5mpmUnyapaKrLGPFPAZ3ZEIjT0QNR9x/pQz7WMx8zIPCLoeUMDW2d+i7wC/FZ3g9zrFtInLyGPcsOyHIYMYNxBRp+L5o1BZm0QQ/51bVuGm3IOtfxQ0snTK+m+0mrMlYMt0JRMDuw5ZiMtyHFDFrtVeWABD/53Ls/W8IpIiUmtk23qYAWe7iNCj3gz94HNdqWvTmjcpjYtHFhXtx6G9l8sPSvufstE9RJ5iCww=="
+    "ban": 10953,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10953.jar",
+    "sha256": "d3b34c4952d2bdc55b55d8bd741486437b1f8267302b86c5b04414d11dabadcb",
+    "kichThuoc": 1312285,
+    "ghiChu": "Them Auto an tranh ngam trong menu Che do nhanh",
+    "ngay": "2026-12-23 22:18",
+    "ky": "dzahxRwWPMwsXnTI6BkXxgTGs+vZ1dO3s2cWVMOwqtlgCVEWUbxqSBX93n1Ye34Dqu2nvq1T0rqVdmTp1lbco5E0cg0rp5HxkoM9ZlEsDxSKY3U6jEVX3sU7NE0dR6s46zJuOE2Ow+N7ajTx4c7FEArxEGh9ITjRjajwXHBAbRSKf8sjMcmu+XHBWoutXTfIOylRIiR/QwYX3ZjAEDntq8qzMtZD66If4NCMOVBi3RhaR+HT9TCGpWutQw42aprQmMBKgTkQxYlLeFnnVqPCkZJvuhXF9Q27wEFOODjjm593kCOGXLuBP8h7EqPSshho6Chy/eZpZd+D5LkET6cvcA=="
   },
   "jar_up": {
     "ban": 10948,
