@@ -1,21 +1,21 @@
 {
   "jar_chedo": {
-    "ban": 10939,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10939.jar",
-    "sha256": "322987a7125aeec721bb76ef8dd8beef8caa5a08dca8a8e7ef30232fe13ddad5",
-    "kichThuoc": 1308841,
-    "ghiChu": "Auto nuôi pet không còn dừng \"nâng cấp pet không có phản hồi\"",
-    "ngay": "2026-12-23 14:15",
-    "ky": "e4TpoAeiKSvpFGevr4RH59DmFEYsrPiWSB//IakCuuwxPmrMRtqDQtFiYI1my3lXec3Mo0/ti1upgR+NwS1AsA4GLNVmHaRBz0eKguTcTwdIMav4HNx/p7oQpWdV9LXq4EmMbtAcUNguBGcElqs7EXqiSfPw1JF0FkipElEcJbugn3U/6JcPkZwa4QR8OaSkkLLiQoyvmwjXkStG4nQwWJ2gzzaRwID2QBomPemHD+iAbvj0DLUpeT5Fn6hE9VsZcql7eOs3RZy8OV9Vakb+wXZf/3Mt9XuFMIdnjjQTf0ER2bCB+aeqVi3dPGbCdNenIbN9OU2iWKRT1FzK6uuKew=="
+    "ban": 10940,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10940.jar",
+    "sha256": "4bd303342233fcb6adb809fc1fa726c7f5c9b21d4a761d7e6a26bf6db4f9e3c8",
+    "kichThuoc": 1308912,
+    "ghiChu": "Bảng Nhiệm vụ không còn trống trơn khi đang nhận nhiệm vụ giết quái",
+    "ngay": "2026-12-23 15:09",
+    "ky": "a3O2O2l2WA+U9FTWDzq/H/NIh8Fq39LRwlcsbN0hbwo7oJT0R/fbbSifXnezOmnHssA2Um3+ZUK8iUDISlPKT6ef4qYPwe6ry0vXFGO1WLvBRY0YDeYePxLxhDh0HgWgleOkN9JhJk5nnR9ioipZ0/RVBa4FsL96DCXdVGAt5TsQ6lViCnTWysBP+nMnVDtEUqLJ4jpgt/tIjcgE4prieVaTiCG4799FyLAMtwLg8XTIiHf9ec6UypvKIL5fKpTdofxvp9WEfroRBCF/pLbbJsoRi1dPAydD+3LHkLRh4eEpznWmpMowZcXaD1PandYQo+bPMS1259+h4+9FWcs14g=="
   },
   "jar": {
-    "ban": 10939,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10939.jar",
-    "sha256": "322987a7125aeec721bb76ef8dd8beef8caa5a08dca8a8e7ef30232fe13ddad5",
-    "kichThuoc": 1308841,
-    "ghiChu": "Auto nuôi pet không còn dừng \"nâng cấp pet không có phản hồi\"",
-    "ngay": "2026-12-23 14:15",
-    "ky": "ZKjoM9cSkhkYghkBMi08J9bXOp+DKCzPjAipAK+yquHGzsMzcMEfFf5/RbtrinCc/1CzH0Iuq9bbKPVmhDQ1BinTvOHC0bIRsz6bG8y+eWGQLGWudqbAlKBQlrqMcoXeOBMCFwS2Fsf8prs+swEbyfp7gDYzS5p+a3lliuA/H5NGw+m5Gyxa/lfvArETKrEOTOctm3LdqlYilCdcKZDoMmLeQ911Hkzwq80bpARPWB/Jo4Oom9e53SJrs8BUAi9CcsRTR9ixr8E0C0jSPWx8jK7Jq8zV/ddv9w84F/c70pdZU0DiAdj05L21foRKRa7Limn442nEID4hEqHM2rgPVw=="
+    "ban": 10940,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10940.jar",
+    "sha256": "4bd303342233fcb6adb809fc1fa726c7f5c9b21d4a761d7e6a26bf6db4f9e3c8",
+    "kichThuoc": 1308912,
+    "ghiChu": "Bảng Nhiệm vụ không còn trống trơn khi đang nhận nhiệm vụ giết quái",
+    "ngay": "2026-12-23 15:09",
+    "ky": "5TS7tzgNI/qyZz09VVkKwRsKdWXP7I+CUN6YhaM7sHHQWB1dEgbvi2q42t8fOCLpZrTEFev40slUnlnGPWKOZqpT7fJ1i2dxVG/tOJp/4CpVbOq4+XYQuBhkTc3e4FjhjyPqFjmyOkbLsuuG234ioKI6/q24yzA+yq0SDzv9xwVZ+bn5R1kfSakvjRJjejZ2M+7Gxe0x1n0M8BMEceexrXjvNH4PrA2CmbbamThKW31+PtrRpXOfyIgYq0IQaOsnaZBAKUrOx7q77knMBFJPlY0I51A9ccfUzJ2kZleN0GdOc9LMV+/3Lh/k3/Mf474Ue1YWIzWkUfnLMmqaBN6rhA=="
   },
   "jar_up": {
     "ban": 10936,
