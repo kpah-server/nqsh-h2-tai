@@ -63,13 +63,13 @@
     "ky": "JEudeQsovKEoYDQ5MipE7sTHUHpYQl/z2d0nyLCM9K9CyF9R4xT1mA5rpMmGA/cE/SkMoEy+vXgX9C9AIXjK86BuYbcEg1sKCGd2WsXPNfkWMl/ap4XoRQLELTlj8hj7smEPEIZ9dg+LDhysz9DWdQJrAjjrtwCRJlo5FC570qo3bEH+IuPd6sAhSabTKKIStHUORhghrPEin50HRGkM/LYWtDwQpW2qh4tfwdkKzelfv0Gfb8xqrtFe5OGBTMMjpDsMhxRtv6/UayWDHH4n0RP5jPzVxzJ3R9nLbSb5T5CfuPsqtpYpVTLWIxXG2K8U31h3lZw3mPY44V4wKYijlA=="
   },
   "pc_chedo": {
-    "ban": 28,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-CheDo-PC-28.zip",
-    "sha256": "bfd994edc043c7962badc9d728b02e0ea6294e46295270a942f3b7b8dd1a5400",
-    "kichThuoc": 37659785,
-    "ghiChu": "Sua che do thu, sua loi mo Luyen do tu dong, sua cham lech o da khi dap do",
-    "ngay": "2026-12-22 23:15",
-    "ky": "RbxsJTaMtd3mJHT6YszjRsrd6T3AcXMXTikBLpwujIxbMYzi/oh907EjwQbvn37BCBSP5XiAoR6E2g9AaqKxO+bE1dGNyzpx1dmk/sxw4N3JNv7GU79yspgSZHbZeJ5OE1ObSXeoRutsaVnl0tj1NLQg2AUfWF+JYuLf7f4z/g4h9orCqKLRnVjRcovLyI2WryFXAJ62RIcfhl7f10SJwmnPJ8/ZLJscmGO1JVHUpuopXStvULVpid3QkcIRoJkOsEheWAn/+7i2jG2tdbpqPeTDt+iYpF+bU+GcznD5cKWaWgi5Zj7JVeVdytevQeb6J7LF9MudvJ+qSSqzh/KPoQ=="
+    "ban": 31,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-CheDo-PC-31.zip",
+    "sha256": "6453d432a58423765f1f885b05721caaee93de9bc802d6f4edba01de804c49ed",
+    "kichThuoc": 37659731,
+    "ghiChu": "Auto nuôi pet không còn dừng \"nâng cấp pet không có phản hồi\"",
+    "ngay": "2026-12-23 14:16",
+    "ky": "QlIYm7hJFIf7IS/rRr5ppNQAmkAclrp/ILt/oYh29+K0AkbRxUUNir3NRotb7E+71uAS7oJ7B1+oJy5Tn1Q4VUg/NktbIfqq6DtD97bg43OuQRoYFqqAJCcQJ5u18smcRRIu3ICW6B7g+iZ5JQHAilNAbx6pfDX3Szz4Dcan9RLfxx9ZqTWTn1Uc9cX2EV52rHN++e5XprxCAj5rww+IiYLrtJ2XQ6u9Pd09Hx1zAYkk+TsLwpot6b7I49+k31Y7tk11pDWuLYpQ2a+z0DC+fQu1Vmqwbc7qO6lexCiFKxcI/HqPDOI9iZ3HeYIQo2Idb26U6dRMlj3lq7kxe3ZS+Q=="
   },
   "pc_up": {
     "ban": 29,
