@@ -63,13 +63,13 @@
     "ky": "0XYDAFWfgxyyqkTT5pK7utwgD8qOz8e1CdOTjOBoQAl/0bSSOHh8Gcv6VoXfRV/16CtsF9bUmArVYhyR3qmKWf3wdbQJzDRn41vKroG6w7A3q6lkbfzEZaaCg1Xbl1PGWniM0fV79PXvSTgoRGDva++iH/Y5hAElepf/N8+oSZSVT7IVHD3Vj8bqCCVpdkVlSiIN/BEyI7pH9dznPP6lSZsQcCOaWobVGLlL9vhCmCUEVsMQFatwOc27ir3kKZT7ChbHvILeoQyh/x7IjdoQwYuK6Tk0Kcwn50ScDQT7ImkhnV9sKcS5gAPby1uA0pBWaRIxIAOakNdslyxp1CBSTA=="
   },
   "pc_chedo": {
-    "ban": 32,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-CheDo-PC-32.zip",
-    "sha256": "3db96e39f50c5ea90b8510180451a98d7b2fea51fb25f2dd1acdce404e7aadfc",
-    "kichThuoc": 37659784,
-    "ghiChu": "Bảng Nhiệm vụ không còn trống trơn khi đang nhận nhiệm vụ giết quái",
-    "ngay": "2026-12-23 15:10",
-    "ky": "yhU9dL4hAo0EQLV+Ox9U8Nv/7qHa+iobfeZQEAId7WAEAAChCkjPi52gQxG8M5g39zUApoUgtBmm7phAIOlTuwWY7ijeZeVgkXGyQF2M5hZ/uQDpA7Dbc0osQtR23CIQVpn5uvq9er5AtnzDNdeghQNYzlkjU2Y8xlIjemHGflbE+371hgXvSIHzJbQuQ8w3iIW6X6l8Y9hb234BbX0khLFpnMfJd+LjKl7x3st6DA7Od1bM/zTJSV76VTbS4OeOI8jpaDpOXdEKsqdYdxtbUByeVdeQ3OZvY0eWs/g7OS+rhQTqqG+t+6V8zm58ee/F2xveItYKxG5M8LKI7OAXxg=="
+    "ban": 35,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-CheDo-PC-35.zip",
+    "sha256": "19b43d9ddf60adae8ece502e2463f338c5af2adaee101cf4cd7e6ea749aabf9e",
+    "kichThuoc": 37660139,
+    "ghiChu": "Auto nuôi pet: pet no thì tự đăng nhập lại rồi ăn tiếp, không còn dừng \"Bị ngắt kết nối\"",
+    "ngay": "2026-12-23 15:39",
+    "ky": "xrhoNfe1PaE5KYMICD2VjjmT055mfKhcVoINXNr7SpjS2vbtlkl7QXS8nJCiKmSU85D2JTKO7M/m3p1RJDBjXonivCSqWis+bd8N58GxGK/bhhdzIjRq9h2c8OF/38cB0IfmTeWTS0wlk7O+SuEzDDe6rcpLKsRFwOKURdlF/95ik4q9ZuVWQmhcCEJGQuiKdRIXKHp/KhzL/oSUvMJkcUiL547vM4hSji8m4lDugvRNR9ud/ui5SQmCi8ZU6dCyCIJDfzP7PjFFT8/BkIIo5kbTncRqZPd4qTX5eAWylTPljxlSZiGEvIX0IK3A0TtxfYt1PZrMws5qVOfkDUNPQQ=="
   },
   "pc_up": {
     "ban": 33,
