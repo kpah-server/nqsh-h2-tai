@@ -72,13 +72,13 @@
     "ky": "u+Y5QJN4Jsv0TxBDdMSvC+BrFlMWfxXN7MxBo4OTbpGx+DgXypHZo125rE7mvdrflzZGVDGuUcmb6QcmGjHOpRVP/B+SccZYjdNvF27WSRtxHOzCueeLyAlL8kzlQU/WSfDigaWyV2CHjHk50jKfaazpdqm2BfBtkD6DDGjDSV5TWjI4g7mYiaugZ2xOFKKkYPSti05BlMcYI0nNHSovwH/rb3kuYZ5P3oFpC97L5a6Fx9liLISEsNiix8Q6youInPImwbSKnAW5MocAa7lxvEMXktvTzO5RCTtgtvUrkhFpSbCgLT6Zj8xeJKsXPhQ7DSo8iwCqQ8doWzgsje+hWQ=="
   },
   "pc_up": {
-    "ban": 45,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-Up-PC-45.zip",
-    "sha256": "b4c1cc00aadf4ca7f87d2df694438d9be9d4929d87c2545d212ead094af76708",
-    "kichThuoc": 37672310,
-    "ghiChu": "Chế đồ lẻ từng món; đi bộ kéo xe qua Đông Sơn không còn đứt dây; auto hũ VIP đặt thấp nhất 50 triệu (mức đang để thấp hơn sẽ tự nâng lên 50 triệu, xem lại trước khi bấm Bắt đầu).",
-    "ngay": "2026-12-24 17:26",
-    "ky": "50wKUC6subJVCgHh/EFuVeeNzurFN704eqdaDSiZl+14p1ruB27gvWgoaAD0LGadMYrWiaiyys3/pozKg3dEyCOKu8A63hTUqM8zXpvars03ToZaqkraOWtpLwJqLnvXsTN7H/0yPts8HdjjEzMRYHwuBkL16WZyk+laG89B13dXA1lXodqMz70MJcL3O9FDIR2ZZ4fH8dlE4xeCIUogy8Gm1l25DAdDjozfjyUFeJI3VIdXekYo634tBwQdNLzBAnryromeSVoTV722pq6HxEUmkNwMB+ANz3b4xxPRxtaMDCbSmSQct+lxEor2As0phaKoKOCtCyOMjankMnhf8A=="
+    "ban": 46,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-Up-PC-46.zip",
+    "sha256": "7e98f31660165ed55a7d6fc660d30ccdc5ddcaa9f407ae60f6c7da511dabae4e",
+    "kichThuoc": 37672372,
+    "ghiChu": "Menu thêm dòng: chữ ngắn gọn, dễ hiểu hơn, hiện số dòng đã chọn.",
+    "ngay": "2026-12-24 18:55",
+    "ky": "38XHU6aYR0xIUzxROsd/nY/K018b2pDwbLilw1tfNMCwnHyv/Q546a3pSkCzgNUXGfQgr4HMTRcVVygzNrfcO1qOMRS3WBrQwTrsMNW5brhIyFjL9UPiC3h/RatO1r4dxvkBKeHVvndxcpuueHMw47zKkcQ/5E+6TwhVz4cUYHUO+RGtV6k0BfHZZemXiyu7z14HbzUu2XovsZ7FH8c/hhhp8l4tMJCDjmq2s4R70mhdly2znHAL+xT0+8XE+fKLVMrGWcFT7hoCNeiMAvIQrkDjoLCo5SwAJgoXEixiqF/4MWahxUNFFAulQYmHCLDdqAK9Ir+ygUh7390KK8Aofg=="
   },
   "pc_pk": {
     "ban": 45,
