@@ -1,21 +1,21 @@
 {
   "jar_chedo": {
-    "ban": 10968,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10968.jar",
-    "sha256": "c98e1fd02e5a9955f1621e26780bdef61ef5721c6f399bf78f41f680cf8e1929",
-    "kichThuoc": 1326940,
-    "ghiChu": "Giao the: giu nguyen muc no va o phim da cai",
-    "ngay": "2026-12-24 22:07",
-    "ky": "kUQtwQlvCF6hzamZMXCnlw2tNZWU2Vbi1jTqXf6v1aTnFH209bwbt3hbTqWz5ru8ELgz8P0J0OZZKvlFYR6ziMHmt3vB3qd9YnNT6u/ZDUT9d6QTPnOJxxD3TeKZ15i03/g5nwQicv/bHVgHLTezrXUn4Yd0ZfC5RCX/KXbc/7fgoWaFnQhlQ7K6eNjdlfjfKPB7YwvKvjjTT9+1zQkN2xx9sUpO/1qNgUwyasogmWx278Yww52gHFD92k4Pd13wXzHAu3fFB0tG9cK2fWpg0ot7IYix7hXjfVuOCHP1e/8SfZPBLa9uP2O7YlLtciHRntus80ye3a/1YGdfamXPeg=="
+    "ban": 10972,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10972.jar",
+    "sha256": "1fded9ea2abce18da46849ddcd4213ddabbeed3b4a9186480e7cad725ac26643",
+    "kichThuoc": 1326832,
+    "ghiChu": "Thông báo trên bản jar chạy ngay trên thanh skill; bấm Auto pk giữ nguyên ô phím; chữ Giao tiếp không đè dòng Lượng; PC hết vạch mảnh ở khung menu",
+    "ngay": "2026-12-24 22:59",
+    "ky": "HTyMDWZQ0quX8g3lSgLjNwipoG55mqfRIcPoWU5hdZLrgDt/aXygmkfx4lb5bc7SRISsGkPsE8i8vF3QYm7oXWRDN/vgRs99UegaV39+GxNPRcXTtAp7SVx/vINImK+o70BMorAvgPWmS5rWQkeeQI1Ddo9qnZ0O+0+mPJttikPmHlptu9ETdYMZT3DHa5wM0YC9IQ4yVPtX5v98kMe45gyXrE2CK9+L+iUccQQdG6RGOHog1fP5hM1zBBYqurjyuqb0b9kqkvc9tlnbbE+vBixDWliy3KRO1mO9tfqwtJeXOV4SOlbV/jWmLr+rct72XSPPVwMrpxldCc217vJ6Yw=="
   },
   "jar": {
-    "ban": 10968,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10968.jar",
-    "sha256": "c98e1fd02e5a9955f1621e26780bdef61ef5721c6f399bf78f41f680cf8e1929",
-    "kichThuoc": 1326940,
-    "ghiChu": "Giao the: giu nguyen muc no va o phim da cai",
-    "ngay": "2026-12-24 22:07",
-    "ky": "ohSumIgUJaUJYkkJ598ndPyAVpLfq9j8J/Pyph394o9sAo0Lapl6s0ucJVZcP9B0H+65uXHWYJKC7WOCFG2tppbkSPiZvjEb0naXde13lTYuvLjkZO2TURa5KutuDOuKK6r5SIe2BYrpGdOXz1gGKzTQ+IwKU/b2nECvN91+5ytQgstucn1Jt2GMDd6pgldIZC8zbO08OBXSQO0LwusmiZ+dIVnxtvJNwqzDHPitQqkl4ql82rsXNlsffwadGoL/ro/PVTQI3MDoNsY7QBQKlpGS01bRAh+xynMmiH/9196Ca2UxdRBZoxOCPRu/i81vjzu54acFPsgf7ktymaBVPg=="
+    "ban": 10972,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10972.jar",
+    "sha256": "1fded9ea2abce18da46849ddcd4213ddabbeed3b4a9186480e7cad725ac26643",
+    "kichThuoc": 1326832,
+    "ghiChu": "Thông báo trên bản jar chạy ngay trên thanh skill; bấm Auto pk giữ nguyên ô phím; chữ Giao tiếp không đè dòng Lượng; PC hết vạch mảnh ở khung menu",
+    "ngay": "2026-12-24 22:59",
+    "ky": "K6awxGAuKfSFxvQ3vL33juPwCPmIe+eigYzmmAhEAWTQO4i4pRDzCqrutlHQqCAU+Ddd3KfEzhnci5ErHlPK0EEZwnyyepBJRka1jg4lptFTwHVpdQS/YnGUJBYz0j2prlyBVeZYl0tHK7JL0Unf18+A54x3JxXQXsrIUY42i596FI/3vUToqGzidhQX5xShdrXrMYGLeUkpQrnaAdhSK5UZFQK16yYKDFQfJLowKqBTaYIM9HkHvy8ghH8ipfgrkyRIW6hv+UYgNOXdw/CPHmXj6uIANdvooGhfWyJHId9+wIaZpopwUIUhjLvLzGqGCauTOmkHDrkff1AWdrhS3A=="
   },
   "jar_up": {
     "ban": 10968,
