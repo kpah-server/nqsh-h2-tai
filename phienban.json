@@ -81,13 +81,13 @@
     "ky": "WOVnv5VddeFbgLyvMGF1lRzo7XxsTIHQIwWoktEehBBruljvYuPtExJ4qCc4D9HUHNEXP62QakA9EsJKNg9ckBsjyW3w9GTW0yIEasUYDOlWRUpjIcznQxw1aOXh8zOhqM42XNIxIzjpj9DvwMTEgOp4X5Sw39TprkNT6EzFxIZKm1iqlq2F8bx4MQqkim3mkDInVpOLFCfNULs1CeqfxrvdHFwulji8dpfgrasYEiPzzkfsLb4ZhYTGzv9Qcr4dc5HmEYtPbVa3x22mpZe18dYDe/wpi9ENnh6B79chWiP2MaSwLjeN+5Jxr9n2anRL75IWz8QHhe3zp8E/YbgjiA=="
   },
   "pc_pk": {
-    "ban": 36,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-PK-PC-36.zip",
-    "sha256": "e0ed5b263743b4d78c46d1af16e661ce7db24fc1ab92107cfdb453f1deeee1a5",
-    "kichThuoc": 37659218,
-    "ghiChu": "Sua loi Khong the ket noi khi chon may chu, nut Dang ky mo trang web, tu vao lai game sau khi rot mang",
-    "ngay": "2026-12-23 17:05",
-    "ky": "rcr3i7lYH/0KbjaDS+Wb6XK3gsIa0WkwGbfqdI61l1hk/pjFGa0HaCa3Qd+kTO1C1j90uTV/EG55EVbh9VN3SBz2ztS8sk5DNSIIx1Qv4WLRsLFDbjJ6Ot0/D3Cq0bOkUfcFq5g7IZ7LmCcc83fk2G7RHhPOuOwGDZXg6BRn1U2Wv3/fzWEZ0F3kCRMRxqOjxbZTryU7GLPwsDzGaeH+taOALqCSJcPvPW2YAOtn3Ag7BSlgQXIfGv4DuASKxqW9WXWu2GzvCJpO8ajozHkP1WZInZPqtA7pXDv4yFB48iW9dHn7UFLLBNVD6U1mufdDpQswWFKclMm3uu3RZkgYBQ=="
+    "ban": 43,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-PK-PC-43.zip",
+    "sha256": "1871ff408b1745c41e5e4e10d376f31af437d1ea1574871dc756c85132cedded",
+    "kichThuoc": 37670102,
+    "ghiChu": "Sửa lỗi Đại bàng hiện thêm một con mèo xanh sau khi đổi map",
+    "ngay": "2026-12-24 14:27",
+    "ky": "eX4NPavCiubG6sFEYkYfW9vYeLlLrkqcF7C4yrpD7DPn1SWoR2U+ZrNneteBKr2+43361DmwOn7TEo3UYhQp98OEy+9QS6L/WQpc8sha3yyH1YGPXTxij12yBz8fuVbs/eDtlRv4IQfdOn1gt95/9A4C1+e3IEm085B3ZnEzJFMwG9Oh0KuWegac6s9PTOOX3K+Ard6kFt+Y3+DDgSUMz+T/eGji985G3/bIKB6RyMqjrF+eGq7tagx1ELoHrTJ8qoyNaB1Xj28fzaB9Muou2CwQyiFkL1mgC3uzCMti+SelpVbP0f/MoGh9vRAXy/csBe/M5mmIERFu/dDCYJFzmA=="
   },
   "ios_chedo": {
     "ban": 18,
