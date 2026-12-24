@@ -36,13 +36,13 @@
     "ky": "sEd6jkKjjeS2ZaftkhGrQEKP4EslD7zBDD+3/+5OSMs/RZLSN0i7IDbDyjJmIUPoWlBPCiuxJ/HvcQrR5NW4Y6PiRHEB590aBrqpXwMVvqoso87vsb+/mvosgMc1j8HQ8+KG+Y2SX9AvuRhiIuUcvQxvKO/EXxwD65tkYMiCoP3RU41BDRn5vwxlnr5zmeNLjAQZpo9GUpxBTlTsd1wWnX4CwxIFLN2T46FPTzG7sIFk9QwyArC+KXNhiK5h8YQ4EpmLhd1/uIhKYvJGH6Sn9Vi7LRH462XFh3SpVrMaE90m8fDqk/mkMGeGapTjNuhWKL/vEIrVi8CUNo6qfc9fmw=="
   },
   "android_chedo": {
-    "ban": 44,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-44.apk",
-    "sha256": "de9ce940d2eeb2c8ca7ea21ff763bc826d4e06a72d37448ff81bda37edb83ee0",
-    "kichThuoc": 1461439,
-    "ghiChu": "Them Auto cay than (Che do nhanh): nhap so binh muon mua, tu mua, tu tang toc, tu thu, chay ngam",
-    "ngay": "2026-12-24 12:17",
-    "ky": "b30kWWomLBrBu3f3CtXxXw9dmnEzs4AUNQG9CzOVOa0/iLM0WnOAfQcqe881+aTueeTPIKL5h2kEGTN8SkuuQXlQsOWq+TBvxTv7GGnMe+GtIoOANnam3trpKOaGhpWxqO1g5WXQJlXNAhugZuTkcpDxv/K+SVcQV/VI1mAqf51/2e1fJFkNfqAZ/wmY4Uq31ZgRHLKqevGftIRJZscLSeRzJ657qA0PTorcLJREAgyYV4nqUdBCnIlIIIWhz8r9qfirZLZjlfix/LKYwjefYcwMSsqQ75HHb+Bc8pLFxPgkdozU+55s02F9tZxbep0kYykUgPJiG29TCaWdWaqYvQ=="
+    "ban": 45,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-45.apk",
+    "sha256": "41717d1702790f410afbeb30b5b84456cc92eecc929079356523a1a931766070",
+    "kichThuoc": 1462191,
+    "ghiChu": "Auto cây thần thu nhanh hơn khoảng 8 lần: tăng tốc và thu cả loạt quả một lượt",
+    "ngay": "2026-12-24 13:11",
+    "ky": "2YRjP21QCtBgYi/QHJ+7oOk7XuQ0QjxE2j3VvK7aO7CxZwEFcdfAlEZJ5n5d8hNRm31gf9NDHXGZJSQjH43D/LoC6CfSlaJI3jucYbZrdJgdPlkVp0O7ikO6oIPMALXuNkpm+5d5BD39c9wbmPwwQ62P/CFUO/IZ2abK9z5Me7ahaSWAdkkhBgrksFNJURaR1pwGy6nJdDygOLUrdZurkqpdpL10z2rEmFGAhm2cd+DpG2OVLjmct2dxfe2uKDlXUaSRvDpmlsOkxryzqJMXEcPa8LuLcgEnWtptEEn10aNrG16pW1zIRc+V+RBlMr6MkPXEby4plViPmdqg7651uA=="
   },
   "android_up": {
     "ban": 39,
