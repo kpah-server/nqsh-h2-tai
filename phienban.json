@@ -54,13 +54,13 @@
     "ky": "d0wpR4t8UvYV/zod9isjyNBzflOfFsIYTl0pqjwiP6n0TNy2FOKvG7Ir2+mk9O5bIm0/wGsHf3Ui3+OUqCquQmIvXYDakpD88yPbO/LquqCBLRRGyiKqDmzEgAPmekH1K4+ZfxGKsZGLD4FI+ezIzsHYtj/78hl31ILKxDFjUF7f1F2ayAAqTaJse3DL/RbNfy+hVsySbiNaYyk8EgODopEmRX22B9Z9DNYF1WvlplG0BGBilmoe6rsGQ1un/NzgAo0kovw1/FE0J5xsRhuEVskfMEdItIeLA2/8A6i4Bnf+hLq70heUM3Yt+Gnhao7EU9O5EiKMYqr/oix2DpFmmw=="
   },
   "android_pk": {
-    "ban": 48,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-PK-48.apk",
-    "sha256": "234b428854f8213d33fa81ffae19fff29c4b329ee57b066bc6c1d974a9b9f07c",
-    "kichThuoc": 1477107,
-    "ghiChu": "Sửa lỗi vào game bị báo lỗi client, màn hình đứng",
-    "ngay": "2026-12-24 15:55",
-    "ky": "V1w4A3UG4zPKqPnux+CQhvMiBfobzOyFZJhAzeXU+T6tM1jrU9QKhi8pXpR2E3nFVUk1khUwi4JMuqUoIcXagBp4VE5b9O81P1qcOPu9D4AZo7e6/f2CXvaQ0AB2KvQIgirTX88E0wRA+apMZ9Gp4tgI/epU6ZLRzuPX0CNTidfSu9eQFQSYRiAcbnYXTyAwkpnzIstZjmaEvxN7p6WlSeQzcXZDePTFHkcAhqnNyrw4uE5gFsLnVJC1COtnG9e6Wempyuj7mO+8gA5eTNh8W8e7xClOKPV/1DFTgxis+k4fI8of02nAvfpP1V81L9hZnQC4YSuAabaiP1Y62TQcuA=="
+    "ban": 49,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-PK-49.apk",
+    "sha256": "bd25fafc495304d22f3d851fcc98147be8295ebcda79ed402717d4cc4b210076",
+    "kichThuoc": 1477415,
+    "ghiChu": "Chế đồ lẻ từng món; đi bộ kéo xe qua Đông Sơn không còn đứt dây; auto hũ VIP đặt thấp nhất 50 triệu (mức đang để thấp hơn sẽ tự nâng lên 50 triệu, xem lại trước khi bấm Bắt đầu).",
+    "ngay": "2026-12-24 17:25",
+    "ky": "UoyO73+nAOH9LRuVQSiw4f61aY+Xx5xcol6KoxrpMQ0lYjuP73zYlKYqt7YXwsY4K7Rp6RUufyS2OnmAK7EnzEtbCtmey1bcXjCSwzNoWmw8BvED73q44SGIXDrE7HUiDcBukOAg3PtX0CvfIDmFGJplj4tiWMClkO0ZQ6kqt/ZrqKfRyxTGkM+CBSuhfVyAzGTJw8+HZJr/Lf5Qv5In3hsSKaBZjBj6A6fmcQfUkadpsa/18YqPOmk0mf9M2ex62DJ24S+MP7eX8pVPaIjrXnEdZjYQXaBBENHHHopMQ3JwtWpqLRwU+SjML19k5NCxGO/1aLN3shCENRHb6Xp8tw=="
   },
   "pc_chedo": {
     "ban": 44,
