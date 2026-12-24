@@ -45,13 +45,13 @@
     "ky": "uDsEKhxZXdS6zu224n5+CfE5QlfOy4sb7CbxDr9nKpvCaHHjGeJC+D65U2a8dxsqlPnH9eSduKZVRF1H+LbP4MiYvPr9/oVicHCu23sm0v960tkGnsLHAvBRBc7xwH6g8zPoh02lOSCi8L6r/VqbmWWd4B4v2UvSxkkLZ6w0g7BrxEBsoN57E8AVffAtktE/4K+KmI+gauiUP7pY7BDx6e1lT9ajPzVHHXoklwN04TeZ/oZZr0wxzqTW+r79yo+gP8+B7k2O7XApqfvb1z74QzDdmS9mM62oZkZuA12pLYZqST3/zYo8fQq0+9G15XJmnoWoxrS9T66Flq5LP818MA=="
   },
   "android_up": {
-    "ban": 47,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-47.apk",
-    "sha256": "919a98dda0ec1c8dc11fca493837a674adb07f02940725a564500e44775f5e7e",
-    "kichThuoc": 1471791,
-    "ghiChu": "Tên nhân vật không còn bị che khi cưỡi rồng, cưỡi xe",
-    "ngay": "2026-12-24 15:15",
-    "ky": "hHErQ9Cul84ek9t+YuhcjSeS026wtYdm3JirRGbji942S5BLGfb0WDXwbjV8yN/PCdQd0+Yd+fKQi4E0JTS4gSgNtUZpohYWHA0zpM99BeJNRCUR9BqoaTQorgzD0i3+vOMT9eZ9sUy3svlqwRAa23UntjcbEzlKitGnvmTu9vVIyFAT/PQuNM/lNxLdsbY1S1qnDGsO6nKnakUaByRr5NV3E5/AlopjPefZv6LhwstTgsBERlXOFOQpqJaiuKQ0CtcT+Jbv3lz3T1jhSOJTMx/F3Is1p49vJ2/8ekCmNhJSOAtmQ4d8Muxyac3ZamNOymQKrkhD2jaQvllXKOiw6A=="
+    "ban": 48,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-48.apk",
+    "sha256": "14fc323ec1a16df6141e860d3f9539b00f9e6861c510213c17f8899f0f04888a",
+    "kichThuoc": 1472059,
+    "ghiChu": "Sửa lỗi vào game bị báo lỗi client, màn hình đứng",
+    "ngay": "2026-12-24 15:55",
+    "ky": "Nn1m/dnBMZrtUcfaaq6bJ2XWDEo9T2UzUuO7CfPDLXElDeldrxgeDRzxxwRySMZTULVZuqR4JUxo4iHHtz1YHXeAhpGX/cmH3NleqZ8ESv5J9fZ1m5B6CU0osA8Zx7qDXQx089xBfg9QYFjj+UrODWo2vyl6oPhUAxs6a4XLmW521picK9eiXg0pcTEfSaoN4CTHSefMCagbzy9UAQCFi5c11Wg1YQc9E23JSI1GmTM4K+SXG1cmJiFrJ1abP2hzDHkDYypJu1run5GQ2gZkx9gDDCiIkzHIkEBmabsm+YFCW/drD12sq0+yTFTUt0X1jqXkjvisgWDvfu6BDucilA=="
   },
   "android_pk": {
     "ban": 47,
