@@ -36,13 +36,13 @@
     "ky": "sQ2tWf6eeXR0oQlz8e5pdTL/0pCVp45WeCgtRIOLAij6vmvevCvifX9bub09ghock+Ax5dBzTa5vcif4Hsl2VKSXRXxaGkz8DG2FFXEsrigfO0TGg6eSKzZpROhQpngEYNQkQD7yCcFLpiRhY+hDOf0z6qJxHiRp/LtKAdkmtwVpvlYTviGfapYiuB1uIiRy7zwl/ScUxe2gmFJDrd6lQSuT9Cm1mnVvxhd+40lVyav6Cz81uqguFGR8h8Kp4Ul2n8PTFoDtWWR3/pvyAYECFp7Of5A5PN49UUAaaY14y8+lTEpjVfFRg3nhFX6B5xsu/85ufXPsTS5DnL5a+mJvXw=="
   },
   "android_chedo": {
-    "ban": 45,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-45.apk",
-    "sha256": "41717d1702790f410afbeb30b5b84456cc92eecc929079356523a1a931766070",
-    "kichThuoc": 1462191,
-    "ghiChu": "Auto cây thần thu nhanh hơn khoảng 8 lần: tăng tốc và thu cả loạt quả một lượt",
-    "ngay": "2026-12-24 13:11",
-    "ky": "2YRjP21QCtBgYi/QHJ+7oOk7XuQ0QjxE2j3VvK7aO7CxZwEFcdfAlEZJ5n5d8hNRm31gf9NDHXGZJSQjH43D/LoC6CfSlaJI3jucYbZrdJgdPlkVp0O7ikO6oIPMALXuNkpm+5d5BD39c9wbmPwwQ62P/CFUO/IZ2abK9z5Me7ahaSWAdkkhBgrksFNJURaR1pwGy6nJdDygOLUrdZurkqpdpL10z2rEmFGAhm2cd+DpG2OVLjmct2dxfe2uKDlXUaSRvDpmlsOkxryzqJMXEcPa8LuLcgEnWtptEEn10aNrG16pW1zIRc+V+RBlMr6MkPXEby4plViPmdqg7651uA=="
+    "ban": 46,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-46.apk",
+    "sha256": "3ec1aedf00c01c781b5ef340fa861b7790d786c49c4cc4f858a2ee59a52ac732",
+    "kichThuoc": 1462231,
+    "ghiChu": "Sửa lỗi Đại bàng hiện thêm một con mèo xanh sau khi đổi map",
+    "ngay": "2026-12-24 14:23",
+    "ky": "Op6P4s7A9BJFo81IIf1nxEi15tax6b/Syz26a0EzbxQCo1fWYB4CWnugAbKQHbJm4VHFRrXbk0JapLHLLynv7/nbh+KAoLBErKnUsW0REOVAGuYGPbGhaFEG56PFRlczCBR3Bw4VeTtXOE7izsfYcS4HIUVWel2Oig30gTj/2Mk6MhI9fciUyzq16QF0BkhdfChGLF7vSubXTfeP4y+nnDsJGnFi/pwQAyDLyARIpiV/XBeO/Jw5y9fq9dT/QbzwxbmP0YUz1UqCxQhAfSYoBlwEnn6XWWk1UvJoe13sOk+6onnGLVtwCmDT6vdeC7urXOiFZOrjBTW91gWz9HUW7w=="
   },
   "android_up": {
     "ban": 39,
