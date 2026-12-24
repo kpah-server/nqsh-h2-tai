@@ -1,21 +1,21 @@
 {
   "jar_chedo": {
-    "ban": 10961,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10961.jar",
-    "sha256": "cef1043c779a5734a746c0bcac5feb8709522d49b5e7eabe4ef3ea8ed4d87cc1",
-    "kichThuoc": 1322730,
-    "ghiChu": "Sửa lỗi Đại bàng hiện thêm một con mèo xanh sau khi đổi map",
-    "ngay": "2026-12-24 14:17",
-    "ky": "jVH0jdOnCggPHZjEokOz89Ux/a7RO1aI3vQ8D/jDOky/khYbB7eFx296obQw7qfvzuveImcGtVBUcNeh46hUlBRzJCmL2epzMqyD7WaJzk/VqmeFVvvu32SGj/xIwvwDc71mqKYuNjdqPrATydKpSE+Jk0fAYr4M8xKgSKFpMYhmNaXQ+6uHvDT2Rys5zF6FpOsulLj2cqGiU0r6SGe4PWYTqw8fALRuSmotkAmzk008nU3av1B8oWEkWMqHaZ17Bfvrey9r37qUO0M3CchRQvrSlE6iVCk+OdVcBiRypy+n0sgTmAf21JzYkgE/qdw90azEkYGY6AQ58BTAnqbrGQ=="
+    "ban": 10962,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10962.jar",
+    "sha256": "5f92d633476b9d0d9a91591436b4f05f61afb917201a00e37517ecf57f5ea830",
+    "kichThuoc": 1322755,
+    "ghiChu": "Tên nhân vật không còn bị che khi cưỡi rồng, cưỡi xe",
+    "ngay": "2026-12-24 15:09",
+    "ky": "6xLNxIfyGsR1NY1ppkGuQgViYSyVkTyAK65WCcndeH4eOjd7QmBVkm27pB+3COShxAzqsl2TaE5LQYrWKf41agjGV5UVDWfan21/iudkCZCSaodnfPWV4pzEy1BrvUfFNSS3Bef6WbCBWlXAlTY74NJwk+Eg8KHu+1gGCNOeohd0JT3idMRThmjsu+d/UCl6dzuMvDaf01/thUqJtVridiUFHyLT5QtKupgxQnDxWT7v5FPHjUawoAbHMCgJno5Z9iiUne1GbriCXx5DVWWibb2TTgOyZV9Jicl55qmuiLdhrSGcQoK9z60/K9xfx60jCtioMrKtWOBp8+LhdHWhUQ=="
   },
   "jar": {
-    "ban": 10961,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10961.jar",
-    "sha256": "cef1043c779a5734a746c0bcac5feb8709522d49b5e7eabe4ef3ea8ed4d87cc1",
-    "kichThuoc": 1322730,
-    "ghiChu": "Sửa lỗi Đại bàng hiện thêm một con mèo xanh sau khi đổi map",
-    "ngay": "2026-12-24 14:17",
-    "ky": "tQRT1BVQLjpAXXcTP7L1BqCG+znV/USDMY4IGbNSyE2ER3pNYW4DBaodHrn2JitvH/2YIwCXErjxp4KKGxIuSOFdyt6TvdaoWW4K75MaBB5mj0ipMDpn9D0IZ08RN3E6ziKCskbpkFRE4Eunc1bdzrWJ2mT7LtDDCRglCShaUM0BgaGszRv8iU3EPV1BsWLXme6Qu+KQTs6JudJym9TbJXd3KO+7vEdZHgB/MKWE9xnly2hjct+T6pUnr0oDuZuyZFdVL+iNAswb5GqdeScXmOFGLVyqaXZ2gd48RXs/Fmf1VJ0GaRRygCNNN5wW6CN5DZeNZdLvTk5t3OmF7ZBRzA=="
+    "ban": 10962,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10962.jar",
+    "sha256": "5f92d633476b9d0d9a91591436b4f05f61afb917201a00e37517ecf57f5ea830",
+    "kichThuoc": 1322755,
+    "ghiChu": "Tên nhân vật không còn bị che khi cưỡi rồng, cưỡi xe",
+    "ngay": "2026-12-24 15:09",
+    "ky": "P19B6z9xo6APjB6Zazv42nMf1PsLiMKmpkfNfzlhoOIsJQXPEWHcIDzoeQ8WQzHTu+C4A9O3VD64WHwAOItnShJ61TbQqao3YvGQ3fV7uPZWotXox/L8s3ko3EApeYscxB77HGKHENEzg10xZ8/AjKMFHoDeedEk/iroUtpzw9vjWuWRjHln5ASKx5piVbxnb3jJvgvMZFJWxTR4+F+9SUBEKuTCZI/7PO8JdDl2CJ88OI+I6QX/zXazugEYI9uxRTRmvoKFmvk4+7O0dlihLZePMoaJgD1F3AogLmanEQa/8aJvoZDgUJdc6DS6RPg7G11OHq/BPdYlT5A2iaCfRQ=="
   },
   "jar_up": {
     "ban": 10961,
