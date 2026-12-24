@@ -45,13 +45,13 @@
     "ky": "4bvhqxn9CdgxVJ+22sVIn9fCc+wZ7fG+NquIhYlRDbUySimXJlL/5nc/QWnD5o+4kiEPUda+JuR0fjKj9/Ja/1BAlJhUWpL1SvNX3FHbCMQAwVhxBx2fGNZ2k6E8KgrdSOzzIA56VZmWnjFjRZEqUpbs0a0TsT7dSuYfzBCJZdsqL2itw08Q9KeaXoghxhBa3SZBiBuluslkf1jTtbaBazPUNCf3ts3y0z/XYr0RTAMIZFxDgeK1MqHfgLe04RA3TOnEch60JQEYZANZrZ7UNeOnD0tYtNEuJXCo7J9wpB81rQEHEq3hKBVS8lHms1iQRZQL5/UwPn2sBszfJC3cDA=="
   },
   "android_up": {
-    "ban": 50,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-50.apk",
-    "sha256": "aa65839b8a705cb80bb76d058b36a4b9356c355ea367a3c2cfa3b05e09ec0a45",
-    "kichThuoc": 1472187,
-    "ghiChu": "Menu thêm dòng: chữ ngắn gọn, dễ hiểu hơn, hiện số dòng đã chọn.",
-    "ngay": "2026-12-24 18:53",
-    "ky": "zYpR/Qj0OrGmHiQM/BMu82P5OcaCshKwPjB0mFEZunWgJH6liY+F/bNQ9+oti1bOtBrjzBcbbuPwQtckgisqmcoBgHLub4vyaZbS/BD9W6YwgLHp5ypcpBZcCpWnBiCZOe3oGzXQgquks5HLsRIPipLnNCunDn7C+Wggl6aP94eAd/b4Bdpe05wb1hiPD0AJUpvWgs/2njLIRA0ErEDpVehdeiHH8p4aQzTTrcB6lp7Pvt5tdFN1diBBSsGl1YUgJ0A8jByX+AG0NM1yJJ9hndYMwvzj8AancS7miMmP/035SmPuiQtHzuljfHkPqyk6DleLuD6bAjtxszE18KqNUw=="
+    "ban": 51,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-51.apk",
+    "sha256": "eaabc49b37669333c876e3e5febae32bfa95bb062e30c0c89718ddb0a99e07d9",
+    "kichThuoc": 1472027,
+    "ghiChu": "Giao the: giu nguyen muc no va o phim da cai",
+    "ngay": "2026-12-24 22:17",
+    "ky": "6ORGDpjUtqWF/iokuHJ0INRAFSMq2bc4IZug3fqmGvuqfalhOs4w3R9B9XmWL+zB4ZUkh8eLsqneKETykhKx8VqkwdBgo0geIk6j7XlfXk42ryczNNef0ESi3X9G0xVH5Cl1+s3ElCcdBHIJBVwnRcE/UnpCklIMxvJLESFtjj8TXI1oZ2P1faG39b+aN75Ql8FU5w4EGde8tKUJ1+ceeKEf59Qacau7Cx7NglFDZq1tZuXj8IH54RtQ+bJSynwLXqVxX/vHSP89S0mNvzqvdUWS4zRFzwBL1Im9tWGqbdna42b6Q8eAvHmY6AMSqm4OzoIjNIlU6tS3Tx0ZX0wvWA=="
   },
   "android_pk": {
     "ban": 50,
