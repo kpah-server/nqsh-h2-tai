@@ -1,21 +1,21 @@
 {
   "jar_chedo": {
-    "ban": 10960,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10960.jar",
-    "sha256": "88f7e44d5f8f2e3c480b7c1acbb87f66ef23485eb42483533b58604377469c98",
-    "kichThuoc": 1322711,
-    "ghiChu": "Auto cây thần thu nhanh hơn khoảng 8 lần: tăng tốc và thu cả loạt quả một lượt",
-    "ngay": "2026-12-24 13:10",
-    "ky": "ZK2h/pZze6ZucKSnHL3cyjCVo4I+wn2NCemouuLyitdX68YE4Qlu8WIXVqod77sk0igs2oolK/Ix8zURYPMwmP/FL2g7tJC4DTHGZrPYxKX6HltQxPjNfEmJkc97MHsgf3rCJzrDZb3WBf6cbb09fiz2VjdiUBJjDbHpeI9f/NvBDQCKuRKr6CJBpEpirPYpq7gvstXP/zVh1S/BKaRulhWmtLU9TbRTZ8W8Oo/8S5tcsZwfISJEGR/NhW2q22gV4mnnISPoRaGX+h8wlryIDYavThaRGnyjm4ofgkfn7r+2nUw8IGlL82VAdzaKZd4/bCFFhQPxlUpUXWdO4CWz3A=="
+    "ban": 10961,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10961.jar",
+    "sha256": "cef1043c779a5734a746c0bcac5feb8709522d49b5e7eabe4ef3ea8ed4d87cc1",
+    "kichThuoc": 1322730,
+    "ghiChu": "Sửa lỗi Đại bàng hiện thêm một con mèo xanh sau khi đổi map",
+    "ngay": "2026-12-24 14:17",
+    "ky": "jVH0jdOnCggPHZjEokOz89Ux/a7RO1aI3vQ8D/jDOky/khYbB7eFx296obQw7qfvzuveImcGtVBUcNeh46hUlBRzJCmL2epzMqyD7WaJzk/VqmeFVvvu32SGj/xIwvwDc71mqKYuNjdqPrATydKpSE+Jk0fAYr4M8xKgSKFpMYhmNaXQ+6uHvDT2Rys5zF6FpOsulLj2cqGiU0r6SGe4PWYTqw8fALRuSmotkAmzk008nU3av1B8oWEkWMqHaZ17Bfvrey9r37qUO0M3CchRQvrSlE6iVCk+OdVcBiRypy+n0sgTmAf21JzYkgE/qdw90azEkYGY6AQ58BTAnqbrGQ=="
   },
   "jar": {
-    "ban": 10960,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10960.jar",
-    "sha256": "88f7e44d5f8f2e3c480b7c1acbb87f66ef23485eb42483533b58604377469c98",
-    "kichThuoc": 1322711,
-    "ghiChu": "Auto cây thần thu nhanh hơn khoảng 8 lần: tăng tốc và thu cả loạt quả một lượt",
-    "ngay": "2026-12-24 13:10",
-    "ky": "fuOr8iYry8tYNxHyTogc7mX+S+l4txDaG6xmC4sabvbYtuZRF5pfqV3TAwQTwWAq5uMjmpr6owynED2j8l/eMjRyG8A/L/vvsH4VROa3xKEyS5W9ClF+0rE4X4vFlNhIN97TbW9rMd/xQlAhQSPYEQiAYYb8yz823Qq3JnSGkKZ2xatOgVpyCDHHaDMdCJWpW/JatW+F/X3EJR2QpFFWFgvofAZb0kGXGA8UVOjC+3hVQ7pan+hApOWKPerM+iemCAbOse5JyOdIgbRdY76XCzL6xYKxLFmHh/AOP78hsHVS05XPJuh9cnGOwctz4z4Bc65Ymb3eaGCfwn2yYdptmA=="
+    "ban": 10961,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10961.jar",
+    "sha256": "cef1043c779a5734a746c0bcac5feb8709522d49b5e7eabe4ef3ea8ed4d87cc1",
+    "kichThuoc": 1322730,
+    "ghiChu": "Sửa lỗi Đại bàng hiện thêm một con mèo xanh sau khi đổi map",
+    "ngay": "2026-12-24 14:17",
+    "ky": "tQRT1BVQLjpAXXcTP7L1BqCG+znV/USDMY4IGbNSyE2ER3pNYW4DBaodHrn2JitvH/2YIwCXErjxp4KKGxIuSOFdyt6TvdaoWW4K75MaBB5mj0ipMDpn9D0IZ08RN3E6ziKCskbpkFRE4Eunc1bdzrWJ2mT7LtDDCRglCShaUM0BgaGszRv8iU3EPV1BsWLXme6Qu+KQTs6JudJym9TbJXd3KO+7vEdZHgB/MKWE9xnly2hjct+T6pUnr0oDuZuyZFdVL+iNAswb5GqdeScXmOFGLVyqaXZ2gd48RXs/Fmf1VJ0GaRRygCNNN5wW6CN5DZeNZdLvTk5t3OmF7ZBRzA=="
   },
   "jar_up": {
     "ban": 10948,
