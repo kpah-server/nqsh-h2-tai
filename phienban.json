@@ -1,21 +1,21 @@
 {
   "jar_chedo": {
-    "ban": 10966,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10966.jar",
-    "sha256": "05e75f09569a322c9685862dba681940437423df02bdf073db81fe48eedb9fe4",
-    "kichThuoc": 1327011,
-    "ghiChu": "Menu thêm dòng: chữ ngắn gọn, dễ hiểu hơn, hiện số dòng đã chọn.",
-    "ngay": "2026-12-24 18:47",
-    "ky": "eY42M4uq3eLpKxbNukNGxaTmSkNRTo4QNIQdfF6jnY4T3XfEFZO2xvwMyRms+ETUBHIS28b5e8bKtz5sDHsL9bVdOejvKLVsW1DeIuOznOf/L+d14QdGLP2YwPcTlxoeeZvWlIB3sz1hNNdHYe/dlJT1Ir7SEPo0/flfxr1MJvEyL7qMdYFu/VwbCI0TwLBPZG6IzQ9xFmbdnaHwu73pds9S5bXgvstYF7pFIA2TnpnIcbApA/1olYECwL4pZnK1GvZQGdqywKceEB/JaE2dvHErBJidpQl2Po9VflSb65OOQ33rpyz8OtbRmqw+njbKy1SEWf8aqeFdYvpHNXdWRw=="
+    "ban": 10968,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10968.jar",
+    "sha256": "c98e1fd02e5a9955f1621e26780bdef61ef5721c6f399bf78f41f680cf8e1929",
+    "kichThuoc": 1326940,
+    "ghiChu": "Giao the: giu nguyen muc no va o phim da cai",
+    "ngay": "2026-12-24 22:07",
+    "ky": "kUQtwQlvCF6hzamZMXCnlw2tNZWU2Vbi1jTqXf6v1aTnFH209bwbt3hbTqWz5ru8ELgz8P0J0OZZKvlFYR6ziMHmt3vB3qd9YnNT6u/ZDUT9d6QTPnOJxxD3TeKZ15i03/g5nwQicv/bHVgHLTezrXUn4Yd0ZfC5RCX/KXbc/7fgoWaFnQhlQ7K6eNjdlfjfKPB7YwvKvjjTT9+1zQkN2xx9sUpO/1qNgUwyasogmWx278Yww52gHFD92k4Pd13wXzHAu3fFB0tG9cK2fWpg0ot7IYix7hXjfVuOCHP1e/8SfZPBLa9uP2O7YlLtciHRntus80ye3a/1YGdfamXPeg=="
   },
   "jar": {
-    "ban": 10966,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10966.jar",
-    "sha256": "05e75f09569a322c9685862dba681940437423df02bdf073db81fe48eedb9fe4",
-    "kichThuoc": 1327011,
-    "ghiChu": "Menu thêm dòng: chữ ngắn gọn, dễ hiểu hơn, hiện số dòng đã chọn.",
-    "ngay": "2026-12-24 18:47",
-    "ky": "pInXIGjlUkkCJ5XsHbAGZRU1CVDGoUeNB1CXjnEvtw3u1lSnlOg/W9Ee4QJrfsMmQRRtkhZaTMLzx+I8jtsszMfP1loFXhueIVjxnvvT1ezF21htb/KMMKxcZ+BwHtKoPU7GgmVjuS2Wg1O9MBCYB3yY42/EBvV6WubiwhOtMJ20GqG/+my4WFjDqywv8LzU9PoKPgG96xBJ/VQuOqgp39S/z3bGp3HgaiE/bkB93TmZY0XFIoAb1ik+ry0yTfTFvcv1sMJMtjFeXdEkaorNd6aH9Gychgg7y0hpIgJ7k7MLuGwrsxpMYT1ntazubzvLY4IhRrHE2qfef2c/t3jPlQ=="
+    "ban": 10968,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10968.jar",
+    "sha256": "c98e1fd02e5a9955f1621e26780bdef61ef5721c6f399bf78f41f680cf8e1929",
+    "kichThuoc": 1326940,
+    "ghiChu": "Giao the: giu nguyen muc no va o phim da cai",
+    "ngay": "2026-12-24 22:07",
+    "ky": "ohSumIgUJaUJYkkJ598ndPyAVpLfq9j8J/Pyph394o9sAo0Lapl6s0ucJVZcP9B0H+65uXHWYJKC7WOCFG2tppbkSPiZvjEb0naXde13lTYuvLjkZO2TURa5KutuDOuKK6r5SIe2BYrpGdOXz1gGKzTQ+IwKU/b2nECvN91+5ytQgstucn1Jt2GMDd6pgldIZC8zbO08OBXSQO0LwusmiZ+dIVnxtvJNwqzDHPitQqkl4ql82rsXNlsffwadGoL/ro/PVTQI3MDoNsY7QBQKlpGS01bRAh+xynMmiH/9196Ca2UxdRBZoxOCPRu/i81vjzu54acFPsgf7ktymaBVPg=="
   },
   "jar_up": {
     "ban": 10966,
