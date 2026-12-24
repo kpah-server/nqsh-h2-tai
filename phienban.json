@@ -36,13 +36,13 @@
     "ky": "dT6BKE1cqi5OoGFK5e/L7a+fA0Ubop1AbPtLwIpQGrpmoX8pPYRTHVASiEECYLJ9nUa2vH3Xcm25s1wx0Z0Dq7iI0t7OefmBCpx6qvNaLsRGXBHjVbS51ndbeamnwnx23FiIxlu7UDddyaho99tJibSXExzD/v1ynys/3NeWhWCT3gJA5syDUj9RVUEs32MhvluQAsAxvhMdqxODgjcAEj0OKARoday7Oe9Fysc3byBf5FTjzt3tpDGhMZFE1dJ3wUUVM+UsUOPxR21RRovlix6BsUf6GZYynmILrgCDnpfzCLbuPQ/mSyikttsFW+Q61gWBOcohMfO2W+5uaJl6nw=="
   },
   "android_chedo": {
-    "ban": 48,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-48.apk",
-    "sha256": "d02f107f075b694a47d8bc05c8ee3df812939035a43d57f9c49d852ec1edc04f",
-    "kichThuoc": 1462511,
-    "ghiChu": "Sửa lỗi vào game bị báo lỗi client, màn hình đứng",
-    "ngay": "2026-12-24 15:54",
-    "ky": "uDsEKhxZXdS6zu224n5+CfE5QlfOy4sb7CbxDr9nKpvCaHHjGeJC+D65U2a8dxsqlPnH9eSduKZVRF1H+LbP4MiYvPr9/oVicHCu23sm0v960tkGnsLHAvBRBc7xwH6g8zPoh02lOSCi8L6r/VqbmWWd4B4v2UvSxkkLZ6w0g7BrxEBsoN57E8AVffAtktE/4K+KmI+gauiUP7pY7BDx6e1lT9ajPzVHHXoklwN04TeZ/oZZr0wxzqTW+r79yo+gP8+B7k2O7XApqfvb1z74QzDdmS9mM62oZkZuA12pLYZqST3/zYo8fQq0+9G15XJmnoWoxrS9T66Flq5LP818MA=="
+    "ban": 49,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-49.apk",
+    "sha256": "9db3592ee9c4f45d6a7221448b830d33736d231604b559f1e2eba871662894dc",
+    "kichThuoc": 1464427,
+    "ghiChu": "Chế đồ lẻ từng món; đi bộ kéo xe qua Đông Sơn không còn đứt dây; auto hũ VIP đặt thấp nhất 50 triệu (mức đang để thấp hơn sẽ tự nâng lên 50 triệu, xem lại trước khi bấm Bắt đầu).",
+    "ngay": "2026-12-24 17:23",
+    "ky": "BfGQtfWqPSAHUHiMZHas+VV8LJveGJVyomTkDsmONPDD3MbGri/NaBQ2+vJCVef+OPuJJyX5er87sIh/0quIdTfj/m1yj6Y4kqqGsGBsNk62eD0GmNRleTlThJdSFUF9L848ntc40SNP7qD3fDCIHTBXxmqOiblyUqGiCtb8w+AMuFM0y8CTW2FGDm4q5nsspeEWfu81TKXhiGi5qxqdRBmALl/3o14HIfLUdqjyzlPP/0nD4v5R9xVHPtEjrOgTuxPCwLpdHQuT0oi4UYRL5QX2mOLsBwC2v4JipXIGYypNKcXKoudqmklIkn9RI5b9wRRCQP0mLKUcq6WrCahrpA=="
   },
   "android_up": {
     "ban": 48,
