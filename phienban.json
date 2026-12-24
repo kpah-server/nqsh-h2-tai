@@ -1,21 +1,21 @@
 {
   "jar_chedo": {
-    "ban": 10956,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10956.jar",
-    "sha256": "e65046f6ddcc7f5e8daf1f99939c78fd0f1f91a934f4dc0c8acafe74060fe809",
-    "kichThuoc": 1321746,
-    "ghiChu": "Them Auto cay than (Che do nhanh): nhap so binh muon mua, tu mua, tu tang toc, tu thu, chay ngam",
-    "ngay": "2026-12-24 12:16",
-    "ky": "cMOT+RLmSLfJ0xT6ej5KUsKuzMiwSEFeo+2OnAe8D3XvIiHb3CTYenzyfLXvYeDzNOhDRX6yM3AZO2vAGfLspViyXAf/6Dys2/8JMEiRU2N452l670yEpC5Kdqmih4OhHnUaSnJ6LRRT12l7+wc11PjnIWqa/9uiCg6hZqjShxxePS39fdekk8fjA6a4gzGRAUS314n0wwIgaZSqIxyqo9qMAFkd+/FvVtkS3QHND8MGiccs5p+sgGbszLRTdixHRSq6EKTzICjFJVbdyHTOD+eMyPaV79HquKIVNRqQpRHEOP8hDu/orfkZdV+Iisw1uhRox3Gt9j4bRUTT4CMT2g=="
+    "ban": 10960,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10960.jar",
+    "sha256": "88f7e44d5f8f2e3c480b7c1acbb87f66ef23485eb42483533b58604377469c98",
+    "kichThuoc": 1322711,
+    "ghiChu": "Auto cây thần thu nhanh hơn khoảng 8 lần: tăng tốc và thu cả loạt quả một lượt",
+    "ngay": "2026-12-24 13:10",
+    "ky": "ZK2h/pZze6ZucKSnHL3cyjCVo4I+wn2NCemouuLyitdX68YE4Qlu8WIXVqod77sk0igs2oolK/Ix8zURYPMwmP/FL2g7tJC4DTHGZrPYxKX6HltQxPjNfEmJkc97MHsgf3rCJzrDZb3WBf6cbb09fiz2VjdiUBJjDbHpeI9f/NvBDQCKuRKr6CJBpEpirPYpq7gvstXP/zVh1S/BKaRulhWmtLU9TbRTZ8W8Oo/8S5tcsZwfISJEGR/NhW2q22gV4mnnISPoRaGX+h8wlryIDYavThaRGnyjm4ofgkfn7r+2nUw8IGlL82VAdzaKZd4/bCFFhQPxlUpUXWdO4CWz3A=="
   },
   "jar": {
-    "ban": 10956,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10956.jar",
-    "sha256": "e65046f6ddcc7f5e8daf1f99939c78fd0f1f91a934f4dc0c8acafe74060fe809",
-    "kichThuoc": 1321746,
-    "ghiChu": "Them Auto cay than (Che do nhanh): nhap so binh muon mua, tu mua, tu tang toc, tu thu, chay ngam",
-    "ngay": "2026-12-24 12:16",
-    "ky": "uTkymW/zBOeNjhJ1O2uRJPJERCC6bvOYvrLCq3GW7vCcBikoVqBykqCzjyobXPmIAOrkJ1DJNFWBzc2H4NdeoP92esEdH1R8kkGto7E+ERQS3hfjyWBUyHGEPS7bx/N0fjrfsQ1ZdhUOO/Mv7OHRlsfRhb6Vaqusd1+4p2AzSHtON7kg/ThoHDXwNe/3p3m8exO/gXEzotmxOeDeYHsbiPC8dStoyKdPzHsZsy4Z7GGBWNR6J4SRvgHhm1Ntg2PfDsaz0nESNKAjwqYkgJGaG7V+9uZYuMxq87PVT3YxP6LlDgM2ryM8fSFabHCVLUqB74vGs2vL35z58m5QV4P+WA=="
+    "ban": 10960,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10960.jar",
+    "sha256": "88f7e44d5f8f2e3c480b7c1acbb87f66ef23485eb42483533b58604377469c98",
+    "kichThuoc": 1322711,
+    "ghiChu": "Auto cây thần thu nhanh hơn khoảng 8 lần: tăng tốc và thu cả loạt quả một lượt",
+    "ngay": "2026-12-24 13:10",
+    "ky": "fuOr8iYry8tYNxHyTogc7mX+S+l4txDaG6xmC4sabvbYtuZRF5pfqV3TAwQTwWAq5uMjmpr6owynED2j8l/eMjRyG8A/L/vvsH4VROa3xKEyS5W9ClF+0rE4X4vFlNhIN97TbW9rMd/xQlAhQSPYEQiAYYb8yz823Qq3JnSGkKZ2xatOgVpyCDHHaDMdCJWpW/JatW+F/X3EJR2QpFFWFgvofAZb0kGXGA8UVOjC+3hVQ7pan+hApOWKPerM+iemCAbOse5JyOdIgbRdY76XCzL6xYKxLFmHh/AOP78hsHVS05XPJuh9cnGOwctz4z4Bc65Ymb3eaGCfwn2yYdptmA=="
   },
   "jar_up": {
     "ban": 10948,
