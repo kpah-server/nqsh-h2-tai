@@ -63,13 +63,13 @@
     "ky": "pn94iPaXOe8LmH2sFAVZnsZwnutjx6i7QlVXvDyztxgCq/bW522V3vbep+epEBXCuwYq9DE5TBQHZ4Esu8W8ChoOsM/cPfjxke7QZIVfPjASFgkE5cb0BgsM2rH0Z/hmSc+kHJosAtplLPKcrFDZ9DIy9NxJqG9UMyOS8/9GxaTncQkwlUTTpCTU/EKgIizv7xk1pd8zsvOKhmIVh7xdZhegqg8dNQ/OEvMfTbudt1r8byOrME29SUv9z0WXRcc49eoB8/qb61K9qZ6sX4ZBgDjsXwQZ7pElO9MXO2puInRq0q7RgzEUdhhp0yyif5mGJ9mHRcv30ilUXg5tLXPMSA=="
   },
   "pc_chedo": {
-    "ban": 46,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-CheDo-PC-46.zip",
-    "sha256": "c9ae3eefe07853c566c44cc95100818dd9f845c6bf6138bc67163dbfb71141f3",
-    "kichThuoc": 37673161,
-    "ghiChu": "Menu thêm dòng: chữ ngắn gọn, dễ hiểu hơn, hiện số dòng đã chọn.",
-    "ngay": "2026-12-24 18:54",
-    "ky": "u+Y5QJN4Jsv0TxBDdMSvC+BrFlMWfxXN7MxBo4OTbpGx+DgXypHZo125rE7mvdrflzZGVDGuUcmb6QcmGjHOpRVP/B+SccZYjdNvF27WSRtxHOzCueeLyAlL8kzlQU/WSfDigaWyV2CHjHk50jKfaazpdqm2BfBtkD6DDGjDSV5TWjI4g7mYiaugZ2xOFKKkYPSti05BlMcYI0nNHSovwH/rb3kuYZ5P3oFpC97L5a6Fx9liLISEsNiix8Q6youInPImwbSKnAW5MocAa7lxvEMXktvTzO5RCTtgtvUrkhFpSbCgLT6Zj8xeJKsXPhQ7DSo8iwCqQ8doWzgsje+hWQ=="
+    "ban": 47,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-CheDo-PC-47.zip",
+    "sha256": "ed5cda2943d05211e5e991540b8dd69d41916b684fb85b4394481b3532de75d6",
+    "kichThuoc": 37673323,
+    "ghiChu": "Sửa lỗi bản đồ bị kẻ ô đen ở một số cỡ cửa sổ",
+    "ngay": "2026-12-24 21:52",
+    "ky": "WEuGok4NxDBNQgZf5PqP+LA9AXgl/Xc/XeTxeGUXUKRIaT/fNJy3Z2KiZb5GvxklEOFouiOHRiS41Lt5hYCNkS5J0eFdrNPT13fI7X+hDX7HfVvqoARczFJRKEKJu6n+2xlybMeF5W0JhtsxMQddLI2/R6vTkVLw051vI2o7YVqtHjcOtOvnUfWMKJqLpcejtrxpzLjKEGYWBs0tvGIeGYJRevpsh0vdV4tGZkA5Xphm/6suNU0nKSxUTkZNS/eoquVZpa0TvFb4GJ2HMG1S6aGViFtQVPog7nfjzm17jWYd8AlO3RTs75mz70DlpkNiKIV+Nu1q0i+73g1z00MBrA=="
   },
   "pc_up": {
     "ban": 46,
