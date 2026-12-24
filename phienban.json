@@ -81,13 +81,13 @@
     "ky": "GFkOMGeJE7NO+1zM656IZXJrsTbNWvpORi3gBQzNP3CJEBLLL7rMJuQyEsFqBH5x+aFsJd23Cst1P1QbnTkHBPTPPZvwuIxGQX86Bq5lZBAKAzYAJgXLza4sDWpEAFCmbhtIDTfvr7Gc7bcXWDThYou5U2FrnFwtdDZbZy354nq09YXdhARu28WWLPVtffDFXvYyOdBFHZw85uoZLTkFUnO5P8nHDH0agwRwakVgHuGvOfOQlXq9aTK2L00FaB+h9ThCph0kyCg7f8sgfX/pJaQw+VMIKjlcFIos3hDdH8XFe247mdC3WrHxiaB3nXlszDLZeYwfRYN0jcxazlXcjA=="
   },
   "pc_pk": {
-    "ban": 47,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-PK-PC-47.zip",
-    "sha256": "b75d764bcf4bbef781ac45c046197eb2b09588794aca8f5552331b6365faad69",
-    "kichThuoc": 37672533,
-    "ghiChu": "Sửa lỗi bản đồ bị kẻ ô đen ở một số cỡ cửa sổ",
-    "ngay": "2026-12-24 21:56",
-    "ky": "MijSVqHCWwWX35RxAKDvBeRFoQuQMOjBrjx5X+/NHAuq0q2z/nHIkvwc/Cqj8Wp9+DYSPlSgT9lMSIVDjuE7ShKSZmgqOThuWUY86eaasMQM74jfZeLZXFlVGTgU5MKKkbNmAo+s3iDT5ssNMJqTVqbg8+1tB7qFR1pNaWY76Pyl1RSDNJu4U2sQCSfD7A7hvHoVoxQqd1vmkCVMNDv7J+/lrX2VlMMLN79GWaQFGFTexDdj2iWhhmOxGAh/gR71pzWE4V1omjepD4Yf6a3PSnvMjF/h3XnWThS9R1WkIq7ArtDXJ4QftfqhzN7XQxtKxFoHlbHjUtU2K/I2cSI8ZA=="
+    "ban": 48,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-PK-PC-48.zip",
+    "sha256": "948215c5ca1afc391187a0e3b1bd5abf8f767ed20988ff489ba4fd3d29ffe7f9",
+    "kichThuoc": 37672418,
+    "ghiChu": "Giao the: giu nguyen muc no va o phim da cai",
+    "ngay": "2026-12-24 22:22",
+    "ky": "oqCe+yydD/Ek7Wukq7lV82mk328e7ibxME22zz/4fSgAjseqooiZroXHY06TOM9kJgBugbwGHbo56CYy3/LT+DiXB9QgT5INu1BhrEQoLaSPhROvXDt25Js88fK1dYrE1vbztnTfw0IyYm7AomQwxFnHGsbtQL+BnqqDTQqm+ihyqg2UrPPdhCZ87hi44HKDOD9GiBZZerEDpqf1gbs3K6NLSgkiF6WjO0jajOsn33bNb5ROG3n0NQeojhNU/2ZciITbD0r4I6reAafNxcnhGQfxcmlDRAM9xm+TvNfjthMZ6vrt0SVpTtSG+eFKNTiF280hjdziORM8pwqUon+Kcg=="
   },
   "ios_chedo": {
     "ban": 18,
