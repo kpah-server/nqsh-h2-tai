@@ -81,13 +81,13 @@
     "ky": "MiscJ57ZpgROYFsBy8Eggg/LL5UQp36C046lTYuypeN3U/t5lN1+AZRz4m1O2keuDLME4vBrH4AjKZf8fmPCeYB0k8thHKm3EK2zgCplIQzWkU9MnL7h2dXrl/pFM9MGzOOu7qO3y3wgFwX/cQ7zqH3UabNQ13l4kQ7W7ZYjkHO+tcTqaSZeRodYDukz4sjOtLPGEG7TPo0JViS/c+G7IQyDrJ07IdBwRJozzxzzMch4uq6BGxRi5HmoQ38RvG9e5TtzNJH+ogkMJnNRHgD/A4/bURnAU/mP1NiDinfBzItTBGFXAI5SYrUuiTSaVh2zwPmgDY6ro57L86Rq2y4zRg=="
   },
   "pc_pk": {
-    "ban": 43,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-PK-PC-43.zip",
-    "sha256": "1871ff408b1745c41e5e4e10d376f31af437d1ea1574871dc756c85132cedded",
-    "kichThuoc": 37670102,
-    "ghiChu": "Sửa lỗi Đại bàng hiện thêm một con mèo xanh sau khi đổi map",
-    "ngay": "2026-12-24 14:27",
-    "ky": "eX4NPavCiubG6sFEYkYfW9vYeLlLrkqcF7C4yrpD7DPn1SWoR2U+ZrNneteBKr2+43361DmwOn7TEo3UYhQp98OEy+9QS6L/WQpc8sha3yyH1YGPXTxij12yBz8fuVbs/eDtlRv4IQfdOn1gt95/9A4C1+e3IEm085B3ZnEzJFMwG9Oh0KuWegac6s9PTOOX3K+Ard6kFt+Y3+DDgSUMz+T/eGji985G3/bIKB6RyMqjrF+eGq7tagx1ELoHrTJ8qoyNaB1Xj28fzaB9Muou2CwQyiFkL1mgC3uzCMti+SelpVbP0f/MoGh9vRAXy/csBe/M5mmIERFu/dDCYJFzmA=="
+    "ban": 44,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-PK-PC-44.zip",
+    "sha256": "b60cd56e6bc0f9f39a56bf8667143b5690094a1b7be94cc087efb079a0708e31",
+    "kichThuoc": 37670183,
+    "ghiChu": "Tên nhân vật không còn bị che khi cưỡi rồng, cưỡi xe",
+    "ngay": "2026-12-24 15:19",
+    "ky": "mjz832QG6LRgp1mufmLtRQRRhokPf0L/XHn29qpLmzLulTpxA0PxL3XZJ0M8IZPL8uReS6X29pn1+sh9qDhET88+FRFaCRGn++49p7ElGaZ5eenT/hR3EkWjkc0pyJj+wco3c327gr2dnmOdelhcBEIGQc4VeMjoHAOWEmdKIx9AT284k8mVryDLUxiYwCJC7cjJeaEAAANCH00JGNKDIMBnSccPfFLowc87JgRgR+jsZG7RQoyVO7YxyfOdRW+6GG1dwcIyihLwVpFFyCIlqtYYOFTnQaFPbvjKlx+uLSzpfbYuE18zso84uB5NS48MZ2po9rTzClsSpD6RPP7P2w=="
   },
   "ios_chedo": {
     "ban": 18,
