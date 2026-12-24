@@ -36,13 +36,13 @@
     "ky": "sEd6jkKjjeS2ZaftkhGrQEKP4EslD7zBDD+3/+5OSMs/RZLSN0i7IDbDyjJmIUPoWlBPCiuxJ/HvcQrR5NW4Y6PiRHEB590aBrqpXwMVvqoso87vsb+/mvosgMc1j8HQ8+KG+Y2SX9AvuRhiIuUcvQxvKO/EXxwD65tkYMiCoP3RU41BDRn5vwxlnr5zmeNLjAQZpo9GUpxBTlTsd1wWnX4CwxIFLN2T46FPTzG7sIFk9QwyArC+KXNhiK5h8YQ4EpmLhd1/uIhKYvJGH6Sn9Vi7LRH462XFh3SpVrMaE90m8fDqk/mkMGeGapTjNuhWKL/vEIrVi8CUNo6qfc9fmw=="
   },
   "android_chedo": {
-    "ban": 43,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-43.apk",
-    "sha256": "660a80347341fe000d1f5375c8dbd58fdeece1653fcf43a4231f92a40ba6d809",
-    "kichThuoc": 1458011,
-    "ghiChu": "Auto che do rot mang tu vao lai va che tiep",
-    "ngay": "2026-12-24 08:45",
-    "ky": "QiLP16Lxkx2PHRMQtYHbnuvHnOjf/yTGR/u9rLGOpMHnRORU7GBg+O1UZryZ3mfw3hmmq3HtFuDDczKo4qsUfGBu9TaPNFVcb3VGUsl051e7CndzhhAa6r/fjvpx1Tkg/zz4MJIY/5jCkQ1izqCdxumadE9LesanJrDYzrmCaNDDWNSluCHeQow1tJg9437fQ/PkZSfJjlMrW0Z1+3+2BUecqdIw1t7JbqJ01zjEjsJrhNdvx7LFS729O8f0tKWmzYZur1KGOQ3TplxkJdm5fEhtoUtHS3sBW2hEyrMEa0Ph4R06E6t/8jnrcsouVBCDSeA2m3myXRS6pkK9lc3CEw=="
+    "ban": 44,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-44.apk",
+    "sha256": "de9ce940d2eeb2c8ca7ea21ff763bc826d4e06a72d37448ff81bda37edb83ee0",
+    "kichThuoc": 1461439,
+    "ghiChu": "Them Auto cay than (Che do nhanh): nhap so binh muon mua, tu mua, tu tang toc, tu thu, chay ngam",
+    "ngay": "2026-12-24 12:17",
+    "ky": "b30kWWomLBrBu3f3CtXxXw9dmnEzs4AUNQG9CzOVOa0/iLM0WnOAfQcqe881+aTueeTPIKL5h2kEGTN8SkuuQXlQsOWq+TBvxTv7GGnMe+GtIoOANnam3trpKOaGhpWxqO1g5WXQJlXNAhugZuTkcpDxv/K+SVcQV/VI1mAqf51/2e1fJFkNfqAZ/wmY4Uq31ZgRHLKqevGftIRJZscLSeRzJ657qA0PTorcLJREAgyYV4nqUdBCnIlIIIWhz8r9qfirZLZjlfix/LKYwjefYcwMSsqQ75HHb+Bc8pLFxPgkdozU+55s02F9tZxbep0kYykUgPJiG29TCaWdWaqYvQ=="
   },
   "android_up": {
     "ban": 39,
