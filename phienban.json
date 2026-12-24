@@ -63,13 +63,13 @@
     "ky": "KQaOxdHrn5OAx/RAO/OCHGXkyDpPesUfpwoXnzeK9K+CaOei9mknw0TxDKpEHreQS1WXwd7t1YlkbUR3EiJ75oziuLu/gmVZ8Mq1SV9+wHGGcPpHVjteYMNMbcW9F2j0Pt5QBAMHANkUllwAUHbenK9wbGMO5ZMsPbv84pjpeENAEDshHB00V+f9VoWXwguLqxLyVKzoBCYmyEZPEdvAZd2HdQFmLte1zXU5omK0KlYgqrqVohsxwykng5g3y07hRYljAUOVdLy02nev+rv63EAHyqDwAJiaXl6Q6ftj89DWDFd8WDL2nhOiYtNOuXwT598x1ydNWZF4FPEQnRosTg=="
   },
   "pc_chedo": {
-    "ban": 42,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-CheDo-PC-42.zip",
-    "sha256": "62a3050e96c354cd8d33cf4ef092ee3f69e6d75d2593409be9010e4d3ab6ade4",
-    "kichThuoc": 37670864,
-    "ghiChu": "Auto cây thần thu nhanh hơn khoảng 8 lần: tăng tốc và thu cả loạt quả một lượt",
-    "ngay": "2026-12-24 13:12",
-    "ky": "DXpLnrGBbcxxDYAHqhmsHWWkd2JMXgb8u1afEIF5Ag/eO//KMODv/ZC9uC0F/sFt2f7qo8gzgjTyLtFNWnLcJPSVa8nZPMsEb664hWY5zNTU3oTrmEpHMK4YBpnluOlYjLK+KU2irjUJYLUhV0Q7PlTcHhHxjNgTKl5JfHnvaOrfcLuQBZzbJ8QSZnULGySFuhKYq6GcNkZ8ub7ieUJiPYGQmNrmzCJ9JnpWA/bSWhPAfF4glVocgZo1mO4Mw1Atp1gssYVZ1Z1/YutG0oe4avEa5WWqTPkliA4WBHbu2+f4KbElA81t/IhvnRBZOUYySXRiJQ+RniK1nBv+vfrhyA=="
+    "ban": 43,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-CheDo-PC-43.zip",
+    "sha256": "a0ef1a000fe58a1d6cc000a142cd5e1db3e03459c95597a1cca38b88bffef0aa",
+    "kichThuoc": 37670892,
+    "ghiChu": "Sửa lỗi Đại bàng hiện thêm một con mèo xanh sau khi đổi map",
+    "ngay": "2026-12-24 14:25",
+    "ky": "RpFzWjcm9PBhC5VyIW6FL6x2v2D1AbtP7jvX1gj3kRRyT07/y43olYkEBjzzt02TDZbCO5vdsdf6LoDoQyNGhdnfF7i7p+CMNrmVlXf+AqYTN9QIwfz1i9Az///FojH/8veZ8DjiMMTKWqliewRmhPH0quqm9dc9IC/MYbZubkzIlJ2MZc9Sjp7FKOV83jY9wnrqnKsfhrSoPRX0q/FK1nn3fGt3fGMSK0bcyDl21K4LafleXt32PCLjF85XmrYxURbIIJPTriNUz8o0fDcJlwjRAXRPiugjkcRU57lqeNH1a9L9ySYOD8wb0WK8ItEjuhZYoGt4obXnvG4BKt1Xgg=="
   },
   "pc_up": {
     "ban": 36,
