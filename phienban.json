@@ -63,13 +63,13 @@
     "ky": "UoyO73+nAOH9LRuVQSiw4f61aY+Xx5xcol6KoxrpMQ0lYjuP73zYlKYqt7YXwsY4K7Rp6RUufyS2OnmAK7EnzEtbCtmey1bcXjCSwzNoWmw8BvED73q44SGIXDrE7HUiDcBukOAg3PtX0CvfIDmFGJplj4tiWMClkO0ZQ6kqt/ZrqKfRyxTGkM+CBSuhfVyAzGTJw8+HZJr/Lf5Qv5In3hsSKaBZjBj6A6fmcQfUkadpsa/18YqPOmk0mf9M2ex62DJ24S+MP7eX8pVPaIjrXnEdZjYQXaBBENHHHopMQ3JwtWpqLRwU+SjML19k5NCxGO/1aLN3shCENRHb6Xp8tw=="
   },
   "pc_chedo": {
-    "ban": 44,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-CheDo-PC-44.zip",
-    "sha256": "46443ae6caab27ba6f74cb8a1efcc55ba55eee230151af1771b0bca67e810c01",
-    "kichThuoc": 37670973,
-    "ghiChu": "Tên nhân vật không còn bị che khi cưỡi rồng, cưỡi xe",
-    "ngay": "2026-12-24 15:16",
-    "ky": "icrYhqABXM0KGC8Ik5JUpdAXTU6fmLMbBFHfYDDKC6nd9XfJ3I+cQ7zFEKQ0KStTyFJidyrloMisfc43CuRLxbt1Nl0nUrXNKSf94cRu6WeAY8geeGpc83ED+W2kXR5/BlI0KeF9rqSZbMZqiCjgsy5xXOxyBpZwZMedOuD1I6leL3qb6zxtaryIbBe4ApJMFIqQ3zIcxcHc5MmaxhokTDxtmE7DEUiybhqFM7y8bz6I+vnKWNFIIvXaxAJNSEMwDHvzW8p/Iys3r4PZ3NL5+8R43PnXKmgmFGrBIUEHCA91MQRO0a2l5G+mQ+mwmXuumVDGyJmVvp9P4KAB8lehmw=="
+    "ban": 45,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-CheDo-PC-45.zip",
+    "sha256": "ffaf6868b12940ef1fc4018390cc32cfea691dc64cd0fd56ac615150d6b80437",
+    "kichThuoc": 37673099,
+    "ghiChu": "Chế đồ lẻ từng món; đi bộ kéo xe qua Đông Sơn không còn đứt dây; auto hũ VIP đặt thấp nhất 50 triệu (mức đang để thấp hơn sẽ tự nâng lên 50 triệu, xem lại trước khi bấm Bắt đầu).",
+    "ngay": "2026-12-24 17:25",
+    "ky": "iCqbq8keJuPF7lrCQIoD4fcDwgvSxaHWwakHGxSzdJlFOQoLuWMconJ1Qo+3T+JYqwZHsMCvPC8Y+ZMS8wKIrE3pAu8nPq4CoEkLCQqWa4ux+wVtvbXsljYxTSYv582TFQh0SC9xvpM1yjsqGG2nS+ge0hce+fnyX/3+tgx2DPvd+KHT8g/jDxbDtLaEsjkXBT6gd6fbuqXNNnbwC02waDnh1v7wlrKvGXuzIax7FQ/toIy0Nc0aS/Hh3i7d0uSSq6De5oD5zVkFNcnjB4jYfbzBM2AW+GKzK/tfGSLOGh09CZKMs7eAcblS33yI5m37awDqaq/JyUhEOucJn0/aww=="
   },
   "pc_up": {
     "ban": 44,
