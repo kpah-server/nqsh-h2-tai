@@ -54,13 +54,13 @@
     "ky": "hHErQ9Cul84ek9t+YuhcjSeS026wtYdm3JirRGbji942S5BLGfb0WDXwbjV8yN/PCdQd0+Yd+fKQi4E0JTS4gSgNtUZpohYWHA0zpM99BeJNRCUR9BqoaTQorgzD0i3+vOMT9eZ9sUy3svlqwRAa23UntjcbEzlKitGnvmTu9vVIyFAT/PQuNM/lNxLdsbY1S1qnDGsO6nKnakUaByRr5NV3E5/AlopjPefZv6LhwstTgsBERlXOFOQpqJaiuKQ0CtcT+Jbv3lz3T1jhSOJTMx/F3Is1p49vJ2/8ekCmNhJSOAtmQ4d8Muxyac3ZamNOymQKrkhD2jaQvllXKOiw6A=="
   },
   "android_pk": {
-    "ban": 46,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-PK-46.apk",
-    "sha256": "a59928a7e472293e5eebcbe3066d3f37d94dadd958de3fdddcb948207c21df95",
-    "kichThuoc": 1476847,
-    "ghiChu": "Sửa lỗi Đại bàng hiện thêm một con mèo xanh sau khi đổi map",
-    "ngay": "2026-12-24 14:24",
-    "ky": "KQaOxdHrn5OAx/RAO/OCHGXkyDpPesUfpwoXnzeK9K+CaOei9mknw0TxDKpEHreQS1WXwd7t1YlkbUR3EiJ75oziuLu/gmVZ8Mq1SV9+wHGGcPpHVjteYMNMbcW9F2j0Pt5QBAMHANkUllwAUHbenK9wbGMO5ZMsPbv84pjpeENAEDshHB00V+f9VoWXwguLqxLyVKzoBCYmyEZPEdvAZd2HdQFmLte1zXU5omK0KlYgqrqVohsxwykng5g3y07hRYljAUOVdLy02nev+rv63EAHyqDwAJiaXl6Q6ftj89DWDFd8WDL2nhOiYtNOuXwT598x1ydNWZF4FPEQnRosTg=="
+    "ban": 47,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-PK-47.apk",
+    "sha256": "5538ba5dffbc4f4fa8d70fd43a34cc42b5e4d338b6c67ba1902e4b52fe06973a",
+    "kichThuoc": 1476839,
+    "ghiChu": "Tên nhân vật không còn bị che khi cưỡi rồng, cưỡi xe",
+    "ngay": "2026-12-24 15:16",
+    "ky": "M5oWbeEPOpZDkeNCoICj4OcUYUInaMMIwD9/2nJoHO4b0LIkNblnuMVZIZt70iszyKxyvAgdlVepQ/mgDq+QwFrMAWerDO3EmSaSiKi9qLsvt/Jh5kZzv8AJ15hsGVNnQeCDVrAIafm35tcSkMwYp7cCcZyYpSxMZIORe1dj40N2crAsS/q4CaZcB7Dpz/3ja77UjgCXjEcpuwA9YvW121dLhUC+9YXo30iGEiF63lP3mCmSHZcX/4ZRxQSx5gSL2R91DZ4R7itgylRbRpPClq9RqS7BTP3hocp/WKCD5exd3qMezPxAAY/Nlw4x3Sfhy5pb5Dxplv3QoIuRZUc82Q=="
   },
   "pc_chedo": {
     "ban": 43,
