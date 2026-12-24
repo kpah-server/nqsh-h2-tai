@@ -1,21 +1,21 @@
 {
   "jar_chedo": {
-    "ban": 10954,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10954.jar",
-    "sha256": "6f9e3b3026f4488727bd1f38bdeecfd4930ba2eb5612a827a12d5a7ff0ad3173",
-    "kichThuoc": 1314507,
-    "ghiChu": "Auto che do rot mang tu vao lai va che tiep",
-    "ngay": "2026-12-24 08:44",
-    "ky": "CPS5DvtCno0s9yyi9NDA1tROwsVMoWs5BT8vhjapLEhre40kY/C5L5t1KBA6s39jF+sSTLektCzXHIgAZAPq7jPya+Jdqqcr86y1+GiXKgIQPbAvewqUzSpII36wN05Fv9ORrSeLSTSvVF5kEMaEnPEfTb+P1v6TGg/Czlcwc7no/UNVSIVCcTso0BpouJIVDSazdZxPM1uqqElWwdIxKBgo9jF+x2hvkMWmkqzCCqci0G7d4GXIPXe0q+20YpzpSH0zpROqoooVhMDtca/F9ZhVYOui0RtGFz5FNIbRoAeBbeKhm7KVyh+gMivb8qBfutna/1xbKTW40VQjjkXIyA=="
+    "ban": 10956,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10956.jar",
+    "sha256": "e65046f6ddcc7f5e8daf1f99939c78fd0f1f91a934f4dc0c8acafe74060fe809",
+    "kichThuoc": 1321746,
+    "ghiChu": "Them Auto cay than (Che do nhanh): nhap so binh muon mua, tu mua, tu tang toc, tu thu, chay ngam",
+    "ngay": "2026-12-24 12:16",
+    "ky": "cMOT+RLmSLfJ0xT6ej5KUsKuzMiwSEFeo+2OnAe8D3XvIiHb3CTYenzyfLXvYeDzNOhDRX6yM3AZO2vAGfLspViyXAf/6Dys2/8JMEiRU2N452l670yEpC5Kdqmih4OhHnUaSnJ6LRRT12l7+wc11PjnIWqa/9uiCg6hZqjShxxePS39fdekk8fjA6a4gzGRAUS314n0wwIgaZSqIxyqo9qMAFkd+/FvVtkS3QHND8MGiccs5p+sgGbszLRTdixHRSq6EKTzICjFJVbdyHTOD+eMyPaV79HquKIVNRqQpRHEOP8hDu/orfkZdV+Iisw1uhRox3Gt9j4bRUTT4CMT2g=="
   },
   "jar": {
-    "ban": 10954,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10954.jar",
-    "sha256": "6f9e3b3026f4488727bd1f38bdeecfd4930ba2eb5612a827a12d5a7ff0ad3173",
-    "kichThuoc": 1314507,
-    "ghiChu": "Auto che do rot mang tu vao lai va che tiep",
-    "ngay": "2026-12-24 08:44",
-    "ky": "LsgIGW9GVGfeyNoy3uKoENs/pjStHyRsxvxND6rwY3EnUwE+azybwxoRzAh97f/QBWhWe6znRuIrTAZ0ineBZqFEA0r07q/gweFhBMpkwu3L633idKBGxTzy035dtYezJh+pJA4g50xMg4Oo/kUni185Nsxr6fGeZICHbF/zEhj9FtdxYUJpDKs0YawpKos88QsmbwXMExQGx1ZV+wR8sWRZaElEGGHY89vPOWWUerzHbwX6icQ4njLkViqLCs8JodpnetMjNlT1SeLOKJ8vl1ee8JX2Gfhj47/ADzizMTnSTYDTYCpr4iiQk9fS71bS7I3s9tV5aS15iega0DRTyg=="
+    "ban": 10956,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10956.jar",
+    "sha256": "e65046f6ddcc7f5e8daf1f99939c78fd0f1f91a934f4dc0c8acafe74060fe809",
+    "kichThuoc": 1321746,
+    "ghiChu": "Them Auto cay than (Che do nhanh): nhap so binh muon mua, tu mua, tu tang toc, tu thu, chay ngam",
+    "ngay": "2026-12-24 12:16",
+    "ky": "uTkymW/zBOeNjhJ1O2uRJPJERCC6bvOYvrLCq3GW7vCcBikoVqBykqCzjyobXPmIAOrkJ1DJNFWBzc2H4NdeoP92esEdH1R8kkGto7E+ERQS3hfjyWBUyHGEPS7bx/N0fjrfsQ1ZdhUOO/Mv7OHRlsfRhb6Vaqusd1+4p2AzSHtON7kg/ThoHDXwNe/3p3m8exO/gXEzotmxOeDeYHsbiPC8dStoyKdPzHsZsy4Z7GGBWNR6J4SRvgHhm1Ntg2PfDsaz0nESNKAjwqYkgJGaG7V+9uZYuMxq87PVT3YxP6LlDgM2ryM8fSFabHCVLUqB74vGs2vL35z58m5QV4P+WA=="
   },
   "jar_up": {
     "ban": 10948,
