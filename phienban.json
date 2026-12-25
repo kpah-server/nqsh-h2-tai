@@ -45,13 +45,13 @@
     "ky": "scAkb1uesRRJbpNEPtsGRq/flFOVGGleU3hCPWGcr09rghIA9V5kIpIrN+9yPiujyX2ElzsneRVS4NzF0LOhYRVXBmGAt/2SKrQPpFMuqoXubu/T5yr20oFWX7tCoXPFho6v32qvFbkU6/H6lycZnAsftpBgOxgDfHagAo+fBdzP8ZEbz3OEMZdIRQmm6SPWTkZ1c/C3OHU66WiN5KdM6DBic+pWOV5JZreHRhDM5GSHa+5kloeQ9FtAqdViuDmy8cahJufkKx0bZaPlGP4zAYeAa/gUSVmxOUHpCEfsCN1JBjvUYrxCHcVRA6yg/V820rXiSOHOuZMxDc9/q9oAOg=="
   },
   "android_up": {
-    "ban": 56,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-56.apk",
-    "sha256": "7b0f667a5d4f48a177845428ffef682236b10b842ab958ee00ffb4b8bfbfbc21",
-    "kichThuoc": 1473031,
-    "ghiChu": "Sửa lỗi bấm skill không ra khi chạm hai ngón tay hoặc khi nhân vật đang tự đi.",
-    "ngay": "2026-12-25 16:49",
-    "ky": "TbJ0pWUoPBRB1RmrinoPk/W1DOZpl7H5Sw4k+cJ1/hhdBuOvhtvvvJIWENzINTpnzUp74Ry2TuLCT9Bj9Lqr0SfnxSRXJIwEJnTF2ePb+8qHrq/8yfhRRYHPfFSShlHj/KmZARbfeEcQ1b1l4zggKPepYHFL30zAT0CN/il0hFgf5zzZedvUN0B7amLQvFykGdalWSy11tQxYNmz/RRQWhZgAZoJ6nHDN/AS0y3YVrVpZHS9SjbNi+BP90v9FCorP+ft7Fj/RZVwG+OBEWcNc7jSymFSEcCeY76n/9Gq2UFh59uf+dSypalqiE/oR4ssUeu8tB+iDNELaNUgkkzsmw=="
+    "ban": 57,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-57.apk",
+    "sha256": "58812b50244fec160f343e87ecc9cf11e04af353a38e56ac7572d035b09b11f9",
+    "kichThuoc": 1473231,
+    "ghiChu": "Sửa lỗi ô phím còn giữ skill của phái khác làm bấm skill không ra.",
+    "ngay": "2026-12-25 18:01",
+    "ky": "xAceHWC3vwIpy5kHTAMuUUlrEhQPMMMekdxz1yTH0xhssayO2XycZwuJQlGTQX/A0gX4X3qu9dBNKydMK8Rcw2QULBTKbEdnlW9DZvD8TY7CprppwjJV9L6pV2TvSGtcwdzh28fdIEHZliy9XCW1ynYNnxIoSIy/SNgyKL6kCtod2VdjTiXykvQO9N4u0Qa6JrdAUfJjN6GHJlS1z6IIE1wMIKqs3fPTCk8+7sMHqcVIzyjXof63ywnDxNRUsR5KfF5tC6KNcxn2h6p87Jqbq7k53uknypLfJWVsv0hf9sbvLGutpfxFvm7MsM5wYL0eSugS2uIrVTxcq2GNh/7e6Q=="
   },
   "android_pk": {
     "ban": 56,
