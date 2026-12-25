@@ -1,21 +1,21 @@
 {
   "jar_chedo": {
-    "ban": 10972,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10972.jar",
-    "sha256": "1fded9ea2abce18da46849ddcd4213ddabbeed3b4a9186480e7cad725ac26643",
-    "kichThuoc": 1326832,
-    "ghiChu": "Thông báo trên bản jar chạy ngay trên thanh skill; bấm Auto pk giữ nguyên ô phím; chữ Giao tiếp không đè dòng Lượng; PC hết vạch mảnh ở khung menu",
-    "ngay": "2026-12-24 22:59",
-    "ky": "HTyMDWZQ0quX8g3lSgLjNwipoG55mqfRIcPoWU5hdZLrgDt/aXygmkfx4lb5bc7SRISsGkPsE8i8vF3QYm7oXWRDN/vgRs99UegaV39+GxNPRcXTtAp7SVx/vINImK+o70BMorAvgPWmS5rWQkeeQI1Ddo9qnZ0O+0+mPJttikPmHlptu9ETdYMZT3DHa5wM0YC9IQ4yVPtX5v98kMe45gyXrE2CK9+L+iUccQQdG6RGOHog1fP5hM1zBBYqurjyuqb0b9kqkvc9tlnbbE+vBixDWliy3KRO1mO9tfqwtJeXOV4SOlbV/jWmLr+rct72XSPPVwMrpxldCc217vJ6Yw=="
+    "ban": 10973,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10973.jar",
+    "sha256": "e55f40c28ac753fe667a2ae2a317be2d100d7b3c6a82f75ad43f1c9b91996bb1",
+    "kichThuoc": 1326930,
+    "ghiChu": "Auto đổi tiêu không còn mất màu vừa trúng khi mạng chậm; đổi tay không tự đi tiêu",
+    "ngay": "2026-12-25 09:48",
+    "ky": "3zFwB/HpIGLSSTMYhtU/J2GoTswQ/MPssUygDfkel3kDlDJS/Sf38fCsUF4LhgQnj6wi3VWfaGhaMb+w6lMSTCewlJNDIFAyYmGC0ukyU8wQf7toAGtQnfgtlhNRzs3NwJSz2xqCLils0MbX054hCvyRVKz1d6o310Jp+hy4BTIysLM7IHrB7F8GcuEuaJrMzrPXGZiRe5gyiLU6/zLDJJPbZ5A1yojnWJEtlBrzXH9v0w2oen6P99l7/7b1MqWAIkEQpQfdrB+8hAU6GXd2wKS6OjHnT3CWdhlqGfY4HzzvGGl8nyqqOwUbNTPknf1xo6UxWZzvfxyOJHjeglJ8aA=="
   },
   "jar": {
-    "ban": 10972,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10972.jar",
-    "sha256": "1fded9ea2abce18da46849ddcd4213ddabbeed3b4a9186480e7cad725ac26643",
-    "kichThuoc": 1326832,
-    "ghiChu": "Thông báo trên bản jar chạy ngay trên thanh skill; bấm Auto pk giữ nguyên ô phím; chữ Giao tiếp không đè dòng Lượng; PC hết vạch mảnh ở khung menu",
-    "ngay": "2026-12-24 22:59",
-    "ky": "K6awxGAuKfSFxvQ3vL33juPwCPmIe+eigYzmmAhEAWTQO4i4pRDzCqrutlHQqCAU+Ddd3KfEzhnci5ErHlPK0EEZwnyyepBJRka1jg4lptFTwHVpdQS/YnGUJBYz0j2prlyBVeZYl0tHK7JL0Unf18+A54x3JxXQXsrIUY42i596FI/3vUToqGzidhQX5xShdrXrMYGLeUkpQrnaAdhSK5UZFQK16yYKDFQfJLowKqBTaYIM9HkHvy8ghH8ipfgrkyRIW6hv+UYgNOXdw/CPHmXj6uIANdvooGhfWyJHId9+wIaZpopwUIUhjLvLzGqGCauTOmkHDrkff1AWdrhS3A=="
+    "ban": 10973,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10973.jar",
+    "sha256": "e55f40c28ac753fe667a2ae2a317be2d100d7b3c6a82f75ad43f1c9b91996bb1",
+    "kichThuoc": 1326930,
+    "ghiChu": "Auto đổi tiêu không còn mất màu vừa trúng khi mạng chậm; đổi tay không tự đi tiêu",
+    "ngay": "2026-12-25 09:48",
+    "ky": "ZNrWmOwUC6idyWZFdxYBohMBccuSr2L4auDHucfIjUQam4NPbbV0a+wybMmUng1FaHK4DSqx+GmnIXW4yWIeWm5Ad/GinptOUQ2kvycXH8jlwlTmTgK/AwJo49P0wSWxbfyyN2NXIjuIOvNBYCSMJNNP3p1w2zmJPQhDQEna11NNvefi+wArqomTRGfFhbXPMtS5ZaiJbFPoatq0N77O8J5qcp/3lED0SiUop29g/tD9me7/Z1ag9jeuQf9q6ldNQjn6K5iffNPWL4/VOZbVDa7y2j8WAIIpWd1U2OujXWnmApp3hmCk+rIGe0ouJC+3aJlz7xhxjtzXpIWgzBFkyw=="
   },
   "jar_up": {
     "ban": 10972,
