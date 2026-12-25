@@ -1,21 +1,21 @@
 {
   "jar_chedo": {
-    "ban": 10973,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10973.jar",
-    "sha256": "e55f40c28ac753fe667a2ae2a317be2d100d7b3c6a82f75ad43f1c9b91996bb1",
-    "kichThuoc": 1326930,
-    "ghiChu": "Auto đổi tiêu không còn mất màu vừa trúng khi mạng chậm; đổi tay không tự đi tiêu",
-    "ngay": "2026-12-25 09:48",
-    "ky": "3zFwB/HpIGLSSTMYhtU/J2GoTswQ/MPssUygDfkel3kDlDJS/Sf38fCsUF4LhgQnj6wi3VWfaGhaMb+w6lMSTCewlJNDIFAyYmGC0ukyU8wQf7toAGtQnfgtlhNRzs3NwJSz2xqCLils0MbX054hCvyRVKz1d6o310Jp+hy4BTIysLM7IHrB7F8GcuEuaJrMzrPXGZiRe5gyiLU6/zLDJJPbZ5A1yojnWJEtlBrzXH9v0w2oen6P99l7/7b1MqWAIkEQpQfdrB+8hAU6GXd2wKS6OjHnT3CWdhlqGfY4HzzvGGl8nyqqOwUbNTPknf1xo6UxWZzvfxyOJHjeglJ8aA=="
+    "ban": 10976,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10976.jar",
+    "sha256": "36b9aaa64bc1a0cc0f8d77489afe4f2e38cda79e7693a164fa4ea8173b1aaaea",
+    "kichThuoc": 1327386,
+    "ghiChu": "Sửa lỗi ô phím còn giữ skill của phái khác làm bấm skill không ra.",
+    "ngay": "2026-12-25 18:04",
+    "ky": "O6RXZl38d57qxx3vH8eDA/vKw0r+w5nj7yhSUdQjKncnx2h9I/yI556bHf16NIPFSBR2u65Ipefn0UVfI8nr0jcAT1tm/H5CtiD4D+h87bj3DyYrMkTHG0/pUYjDX6oxcKH9PY2GcR5czCy58Y4rfzQ6MSq3cuILKzqUpyYZD5Ezd9K7dxZvoADcDHmQYhtoRZa+Au7SOm80OpZo90PeooA4sHQvWzQvXFzfD2airfrMDkPMuXNEBYayh8DXxF/idQ695D/nDAHEVLmSqBWKhlitMb7jH45MLHSwAJEBwnoQlCWWi3p+Rl3IYETomsOnDRpQydPjkDrIONRLdpiQIA=="
   },
   "jar": {
-    "ban": 10975,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-PK-v10975.jar",
-    "sha256": "3d737d2257f54dc1b6db31ad10da68946c69f03c5a8677835f4e3be1f60a425b",
-    "kichThuoc": 1327185,
-    "ghiChu": "Chiếm thành: hiện tên người giao thẻ (có tên từ sau bảo trì sáng 26/12)",
-    "ngay": "2026-12-25 16:32",
-    "ky": "iA/PzZxQ/87fk0OACjnIA9mxmMy/dzofi+r/oc/LM6Ej1oVblfLH3Fk+mfEEnTNFHKyujegcgmz5jVPb+S4hDqFdkkOwPbJ+LY/9xCqW5YTT5jQAEsjGoG8syIA3CtC21TkxjU8KU3+k+qdXobHs3zcRQtfZg8N2seNn2mW0I2K16sXGTdsEEuSos2br0WSC+bnsjmQ7AXo8x5duNNVhTVE+9bjYTJnhl2GAAR6sNkRZsQcF1HpuBpqbgBW5vuztQXnkiVu/lJH1zb04rQwGln6oNx1BaRL+lUMxxYjf18WROcHFNnrHNNDNag/aZF6QJKTxqwBckzWhMq62Z4SWyA=="
+    "ban": 10976,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10976.jar",
+    "sha256": "36b9aaa64bc1a0cc0f8d77489afe4f2e38cda79e7693a164fa4ea8173b1aaaea",
+    "kichThuoc": 1327386,
+    "ghiChu": "Sửa lỗi ô phím còn giữ skill của phái khác làm bấm skill không ra.",
+    "ngay": "2026-12-25 18:04",
+    "ky": "F3qAXldgBuBGJBVaBtBl+vDVN0rphNBc2Xf3UF4kkrNkkDWSz6pvzIs//vVsMihGXz7RfMs4dxDCBSC/230w7bx85DWAiGgiAUPwcKuiQLrxVkVpDGja8H0rhAmlJ3ju6Kr2ZqTzDIh/l9dkfWIdDMvpiUUAxzCtyIBI+T6v05QQTxvdLLVPUWjhv+UQJ581L5UYdq6X8eLQbK+RtQfeejSCAvRZfIGQgQgyu59cEKTHUg9eRXVfhT5XpJejxoQjhs1hLL9ZKpu7sLeqRXVM3LdC/7EzXgtUorDXJzeDyR8bSY8EC/Hbh2ofuQvuHeYyIYlMgSiTTV799+fTYEyj7w=="
   },
   "jar_up": {
     "ban": 10973,
