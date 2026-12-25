@@ -81,13 +81,13 @@
     "ky": "pY46sXNBTpTZy4KB4IvPVskqSOf7w1+yPvhjHtQJ2nj6GVUi70n55fz5DkhIAHGZMNcizUr1U2ZSZGD7OlaKvffyIMOyTow/KjB2q1t9rLmpyn7w3VEV5fdM5uiofrHZ7iaaXMKNfeAiLm7LdbalPdxTT+TRX9bdbxvzai3R/vZ6gYPS1ZiQ086oY8FEm4kJcaQ7svEmxcz8CVAeAkOiir4MljZ1KDkVfBuAPRQxh9R+9ArxniF+/7gsAvThF7742wX34RGAMXzviqB0y6StCXJ3L0VGfcLoE5H5/XoL2AQb1zpw/iRwxsThyQVGxs+p/z4XJXQ4JEkv/AidfmR8Cg=="
   },
   "pc_pk": {
-    "ban": 49,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-PK-PC-49.zip",
-    "sha256": "2931fccf0ad3f45864f9504a124310fcab9e23d9f9065f042ff0ace0c1c2bcf4",
-    "kichThuoc": 37672648,
-    "ghiChu": "Thông báo trên bản jar chạy ngay trên thanh skill; bấm Auto pk giữ nguyên ô phím; chữ Giao tiếp không đè dòng Lượng; PC hết vạch mảnh ở khung menu",
-    "ngay": "2026-12-24 23:14",
-    "ky": "D+a8tJ5d3/TPmAJivBC8CujfrHkOELKaEA2b5alelXPt+Bf75vMn3m8201XS7CGPBiaEBywxVHF6WxatN997+h44mvrQFxXCfjP4jBSjRThGP/IhGygPTbLWKv5vLJWhVP/Nr6p3ZgrBLx+skMAJopUsme/kq/0limhR+D342+lsLDdqkIXtlwaDBKkZf8S/u9Jburss2ZLoZWfO2m+XdStNGVnK4HpCoiBayXO/S5aEQOrGt8ZWRng1aNbOIcv9SpcqhRvcstIzGTR9oI4tGn1sFN/6H1wfD7+2w3o2TralvfjbR3ayH9oUZKjeemoUp3nFl6dXcB9PL8kH1yM1IA=="
+    "ban": 50,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-PK-PC-50.zip",
+    "sha256": "4643e893d28061df397422185d9251d285222cf031dafc169dcc738b5567845d",
+    "kichThuoc": 37672716,
+    "ghiChu": "Auto đổi tiêu không còn mất màu vừa trúng khi mạng chậm; đổi tay không tự đi tiêu",
+    "ngay": "2026-12-25 10:09",
+    "ky": "xXpRJa7XiIt4PXcMDTsIkS/bitr763sHU5KuwcgJZ2jx2qbPE5uOBMM3W2c4npZBb4vKaeUfOxoWq6ggM0sLZKQ+il5A7KzJdxxMsuXWHVyNfbYvmEJcWt7SZjcRrMjdBp9T6VODTsqnEgXJsLrLN8O1YsQ7Ycn8fbJtd4+oTB95gaSla3o6lUNxnNZsOEWuB0JChOHQ+n2ACEkmtCyw3IKGMexveqeqF1ehZFznjzkH8HtJPQX3cc25JVnUHzj98xTyZ7J+lZCLsP9fI7bhCS44lx2k5d1sAvWp1q3/gVRwKNkdJI5oXF+ZkMfxuOZzmR5kU1IyfswqVIQ2nmLOZA=="
   },
   "ios_chedo": {
     "ban": 18,
