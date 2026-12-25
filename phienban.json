@@ -72,13 +72,13 @@
     "ky": "UGnCqR8PrZ2pHfy9FfG+I49SVWi1whw9GSvITfell1eANjLESFVRxjq9M6c/zPzEIcawhX7aKy6m5gVnNN8KI5KoivWLvAU3UF+8aWdvzXd3d9kNZSHMxfJy2Ez13Xz16zAFIKCMhzDA25p/Inipp+CbBX1rn7zWEwVcwr+H2q/PAy4h3jA84vEGMP2eiGOJVUmf+84+nGg29vmxSSd3eksD8TS5Z+MiiJSaKVAAHTg9Y49FIrX+piKtW9/ejjDcAP0rxNnkpXyUR7q8B+y+Kf0wuOlY0Mok3rF05S+vtAryZ2gFhQLIDBQ392vtlFtHhZgLQMp31vsC8OxQxR2xfQ=="
   },
   "pc_up": {
-    "ban": 50,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-Up-PC-50.zip",
-    "sha256": "c39ee79482dca1873efc906f2a15bf5f7df12756d47e178e8b9f5433c3f51280",
-    "kichThuoc": 37672720,
-    "ghiChu": "Auto đổi tiêu không còn mất màu vừa trúng khi mạng chậm; đổi tay không tự đi tiêu",
-    "ngay": "2026-12-25 10:05",
-    "ky": "pY46sXNBTpTZy4KB4IvPVskqSOf7w1+yPvhjHtQJ2nj6GVUi70n55fz5DkhIAHGZMNcizUr1U2ZSZGD7OlaKvffyIMOyTow/KjB2q1t9rLmpyn7w3VEV5fdM5uiofrHZ7iaaXMKNfeAiLm7LdbalPdxTT+TRX9bdbxvzai3R/vZ6gYPS1ZiQ086oY8FEm4kJcaQ7svEmxcz8CVAeAkOiir4MljZ1KDkVfBuAPRQxh9R+9ArxniF+/7gsAvThF7742wX34RGAMXzviqB0y6StCXJ3L0VGfcLoE5H5/XoL2AQb1zpw/iRwxsThyQVGxs+p/z4XJXQ4JEkv/AidfmR8Cg=="
+    "ban": 53,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-Up-PC-53.zip",
+    "sha256": "0ca0f4cae891f619c99fb80a01b918c3a222464dadcb4e51f732c9dc035285ac",
+    "kichThuoc": 37673281,
+    "ghiChu": "Sửa lỗi ô phím còn giữ skill của phái khác làm bấm skill không ra.",
+    "ngay": "2026-12-25 18:37",
+    "ky": "k80Cctl+oGwDtWwPb16+5Nm2h7umySV6NVfHIeGqEK3+LpvXK/V3MujOgzA/yzMiuoHgnhQe/6nxNlJeVQJ8JmgepoN8GTrmBFygwOcc3iHu5UBnJ9iBchztnkAnnw8hUVLgztA5YzlA19yiepxcgeq0NJHCfC2Vaio/o4pb2F+b2ZxnumBwPTOYIkZQjDNOHCBuddfteQCjmKWMqMMLyKn5GWhkXW+t+XUcNyMf7TqPCC+4GF6GpZlXrkC9IV/EWqlF+SkVB2m4uc3Lc0jWzGDT1L0VTXho1lee5hRTO/UAJAIjMw8jG11vHJUkQ35Ek1pBUuvQx9ETLoRVqhzpLw=="
   },
   "pc_pk": {
     "ban": 52,
