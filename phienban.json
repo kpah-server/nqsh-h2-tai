@@ -9,13 +9,13 @@
     "ky": "3zFwB/HpIGLSSTMYhtU/J2GoTswQ/MPssUygDfkel3kDlDJS/Sf38fCsUF4LhgQnj6wi3VWfaGhaMb+w6lMSTCewlJNDIFAyYmGC0ukyU8wQf7toAGtQnfgtlhNRzs3NwJSz2xqCLils0MbX054hCvyRVKz1d6o310Jp+hy4BTIysLM7IHrB7F8GcuEuaJrMzrPXGZiRe5gyiLU6/zLDJJPbZ5A1yojnWJEtlBrzXH9v0w2oen6P99l7/7b1MqWAIkEQpQfdrB+8hAU6GXd2wKS6OjHnT3CWdhlqGfY4HzzvGGl8nyqqOwUbNTPknf1xo6UxWZzvfxyOJHjeglJ8aA=="
   },
   "jar": {
-    "ban": 10973,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10973.jar",
-    "sha256": "e55f40c28ac753fe667a2ae2a317be2d100d7b3c6a82f75ad43f1c9b91996bb1",
-    "kichThuoc": 1326930,
-    "ghiChu": "Auto đổi tiêu không còn mất màu vừa trúng khi mạng chậm; đổi tay không tự đi tiêu",
-    "ngay": "2026-12-25 09:48",
-    "ky": "ZNrWmOwUC6idyWZFdxYBohMBccuSr2L4auDHucfIjUQam4NPbbV0a+wybMmUng1FaHK4DSqx+GmnIXW4yWIeWm5Ad/GinptOUQ2kvycXH8jlwlTmTgK/AwJo49P0wSWxbfyyN2NXIjuIOvNBYCSMJNNP3p1w2zmJPQhDQEna11NNvefi+wArqomTRGfFhbXPMtS5ZaiJbFPoatq0N77O8J5qcp/3lED0SiUop29g/tD9me7/Z1ag9jeuQf9q6ldNQjn6K5iffNPWL4/VOZbVDa7y2j8WAIIpWd1U2OujXWnmApp3hmCk+rIGe0ouJC+3aJlz7xhxjtzXpIWgzBFkyw=="
+    "ban": 10974,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-PK-v10974.jar",
+    "sha256": "09468c1343aa2c8a198952ba75bbb96fd304fe3ac2bd4d34a0fbb795e625ddf7",
+    "kichThuoc": 1327124,
+    "ghiChu": "Bật Mã PK không còn tự thay áo, mặt nạ, thần khí. Muốn tự mặc: bật \"Tự mặc phụ kiện\" trong Cài Đặt - Auto",
+    "ngay": "2026-12-25 15:58",
+    "ky": "3bfAMgLE1dj0J1WwUKDDivUeXkKFRd4qeO1JtHhXVKzjEiVd3Gs34OMi6ORjLq1I37bU76CL3n0YHn4MVWbsglXF4/omO8s4xRVmWTUzZDJ7PuHsFsUGCmbqCfDzAjIDgyOeKIHoW5W/YHNZXQSNmcPDDHSPkhYPWHRdrZCadVSpvOfpWuN33nPH6YRl0dCAVpz8JpwiY/2EQCcazTdA43rgHrNelby1sRqlWvpIShAeXwx0ax5YFMuDWLiC2opMkh60D41DbSMR2PRy4C0R0N0SJhW/WH7f3Ibog0T4T8uOvc6Pqq9Pb8rynA3P+G7ZWLJMx8YJE77lTtjG0SdS9Q=="
   },
   "jar_up": {
     "ban": 10973,
@@ -27,13 +27,13 @@
     "ky": "qDQIySeoX2mKA5sJwwIqaYqHcSvg8WZ2F+b5RgGHdhI90ld+cXcuqKtIHZtKfnkSj+oqhc0P9l/smTQs86/ArZOuKGL4NHK3MUFyAcH+gkO7UQ0NDfTaLPDRw81aPWCZo7yX0ERU73h+gwrsExhE2PW8lh+oKd05nUjrf823vMuYtgBg0vfJ0ynhejc2Mt7aXkJFM5J2HwXdN66bw9qfB10tcyjxMr6xdowfW8xORRs/3b9iuGvwlLYVyDpJDjGeszPStauiL7/xHbZRJ+dcRNzjfzbfGUH1sJc7pXgHsh0T3bsUHToCgZnbzo/WDulKRlxmayejc88u09HJnHJUyQ=="
   },
   "jar_pk": {
-    "ban": 10973,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-PK-v10973.jar",
-    "sha256": "0e6711015176dd63377c6dffec30e7ae1736face9d9beb473e022ac0448418b9",
-    "kichThuoc": 1326929,
-    "ghiChu": "Auto đổi tiêu không còn mất màu vừa trúng khi mạng chậm; đổi tay không tự đi tiêu",
-    "ngay": "2026-12-25 09:53",
-    "ky": "5vGC88JTONiWtZh9u13j1iS3nNzSTx/qQbmHk1mpzmQHiIWxphInltu1D9htHa/qoAxO3M+/PKzyYsvHs+uDG8AgctS+oQdsVjAKdQyQ3JQ0ob3hqOgR9b+unlZs+6nQZvNdVlG47YPiKRZoadr8AJnrfP7ixIBGZcJ672gRyXlAq4a2IMkw/lkgCN4eJCeeDvHxJlXQ1x4yehVgNZFAax7eY6RrSWUzT8N8pS/f3TbE9xW7nJQsnWP5k/GQF0nl/hnnpg2A40kSA5ElIuGEqvcgpenhDVTmBMySNkYNgXfg4xCVgl6JLmsDYbs4xI/LbkrtMu9rfx+tTY1O6nngqw=="
+    "ban": 10974,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-PK-v10974.jar",
+    "sha256": "09468c1343aa2c8a198952ba75bbb96fd304fe3ac2bd4d34a0fbb795e625ddf7",
+    "kichThuoc": 1327124,
+    "ghiChu": "Bật Mã PK không còn tự thay áo, mặt nạ, thần khí. Muốn tự mặc: bật \"Tự mặc phụ kiện\" trong Cài Đặt - Auto",
+    "ngay": "2026-12-25 15:58",
+    "ky": "tjQFZrb5H+RyWEKa2QGag1IHl2L1Y61X1qkXk7wkbZAcYBs7J5AxX1d6qCUiUKjInZFiQL4+kJOlld4C5Dt13GYSUYHH2vv5F7+sz0ABPiZrfJudYhuq0uWSwKnj4DKytWuls2nknM1h0myceO+n3pdARaaGNYE92j+bbYaqve7YzwnNlKXf6FEQuUUEz9VA9nt+2LOkJFWkccUEGEdJcZ+tRZt8Utj3s64nPV35Y+ZxEFOTCMbAKV9JzoMS+Fztq5ng3LOZ7gvfiLBVY7o9pZFxdT9cZWdQ7yQHLVlzSyaLjFMzwyYqOPiB7smOgKYmL2E5xyrU6YMVefLc0NdyJw=="
   },
   "android_chedo": {
     "ban": 53,
