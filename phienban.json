@@ -36,13 +36,13 @@
     "ky": "5vGC88JTONiWtZh9u13j1iS3nNzSTx/qQbmHk1mpzmQHiIWxphInltu1D9htHa/qoAxO3M+/PKzyYsvHs+uDG8AgctS+oQdsVjAKdQyQ3JQ0ob3hqOgR9b+unlZs+6nQZvNdVlG47YPiKRZoadr8AJnrfP7ixIBGZcJ672gRyXlAq4a2IMkw/lkgCN4eJCeeDvHxJlXQ1x4yehVgNZFAax7eY6RrSWUzT8N8pS/f3TbE9xW7nJQsnWP5k/GQF0nl/hnnpg2A40kSA5ElIuGEqvcgpenhDVTmBMySNkYNgXfg4xCVgl6JLmsDYbs4xI/LbkrtMu9rfx+tTY1O6nngqw=="
   },
   "android_chedo": {
-    "ban": 52,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-52.apk",
-    "sha256": "334caa292f3e39448242b4239f217b7d9d38f118c0479d217c7d53a8c9c32a12",
-    "kichThuoc": 1464439,
-    "ghiChu": "Thông báo trên bản jar chạy ngay trên thanh skill; bấm Auto pk giữ nguyên ô phím; chữ Giao tiếp không đè dòng Lượng; PC hết vạch mảnh ở khung menu",
-    "ngay": "2026-12-24 23:08",
-    "ky": "QjNe1vJMGA2qpymWYikoJWM7S7jeEpl2GtoZIwPG86l+TZEFiemSkDjBYYUpblGjyd1o+WxG+W1wi3yyiHHOMOZChBzgTre4TG7TC8Nt2Sz9tLJhK0uPptKL+6xhecu8r1S7J2MDzEUjweq7qZV4ei/sUIc6BTnncTdTPdVD5Ar+699CKlRY8jo5qd39tTWmvtmEnQ3cge3Nb/7LXEPDH2J2EmbsQPJMdiXrbhxCK/jPQcdPwSk6KyP04ok+lkcGRMbvfYgmWBPERw2hPabva89cxsXIDB2IbZwQED2UrSOkwNEmtWSV8CNqxKbf4HLZZaxupq9gWL5L9rEN0Kqu8g=="
+    "ban": 53,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-53.apk",
+    "sha256": "552a9a5dfa4ef0cc701095419e34c76e073e5c69a5aadfce2cba3c1759f6351b",
+    "kichThuoc": 1464463,
+    "ghiChu": "Auto đổi tiêu không còn mất màu vừa trúng khi mạng chậm; đổi tay không tự đi tiêu",
+    "ngay": "2026-12-25 10:01",
+    "ky": "ufELGrOLFuEJUKNHBLbM9M24XGqfRuhk7ejW/thnJmdqDRZKRXDPzVoMTHMnbOvHdrhH1K0KUO+Ytsr+e73O1POX4kk1eIG6YsKGkt7X3we3w7VIQ531PvWYk0JxO7fP5xB/7KV2cNAp6py9BzXH70NNrqiGHv1T5nqqHRAEDO8UD7RtLk+PaPM+O1WmNow2oAQB3//XQ2pk57IkCPpqcvmjSNOJcdH6TD33Yzqp0mOJgpmUN+6JUNtMtLSU36SbHOYa44nGFqiLsrYhF7RbUom9xhTawYHXy5MG7Qt5BicC57gKMSz0UV8G5mi52Bse/vIYnsdIT9q0JqjCAfwwGA=="
   },
   "android_up": {
     "ban": 52,
