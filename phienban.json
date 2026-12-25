@@ -45,13 +45,13 @@
     "ky": "I8tLX1Ww2O5LxSdEveBC4v2E7kG4NafvaCQBKc4ohgcbTwVnX9C/AAzwBBKNNKvDlLQNLvkzKsOsT+iO3W0mYeEA4VkJOoD/E3mD4SDRGG8lsUo0DexCkxp3ED3PKMoX5hPUy70zRAPRV1QhEPSnMvCsgtRWMcX2gU/Fmxj9Qc1tm95SvwrgKfS81mZ+Ut/bkxEDwafAgLF+Mz5dmsALjhwkMsPUyg3u3U6knvq3g3IBV+is3qPJQUvP6ODqgmneFYvG0vvcZXYyahFCUfJN/JopXHmqc3HxqGeG3cCQ0XXJvZLrQ+ZWidmRRDxT0uXsXT/jj1XgZZc7qK9VV4Z5BA=="
   },
   "android_up": {
-    "ban": 53,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-53.apk",
-    "sha256": "9d542c3c07c2dbb6940342dd12c034e55a253068aba468ef4b9b0d040bcea907",
-    "kichThuoc": 1472031,
-    "ghiChu": "Auto đổi tiêu không còn mất màu vừa trúng khi mạng chậm; đổi tay không tự đi tiêu",
-    "ngay": "2026-12-25 10:02",
-    "ky": "nxoItO3xk0bbAMvdJ3f2GZX42mjHkrkGmcaLYybmiBTqi74RaDVft+l91LrC5R4fNc6d9rSZB09r9D6ZpDelDbKMS2VfMgykZ6dV/Q0fZOKf1V6ZPDBm2T4O0sba/lTCbHnt6nSGwx3YJDExjkPMDjbenwWAMgGYYXe5xhFNThRrTcRW4Hksjx38QRjV4ADg4Ipa6zOogUHqYyt2MxubJ2cUIGRsWP3itzk38QG/iwSm4az9hcjVzlpJlnWM0wVDqjzFr85sgL/4C8uJky8PGqYO0Ez9ER98/Q7lGotPvnLJ+jna9hjhM5B0S1vN11X2q7JbRKid9OhA/tu6dXG9VQ=="
+    "ban": 56,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-56.apk",
+    "sha256": "7b0f667a5d4f48a177845428ffef682236b10b842ab958ee00ffb4b8bfbfbc21",
+    "kichThuoc": 1473031,
+    "ghiChu": "Sửa lỗi bấm skill không ra khi chạm hai ngón tay hoặc khi nhân vật đang tự đi.",
+    "ngay": "2026-12-25 16:49",
+    "ky": "TbJ0pWUoPBRB1RmrinoPk/W1DOZpl7H5Sw4k+cJ1/hhdBuOvhtvvvJIWENzINTpnzUp74Ry2TuLCT9Bj9Lqr0SfnxSRXJIwEJnTF2ePb+8qHrq/8yfhRRYHPfFSShlHj/KmZARbfeEcQ1b1l4zggKPepYHFL30zAT0CN/il0hFgf5zzZedvUN0B7amLQvFykGdalWSy11tQxYNmz/RRQWhZgAZoJ6nHDN/AS0y3YVrVpZHS9SjbNi+BP90v9FCorP+ft7Fj/RZVwG+OBEWcNc7jSymFSEcCeY76n/9Gq2UFh59uf+dSypalqiE/oR4ssUeu8tB+iDNELaNUgkkzsmw=="
   },
   "android_pk": {
     "ban": 55,
