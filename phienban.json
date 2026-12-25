@@ -81,13 +81,13 @@
     "ky": "k80Cctl+oGwDtWwPb16+5Nm2h7umySV6NVfHIeGqEK3+LpvXK/V3MujOgzA/yzMiuoHgnhQe/6nxNlJeVQJ8JmgepoN8GTrmBFygwOcc3iHu5UBnJ9iBchztnkAnnw8hUVLgztA5YzlA19yiepxcgeq0NJHCfC2Vaio/o4pb2F+b2ZxnumBwPTOYIkZQjDNOHCBuddfteQCjmKWMqMMLyKn5GWhkXW+t+XUcNyMf7TqPCC+4GF6GpZlXrkC9IV/EWqlF+SkVB2m4uc3Lc0jWzGDT1L0VTXho1lee5hRTO/UAJAIjMw8jG11vHJUkQ35Ek1pBUuvQx9ETLoRVqhzpLw=="
   },
   "pc_pk": {
-    "ban": 52,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-PK-PC-52.zip",
-    "sha256": "083a226b850b26763e2d27d1396eddd740accbcd2142ebaa01d1a8c55b8d4d83",
-    "kichThuoc": 37673154,
-    "ghiChu": "Chiếm thành: hiện tên người giao thẻ (có tên từ sau bảo trì sáng 26/12)",
-    "ngay": "2026-12-25 16:32",
-    "ky": "vW45C7Fzo8zv3nqnf7MGoJE7kLH4LvwXhlByoIJzyqc5cpDXursU2OVA5U/xaDk8VFZl41XW5/cQIx2I8KeSB5FGhywgLLxczpvzS9SnobxvY1P+EcDYWE6h/UT1JTiWysmHoGy/QN/ShKamuX0AaaYarB2Z5b6J88+lQcpD+ti6A6O78Iz87GVlqZxyBtwlZ9EMGTtOqoKny8XXRvSBqAw97S4ytNUgPzVTGlDRuPz5hrow7SlmyTne99ELhk2T8H3l5NXYeRtU82EUN7lOITUvg05LpS26JO7c9KeDR/v6vR5XOeXRwk4Avxx35Ee7gQefGnIzzmUlBiX0tGCmcg=="
+    "ban": 53,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-PK-PC-53.zip",
+    "sha256": "390dbdaf0de2473b6b6c1ab2db9460d669bb364f36e7b4ec5c9fcbaaecd14f3c",
+    "kichThuoc": 37673282,
+    "ghiChu": "Sửa lỗi ô phím còn giữ skill của phái khác làm bấm skill không ra.",
+    "ngay": "2026-12-25 18:38",
+    "ky": "l0EZu6PHDexHj3TdullijaUpVnvQ9jCWoCg5OcjVGglkGF6y0GDD0FuB0ha7uV9VxRUOndh/XA/gTHU0vn9i3uCjJnQdUDWXQ8pPfogfArGAFL4mRcqZnQCULolzS5X7/UktuaeKPl1ZJmyamwf3xSzwQETHgLTRIUZuuS2nAk58MJVel5Ntbld0ksToDtkrJRSzSsqn3RqHeyYyA4cXiAQlrRzukaGjIAheIpmCZMVCW1hm9NmxJed6qEQPIk0OEQFnw2kU+YmKUcTCr1IXMyaxiEnLONJh1IUSHwFYQAoQRjPz1xGuFBYlBWzVSwBWpXZzbRCRuzTLkeJyQjLy7g=="
   },
   "ios_chedo": {
     "ban": 18,
