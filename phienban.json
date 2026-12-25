@@ -81,13 +81,13 @@
     "ky": "pY46sXNBTpTZy4KB4IvPVskqSOf7w1+yPvhjHtQJ2nj6GVUi70n55fz5DkhIAHGZMNcizUr1U2ZSZGD7OlaKvffyIMOyTow/KjB2q1t9rLmpyn7w3VEV5fdM5uiofrHZ7iaaXMKNfeAiLm7LdbalPdxTT+TRX9bdbxvzai3R/vZ6gYPS1ZiQ086oY8FEm4kJcaQ7svEmxcz8CVAeAkOiir4MljZ1KDkVfBuAPRQxh9R+9ArxniF+/7gsAvThF7742wX34RGAMXzviqB0y6StCXJ3L0VGfcLoE5H5/XoL2AQb1zpw/iRwxsThyQVGxs+p/z4XJXQ4JEkv/AidfmR8Cg=="
   },
   "pc_pk": {
-    "ban": 51,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-PK-PC-51.zip",
-    "sha256": "0ff9cfa162aff84e6ed77cce4f78b8817f84cb223efe5696b50ef8e4ee36832f",
-    "kichThuoc": 37672834,
-    "ghiChu": "Bật Mã PK không còn tự thay áo, mặt nạ, thần khí. Muốn tự mặc: bật \"Tự mặc phụ kiện\" trong Cài Đặt - Auto",
-    "ngay": "2026-12-25 15:58",
-    "ky": "o6AV+8EKbC2qqD5ayx7DavcHOuacQxjpjGvMosuwB3laMKBN6IBex+oawY2aXmZbRqHqUSTrJ9NDFJvzmDi2vCWZJ/R9y3StgphVi05oflYJV17e7IOb8BYqPwtGNgNCZ1W5SsPnTKmgYoohd8X++BOS2/0KW5z5z+bSwl4LEFHEqaTTiyzIxoabd5eI9Nydr+r6vLxG1HiDi7bRiWVmVUYDtZmgUMFRGlLHHGbZ35rvhRxF/nj61rOcFtKz/psAOjdXb4Sjg2GIxCJ00DJrzVkIiih1COnXIcOz5lImQNr0yZ7PczCt66z9wzZtU++Epet71mTBFLt8citUudZ+Cw=="
+    "ban": 52,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-PK-PC-52.zip",
+    "sha256": "083a226b850b26763e2d27d1396eddd740accbcd2142ebaa01d1a8c55b8d4d83",
+    "kichThuoc": 37673154,
+    "ghiChu": "Chiếm thành: hiện tên người giao thẻ (có tên từ sau bảo trì sáng 26/12)",
+    "ngay": "2026-12-25 16:32",
+    "ky": "vW45C7Fzo8zv3nqnf7MGoJE7kLH4LvwXhlByoIJzyqc5cpDXursU2OVA5U/xaDk8VFZl41XW5/cQIx2I8KeSB5FGhywgLLxczpvzS9SnobxvY1P+EcDYWE6h/UT1JTiWysmHoGy/QN/ShKamuX0AaaYarB2Z5b6J88+lQcpD+ti6A6O78Iz87GVlqZxyBtwlZ9EMGTtOqoKny8XXRvSBqAw97S4ytNUgPzVTGlDRuPz5hrow7SlmyTne99ELhk2T8H3l5NXYeRtU82EUN7lOITUvg05LpS26JO7c9KeDR/v6vR5XOeXRwk4Avxx35Ee7gQefGnIzzmUlBiX0tGCmcg=="
   },
   "ios_chedo": {
     "ban": 18,
