@@ -36,13 +36,13 @@
     "ky": "j8j8OiiyotJ0S63OOvvvgNO3TrpNDyNs7bajp6wLGi2JdlajyNLpG+GUYIns87xkH4QbImnNMTm3zEVUgZX8+8KAjoLP5x6EBOsXCYUcFUkJvSk1PLPaVg/AUOXpInoYY1YzRFrpPd+fyzW99Unex3tllsQxRLL4q8L/tdocDLJixC10h4xJioIbrO8bxFeKk+HARIGiXcw3+0Zrgb8vu4wYpCPrJY8JqiFiPmQNSbgyOWZ4oReehnLqI2G7DXYTYNzuYwDUZbrWv19Iq2EarCPVeArDPCV9b9ZHjGUdpwY+03zKqhJWdwuZWpd3y34hrkdNo6h4qN39xvu6vW+gOA=="
   },
   "android_chedo": {
-    "ban": 53,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-53.apk",
-    "sha256": "552a9a5dfa4ef0cc701095419e34c76e073e5c69a5aadfce2cba3c1759f6351b",
-    "kichThuoc": 1464463,
-    "ghiChu": "Auto đổi tiêu không còn mất màu vừa trúng khi mạng chậm; đổi tay không tự đi tiêu",
-    "ngay": "2026-12-25 10:01",
-    "ky": "ufELGrOLFuEJUKNHBLbM9M24XGqfRuhk7ejW/thnJmdqDRZKRXDPzVoMTHMnbOvHdrhH1K0KUO+Ytsr+e73O1POX4kk1eIG6YsKGkt7X3we3w7VIQ531PvWYk0JxO7fP5xB/7KV2cNAp6py9BzXH70NNrqiGHv1T5nqqHRAEDO8UD7RtLk+PaPM+O1WmNow2oAQB3//XQ2pk57IkCPpqcvmjSNOJcdH6TD33Yzqp0mOJgpmUN+6JUNtMtLSU36SbHOYa44nGFqiLsrYhF7RbUom9xhTawYHXy5MG7Qt5BicC57gKMSz0UV8G5mi52Bse/vIYnsdIT9q0JqjCAfwwGA=="
+    "ban": 56,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-CheDo-56.apk",
+    "sha256": "48a95b8a42811a91278534f7b4f2a262b8bda1635894613c72309e05d15c11d5",
+    "kichThuoc": 1465451,
+    "ghiChu": "Sửa lỗi bấm skill không ra khi chạm hai ngón tay hoặc khi nhân vật đang tự đi.",
+    "ngay": "2026-12-25 16:49",
+    "ky": "I8tLX1Ww2O5LxSdEveBC4v2E7kG4NafvaCQBKc4ohgcbTwVnX9C/AAzwBBKNNKvDlLQNLvkzKsOsT+iO3W0mYeEA4VkJOoD/E3mD4SDRGG8lsUo0DexCkxp3ED3PKMoX5hPUy70zRAPRV1QhEPSnMvCsgtRWMcX2gU/Fmxj9Qc1tm95SvwrgKfS81mZ+Ut/bkxEDwafAgLF+Mz5dmsALjhwkMsPUyg3u3U6knvq3g3IBV+is3qPJQUvP6ODqgmneFYvG0vvcZXYyahFCUfJN/JopXHmqc3HxqGeG3cCQ0XXJvZLrQ+ZWidmRRDxT0uXsXT/jj1XgZZc7qK9VV4Z5BA=="
   },
   "android_up": {
     "ban": 53,
