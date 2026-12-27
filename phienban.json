@@ -81,13 +81,13 @@
     "ky": "7EOCFUqICHzSAs5EjvcziFZm/q/aqI7q+tWCU93UfCzZBuvEzkErNGuk5YkgzzmfVXQo0toUz0DhJz6maF1a/rLTA5+OI2ENRoq4mdXqazHxxGDSmH3hYTahAHerFE/6FU6J318da4sS5QjyyxqK4uYGXFxLqrSZimdz9qQSHbuBiON1ORMBgnV5NVcvc5IV61g/lLt4K+ReP0fHD2lIjEl81TgaEh0pbVPip1JYTkKRMc26iaMDM1/odRnuozPKXtsozHsY8WLuIcI2Bk2wAX9nk9EfDCIKimYH5twGBazG8V5Bo27iJfhhFleG18EQBWCOjo4wghQOFcjdXSDicQ=="
   },
   "pc_pk": {
-    "ban": 55,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-PK-PC-55.zip",
-    "sha256": "fa84d7d81ec1dde5819c19e6c34f0032219a4b25658c1363749e69a2cb4a1afd",
-    "kichThuoc": 37673157,
-    "ghiChu": "Tự chọn người không còn nhắm nhầm vào Hỏa Kỳ Lân",
-    "ngay": "2026-12-27 06:26",
-    "ky": "pekpWRJ0EAXeVZxkUDTCVAt6/L3iTb3+pTGo5BENoPWoJiU3syZLtALh+FY6I9S+6ELzBGn2CCQNIm7Pl5mw8/SUfDsX3Lu9iG2ZkL5vCatyRVqGO1gu0wyW2h6hvTFCXdcgBzwwQFnhIuEwVG4oelxCAhzx449sen8XQT6VS8T0YQ5BYLqsRRCgEzTZWgPT7R94YBIPkYuWbg1QFrpMG0ZO3W4gy2WCQk/tSxH9s/vs21O0zzcOGrqg34ubRfPRtHue5Ws+R3IlvcPhfH7vf0Hrznupvni9m48SpcqYCz15u+E2bqRGdfeVjp5S/nM/tqZYcnRHPFiUzZ7UZ0wfZQ=="
+    "ban": 57,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-PK-PC-57.zip",
+    "sha256": "982c2a065e54354c8ec5aa8d963c19a0e82c8286dd27d8a3824a98d72bfebbc6",
+    "kichThuoc": 37673400,
+    "ghiChu": "Thêm dòng Tấn công trên màn hình",
+    "ngay": "2026-12-27 10:32",
+    "ky": "QXYXLuvkf2wJ2BEmOGMec+QOfYgGTNP7N4OCc7+XGk7G12zsBoJnf3L26h4tloFz7bzTu49dn+kHFM/zBc7DFT/cpL1jX3Cwx4TnKRvqlpZBmhY2CVk3YD451JWJnusq+asDCmFBnH1s/0qjuzmARm8aQyC7uS7HzIJJZRxeRduiWnt8LQ4NXCPB/Pb1qWqpr3gnRLfV8eKe9RXa9Xuwz2/Wp2lsbJTpF/UBbiN3Y+Xj6N7JvcSfnIJr8FKt3sT2SVfLndkqBgEeukwOG4IkcHuae1mZ3XdmJgo/ZF5e/d7Kk2yZhlx/YP+O+vRWI8YSHTYZLswBi7JMToe6Py3U0w=="
   },
   "ios_chedo": {
     "ban": 18,
