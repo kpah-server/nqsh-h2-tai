@@ -63,13 +63,13 @@
     "ky": "0c+fj7ayBkOBWL/NwdkdBWe0iDsuUw4Ju0uY3dss8GN4pxPDDKetpYWyV9faq+WOby6oTQITys4CkZ8dfxgoCqXoA4VHIX6RnsOqMbEfApwPiru+XKHilPftikuYHFwbkp3/e8w6c3yDiUMaS1wNf8Oe5t8MVVDsOgmD2xD44skEqDbk4zkOgEBn+2AHjNrl9+79vj1MI9qQ1VvqFH4LYRAQqUs0tnyru339GDMNeLnKn0d6hRrV5C/liTcazj9N51K4kGRXLaPS1T95G8KkNHjfF9uQYtVH1zA7bSyxPuf7kHV8JdVTvz/UkeQXLl5szn7j+i1pve6urbyK+PxQLA=="
   },
   "pc_chedo": {
-    "ban": 53,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-CheDo-PC-53.zip",
-    "sha256": "55d3e9a77ac6646ec4759cf65f8136dcc3d9bf4df9dd9e625a8d121d2f4ef538",
-    "kichThuoc": 37674075,
-    "ghiChu": "Sửa lỗi ô phím còn giữ skill của phái khác làm bấm skill không ra.",
-    "ngay": "2026-12-25 18:37",
-    "ky": "UGnCqR8PrZ2pHfy9FfG+I49SVWi1whw9GSvITfell1eANjLESFVRxjq9M6c/zPzEIcawhX7aKy6m5gVnNN8KI5KoivWLvAU3UF+8aWdvzXd3d9kNZSHMxfJy2Ez13Xz16zAFIKCMhzDA25p/Inipp+CbBX1rn7zWEwVcwr+H2q/PAy4h3jA84vEGMP2eiGOJVUmf+84+nGg29vmxSSd3eksD8TS5Z+MiiJSaKVAAHTg9Y49FIrX+piKtW9/ejjDcAP0rxNnkpXyUR7q8B+y+Kf0wuOlY0Mok3rF05S+vtAryZ2gFhQLIDBQ392vtlFtHhZgLQMp31vsC8OxQxR2xfQ=="
+    "ban": 57,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-CheDo-PC-57.zip",
+    "sha256": "dc818709b0da1fd88c64f020d9a1746c453b14e2b2b18f721861f49c2e229da9",
+    "kichThuoc": 37674187,
+    "ghiChu": "Thêm dòng Tấn công trên màn hình",
+    "ngay": "2026-12-27 10:32",
+    "ky": "CByH9o4qJMffed35cQuA41AEMSqPEJMqdBbWuh2FhK42jFTiBh6G1BcWqVP+ptnGq4/l2gm8bACBJTpRrUBvDKg/oQd0ghJYotkpKCiHkZxxbuUOLpYlbmLRmuZ+Fyxhh97IfOxinQfB1RltEE7ptn2O12EQ2YzekGy7bI4653DQYx3QHJuEymp94JCBAhbRP/b0NVDsfoziIeyGAXik3LLb+zS/7Q3WD9JVJHP2jNvnoqOBF9MqGh7ZdrihRztDGMDeYWKPtQwud/9doraf7Oc26pIYZbVH6yy3ItQVsKz6YJN1gBLvGouNEwh0WUD/BjruRXRtps69U9jts46GIA=="
   },
   "pc_up": {
     "ban": 56,
