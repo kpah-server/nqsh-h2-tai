@@ -9,13 +9,13 @@
     "ky": "lBEG2m2yBrGzUs0g09+blRjoxSKytovLy2GUM6ApaL0WLtG1C9trP4/EYX4EXLJCEOi/TO8DmIFd9LOiYGHmOQqPSZtda2ag9ircIwRsbgVwAo5hb6HFrEPGSwB9Y6mWWwtcPbRo3MztuWpKzWdqp5n6X/aMp2/9ay3eKgzGyId/XuSdv6w8RewcfZuMOlMMkHcD02sKcj62+vWzh9atsdKxLZ6yl2AuzCojEoOCo9V/Tv8OYUfl7sHlY5LbYsYOa8iLBgxIT9Tpo+DgOMeXMUjmou2vJ1S95/42UxWe5D7f+3oXXghDm+6vjLHRqRh7jxECTiLoOIi/de4ufZ6CyA=="
   },
   "jar": {
-    "ban": 10980,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10980.jar",
-    "sha256": "4fc7e64f5ec0be911c09bd839182fda6a39aecbda63a615581ba3c86460c22f0",
-    "kichThuoc": 1327761,
-    "ghiChu": "Thêm dòng Tấn công trên màn hình",
-    "ngay": "2026-12-27 10:29",
-    "ky": "rwCwx163UWuBaKgGvOcMsFp83QIAmj8e4tprXZI3nt0/xWqwHm+TX1ViQMaUdJ2anWOBNt497v7Yp2IgX8qdwTRUhKBlJ6xzMhfUn26F2K53NivbX8lhb5chZjevYd5NSI8wmCclVoWUFOgx+AYp9LsAGvGuXONYXVH6axyJaagURx5WlgRNFJnSgaqe+uAjQ005h+FFThTN53NlpHevfAxnSdRxvmI84QMQbWwKiLziZxjkWVtTGluq7bjDozHLyfC9wZeeICMWdFqrfcyQhJUNrY5BMkOtAYte+nvr23GCmnZQGG+EfZccFtZ/uPAciCbZ70S+QlH0DuZ514enqg=="
+    "ban": 10981,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-PK-v10981.jar",
+    "sha256": "c8a6829e3b50f0012ccb0edfe6ff2a707d230951c379660e719cd3d8407099c2",
+    "kichThuoc": 1327860,
+    "ghiChu": "Sửa chọn người khác bang: không còn dính người cùng bang",
+    "ngay": "2026-12-27 15:33",
+    "ky": "ehhzu7zkOHdbovw43WghSrvILj81bCqUXF4hleNFM8Rg6SdLovNBZUjNgFfZa6247vT+h1Vy/hl2EVhHUZ4r08f7JGXj5cHkJKqyEafvzWKx5Ia1eKwJRRD+uf5njfZhReLF7HrYJqYEQWZF2XQNVKrwjmqhpcrar5s+BDYnrY8Bz67lyxza3wNQSs+L9VJiaiuUfRbfjCxfO6GUTPaX33pUDt68dwTTX5ONXo2oTXgcUwRAKW0QTBu/1pdmtfJ9N/p8WZNfk/0h9kkh1DTd73EF7VQennXdjgJB4+9Eu6dtGJc8uRZwsC20UPlER5gCV57ILRLnTex+b9LNDaBAOA=="
   },
   "jar_up": {
     "ban": 10980,
@@ -27,13 +27,13 @@
     "ky": "KT4Td52VSMZ3C6sWz2F1wbRGospWDUSKjUXHHV4YNoDdL7ysYoVs/fMSoBEljT0ijibbday7Pv9DCgp2Kn1uTA6EkC39AVnbWBqTBA28WlhFS/yrIBqt7EkDij/HaZ6ojkxoATHh4OiNg65s6bRZy0b8UMAmQmVo3cTeZ6p+uz9wgsAMR1kRR1+qOpfmOxp2nEwyEyOjo3GiG7VDlKD4CvUik+Jm1puiT/4vrMpFLX4w9P/kY5UeZOQnDxaOhaVn6lA0Gmot39z3jZ/eJ3+Jx3Yxv4IUJERq1v9B4v7vVzMBtrDdrNLKKpc7Xv7sh7qJCK3poC81M4rtt1ukSiWZtA=="
   },
   "jar_pk": {
-    "ban": 10980,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-PK-v10980.jar",
-    "sha256": "1be3cd5a30ecd4c11d19bbd9cbf3c62367c965de0b9be4620d5dcd039a75e539",
-    "kichThuoc": 1327761,
-    "ghiChu": "Thêm dòng Tấn công trên màn hình",
-    "ngay": "2026-12-27 10:29",
-    "ky": "rAhbVN4aTo3yp/F/4hLdnf57Yaci90HNu6xZpsrW7m38YYt6c7xuEL7l56pLMMDszMWFFWrsSlfgsqPujsC1Yt4TdEYdFWArXEJ32qNadrAphgmjDqcpNkPQGcxnDyP36gtGtcP4o/Wdanlf3CVMnsxnLD5ffq8GDnIrl7OnswUaztj7uFlgDHFsT1VdTP2xsO/M0AyN14wSMI8YUlq2Cwv+QrkXv56cIJ5Ti3XsEDjg7mABxtg/i5+YB6JoshUPdkCCIs4ru3wmo35409aWMOS+eJxpzqzvyTxrgU+U8RCExYNVzZkT03whyOS7Ht8oxWX3p1ixcMBTj59eB61ezw=="
+    "ban": 10981,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-PK-v10981.jar",
+    "sha256": "c8a6829e3b50f0012ccb0edfe6ff2a707d230951c379660e719cd3d8407099c2",
+    "kichThuoc": 1327860,
+    "ghiChu": "Sửa chọn người khác bang: không còn dính người cùng bang",
+    "ngay": "2026-12-27 15:33",
+    "ky": "f+kWySH6GRzBBHf8g1yQxgQrSFAg22/IMEBHMwvSgR21GFsHwUAXxr17cfUyKt4iNkH/Jvv7Gfci57FyZgJIS/zPMCv/ZP9WaV0zBVFKMSzrb0Qx/N/5McUpPoc5X3f+U1aMCTd4qYvxvdYKl8xxtmseVSI0+YxXCoR5JLDpDYpA43tkH0Bgfwe96+WQcl6r3VrHjwWoeDUeE5wXzRSgS2G7aKtOAcHmqAKo6vRUs+U3hL9HRy3Ez1FUoM6InsMp8+Ofz2o4T7B79yJOXVzMsJWQEYwACzvBLCqr5ypFDt6ep3gbAcG1NwCHLP5wDN8FX4HJ/tVu7rBQO2Cq77dR2Q=="
   },
   "android_chedo": {
     "ban": 61,
