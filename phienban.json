@@ -9,13 +9,13 @@
     "ky": "lBEG2m2yBrGzUs0g09+blRjoxSKytovLy2GUM6ApaL0WLtG1C9trP4/EYX4EXLJCEOi/TO8DmIFd9LOiYGHmOQqPSZtda2ag9ircIwRsbgVwAo5hb6HFrEPGSwB9Y6mWWwtcPbRo3MztuWpKzWdqp5n6X/aMp2/9ay3eKgzGyId/XuSdv6w8RewcfZuMOlMMkHcD02sKcj62+vWzh9atsdKxLZ6yl2AuzCojEoOCo9V/Tv8OYUfl7sHlY5LbYsYOa8iLBgxIT9Tpo+DgOMeXMUjmou2vJ1S95/42UxWe5D7f+3oXXghDm+6vjLHRqRh7jxECTiLoOIi/de4ufZ6CyA=="
   },
   "jar": {
-    "ban": 10981,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-PK-v10981.jar",
-    "sha256": "c8a6829e3b50f0012ccb0edfe6ff2a707d230951c379660e719cd3d8407099c2",
-    "kichThuoc": 1327860,
-    "ghiChu": "Sửa chọn người khác bang: không còn dính người cùng bang",
-    "ngay": "2026-12-27 15:33",
-    "ky": "ehhzu7zkOHdbovw43WghSrvILj81bCqUXF4hleNFM8Rg6SdLovNBZUjNgFfZa6247vT+h1Vy/hl2EVhHUZ4r08f7JGXj5cHkJKqyEafvzWKx5Ia1eKwJRRD+uf5njfZhReLF7HrYJqYEQWZF2XQNVKrwjmqhpcrar5s+BDYnrY8Bz67lyxza3wNQSs+L9VJiaiuUfRbfjCxfO6GUTPaX33pUDt68dwTTX5ONXo2oTXgcUwRAKW0QTBu/1pdmtfJ9N/p8WZNfk/0h9kkh1DTd73EF7VQennXdjgJB4+9Eu6dtGJc8uRZwsC20UPlER5gCV57ILRLnTex+b9LNDaBAOA=="
+    "ban": 10982,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-PK-v10982.jar",
+    "sha256": "3f70204ec8d57d88eabe903a16c23e856124ec1311860b5a52271f9a87529b85",
+    "kichThuoc": 1328190,
+    "ghiChu": "Chọn trụ: chọn thẳng trụ gần nhất khi chiếm thành, máu trụ hiện nhanh hơn",
+    "ngay": "2026-12-27 16:55",
+    "ky": "mT6bWJzC7lqijnSIifyse3nQUI2Wz6cRwWCv37HspwffD+r5kx6emT6IQhTJG/tRX7bLZonG96VEBtYX/hO6HdL+FAfpFKlRo0Wzfk15hi0Hr7+cc47HoA39G41nMxKHnVT5g2rV9F4nC2IhAHeLxVC8rBAKeTvpe12ZOAWKXxNyZPg368jRH/D8UZwH1+m2IZjXxWVH/00dkR4c8K5Zr2jQ2OaaFaF5C1MTft3rb7D5bb2mWRQvOL2Kb4y+vvXYlRLgF9VWdLtvHOmSmO2jDPaTlC4GihsdYZmVebuSAJWcSroSnU++5giKdFL5Aa9gUyrd3e9Cb16XhrXRd+NO9g=="
   },
   "jar_up": {
     "ban": 10980,
@@ -27,13 +27,13 @@
     "ky": "KT4Td52VSMZ3C6sWz2F1wbRGospWDUSKjUXHHV4YNoDdL7ysYoVs/fMSoBEljT0ijibbday7Pv9DCgp2Kn1uTA6EkC39AVnbWBqTBA28WlhFS/yrIBqt7EkDij/HaZ6ojkxoATHh4OiNg65s6bRZy0b8UMAmQmVo3cTeZ6p+uz9wgsAMR1kRR1+qOpfmOxp2nEwyEyOjo3GiG7VDlKD4CvUik+Jm1puiT/4vrMpFLX4w9P/kY5UeZOQnDxaOhaVn6lA0Gmot39z3jZ/eJ3+Jx3Yxv4IUJERq1v9B4v7vVzMBtrDdrNLKKpc7Xv7sh7qJCK3poC81M4rtt1ukSiWZtA=="
   },
   "jar_pk": {
-    "ban": 10981,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-PK-v10981.jar",
-    "sha256": "c8a6829e3b50f0012ccb0edfe6ff2a707d230951c379660e719cd3d8407099c2",
-    "kichThuoc": 1327860,
-    "ghiChu": "Sửa chọn người khác bang: không còn dính người cùng bang",
-    "ngay": "2026-12-27 15:33",
-    "ky": "f+kWySH6GRzBBHf8g1yQxgQrSFAg22/IMEBHMwvSgR21GFsHwUAXxr17cfUyKt4iNkH/Jvv7Gfci57FyZgJIS/zPMCv/ZP9WaV0zBVFKMSzrb0Qx/N/5McUpPoc5X3f+U1aMCTd4qYvxvdYKl8xxtmseVSI0+YxXCoR5JLDpDYpA43tkH0Bgfwe96+WQcl6r3VrHjwWoeDUeE5wXzRSgS2G7aKtOAcHmqAKo6vRUs+U3hL9HRy3Ez1FUoM6InsMp8+Ofz2o4T7B79yJOXVzMsJWQEYwACzvBLCqr5ypFDt6ep3gbAcG1NwCHLP5wDN8FX4HJ/tVu7rBQO2Cq77dR2Q=="
+    "ban": 10982,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-PK-v10982.jar",
+    "sha256": "3f70204ec8d57d88eabe903a16c23e856124ec1311860b5a52271f9a87529b85",
+    "kichThuoc": 1328190,
+    "ghiChu": "Chọn trụ: chọn thẳng trụ gần nhất khi chiếm thành, máu trụ hiện nhanh hơn",
+    "ngay": "2026-12-27 16:55",
+    "ky": "li0yrR8oF6MAqHUz0O9bTcR2o6/S2RMEMdW61wah2FLDSV8TThuCdjAcs2L91IBW+5TUnkdyLzWag7yks4jZjvYvPQT3i0h1i2c4SUvlPCYX55TDTLR4WK8iL7S6+tX7WoRf7TAcCusmm1x6lnE1UNQulKt7jUxTAznY+KXRmZ/5/jMaMMmSsKvUPI4Qtm9FCtzwTUmGq93H0pMAUxYUZNRfALp+jevv8WwPPSQVfpF2QY0zpav1Y3yahX2pFDkIkgRlsAYZIdbBgEKgumvZvNDPq8LJ+cnYywlrnOZ1b9xZb2LwpzgQByiRyFlSdx0MzGA/6IM97D6M6XjqUaTd9g=="
   },
   "android_chedo": {
     "ban": 61,
