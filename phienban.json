@@ -9,22 +9,22 @@
     "ky": "O6RXZl38d57qxx3vH8eDA/vKw0r+w5nj7yhSUdQjKncnx2h9I/yI556bHf16NIPFSBR2u65Ipefn0UVfI8nr0jcAT1tm/H5CtiD4D+h87bj3DyYrMkTHG0/pUYjDX6oxcKH9PY2GcR5czCy58Y4rfzQ6MSq3cuILKzqUpyYZD5Ezd9K7dxZvoADcDHmQYhtoRZa+Au7SOm80OpZo90PeooA4sHQvWzQvXFzfD2airfrMDkPMuXNEBYayh8DXxF/idQ695D/nDAHEVLmSqBWKhlitMb7jH45MLHSwAJEBwnoQlCWWi3p+Rl3IYETomsOnDRpQydPjkDrIONRLdpiQIA=="
   },
   "jar": {
-    "ban": 10978,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-PK-v10978.jar",
-    "sha256": "5c3615516471e7fb0a6ad9d2a996a5d6e24dd1f60b6d885a35cc0bbe5871f309",
-    "kichThuoc": 1327376,
-    "ghiChu": "Tự chọn người không còn nhắm nhầm vào Hỏa Kỳ Lân",
-    "ngay": "2026-12-27 06:26",
-    "ky": "wf8FBeWZKp5K7yTKj+Wd35JFGDEbu5fON+dxSEuRExmWJT2EIamI9JC2OqUlFreBOnJF6XVCkmeE/qHNuEoPldqs9saTxmn8pm0GgU6vO+Fh9TBrihx+XCLOhan+xLf6sCB7CF25i2yuRQvIl8SqD0c1R87KgbExBKiWGvbM4WzdLEkM6XqtENyKkzaXUbOYFt3onU5unFJNkMfcXNEchBUdk/KMW9syEQKOLBJeeS0HR3InLYSZsJfqXOJ277aDHE4FEsr+6J2b9OcQePu0NecoE0Cf1yXc+CNcRm7wADmIqv74VtL6yOeUfG0V+DUsi3ohhKOlyCp+0nKa+xz5iw=="
+    "ban": 10979,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v10979.jar",
+    "sha256": "09ee7400d9a7a18f556bb64fff08c96902432d74304319729198e46a0454a541",
+    "kichThuoc": 1327734,
+    "ghiChu": "Sửa tự động mời và nhận nhóm (Mời PT, Nhận PT) trong Auto up",
+    "ngay": "2026-12-27 06:52",
+    "ky": "id6zTCZVZtJ8u2skSxRW6qQ7o/ZwEyCUdtghNQV63AlQSiAi2bEvqhgboJ/srRxGgt14IC3vQVlvyx6pCqfiwCZ9AS1IE33UIf7s0IwHXpbZo33rhp7MydXj3PsUaQ93vQUsm9ty7trgktuBIhfV6bfulGmv1Z7IKDNWHLkbTOAASuwJo6MF9u69LxsC85ZCLSISxZAJUFT2I1FtU1oJ/cPbyMO/tvxJHwIW80Co6tKz0RVJQKsvgw8A0iH7rqOpzZslufqZ3sbmBRffHmSscMMtqedvEIChqtyrN0QLkxOvWSpZxsDBhClZzNEu0OSPKTju+B9TwgZZF+GI82IMBA=="
   },
   "jar_up": {
-    "ban": 10976,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v10976.jar",
-    "sha256": "115bc94d4b01a040d9bd6f9b152e7bf8a5d06ee665fedb3a3911fc2561962aba",
-    "kichThuoc": 1327384,
-    "ghiChu": "Sửa lỗi ô phím còn giữ skill của phái khác làm bấm skill không ra.",
-    "ngay": "2026-12-25 18:04",
-    "ky": "o/m24eJaYxMtfxRiDl8AjxDqUOXSW7iqGok97cHxeOPySTAKBST876lkhmffwqewocBD5I/XsJKNnBPTTH3Tz48hcVSJw51hqSnvMY4Ufirxs0FTFBQmU3vpz4K+f1D2H+w4cqC47WQ9P+6gdUtu9VwjJcu9Rxd412CihIR1B2I66EAizwGO11hUzzW3KRI2+I8i6Y0gK6oGLBER5UZMQO08wifxK1B5Sv1EZwkd40SPR+DAMmXysDqOsn45KDDFmCKoU+gpIFVmE+//lbgYxYyDHKE4Iuvhprpm+SCnW2i2vG/4PgV83TGWIpvaztDoIqAus84SpL4j0lh+SWa9qQ=="
+    "ban": 10979,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v10979.jar",
+    "sha256": "09ee7400d9a7a18f556bb64fff08c96902432d74304319729198e46a0454a541",
+    "kichThuoc": 1327734,
+    "ghiChu": "Sửa tự động mời và nhận nhóm (Mời PT, Nhận PT) trong Auto up",
+    "ngay": "2026-12-27 06:52",
+    "ky": "JOEySKI9jwTKb/qRpyx0nsEx7V4VvqKQcgbpxJnziNB9T2zcR5d4yZcISIcdRtyhEfKN2kNHapOjUCYfSIUuza9ORmI+iW1L1IN4NZ9ogzLEGnIHwxIBbZYZtN0DBqk7g5SggiiG6jSYed5K2KNJptDztuKI7eljT5MlnHyUwuDLDvn/pBAQhyKrF4nrL/lXi0HOPNlZwTDyCfqwpwfVEsLKKwkKU9p8zA/l0RlH09+LJpgKdpUm2yTyliTF3Jzu3JrH8Fm2LswyR7Q4ogryfaT3A1ruY0K7B8sLi3ebcOQHVfT4KZrHqiHFeQzBgtdAZPC9Bz70WvntO2WhKfjsEg=="
   },
   "jar_pk": {
     "ban": 10978,
