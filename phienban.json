@@ -45,13 +45,13 @@
     "ky": "scAkb1uesRRJbpNEPtsGRq/flFOVGGleU3hCPWGcr09rghIA9V5kIpIrN+9yPiujyX2ElzsneRVS4NzF0LOhYRVXBmGAt/2SKrQPpFMuqoXubu/T5yr20oFWX7tCoXPFho6v32qvFbkU6/H6lycZnAsftpBgOxgDfHagAo+fBdzP8ZEbz3OEMZdIRQmm6SPWTkZ1c/C3OHU66WiN5KdM6DBic+pWOV5JZreHRhDM5GSHa+5kloeQ9FtAqdViuDmy8cahJufkKx0bZaPlGP4zAYeAa/gUSVmxOUHpCEfsCN1JBjvUYrxCHcVRA6yg/V820rXiSOHOuZMxDc9/q9oAOg=="
   },
   "android_up": {
-    "ban": 57,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-57.apk",
-    "sha256": "58812b50244fec160f343e87ecc9cf11e04af353a38e56ac7572d035b09b11f9",
-    "kichThuoc": 1473231,
-    "ghiChu": "Sửa lỗi ô phím còn giữ skill của phái khác làm bấm skill không ra.",
-    "ngay": "2026-12-25 18:01",
-    "ky": "xAceHWC3vwIpy5kHTAMuUUlrEhQPMMMekdxz1yTH0xhssayO2XycZwuJQlGTQX/A0gX4X3qu9dBNKydMK8Rcw2QULBTKbEdnlW9DZvD8TY7CprppwjJV9L6pV2TvSGtcwdzh28fdIEHZliy9XCW1ynYNnxIoSIy/SNgyKL6kCtod2VdjTiXykvQO9N4u0Qa6JrdAUfJjN6GHJlS1z6IIE1wMIKqs3fPTCk8+7sMHqcVIzyjXof63ywnDxNRUsR5KfF5tC6KNcxn2h6p87Jqbq7k53uknypLfJWVsv0hf9sbvLGutpfxFvm7MsM5wYL0eSugS2uIrVTxcq2GNh/7e6Q=="
+    "ban": 60,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-60.apk",
+    "sha256": "1dd8c87c82359510a4ded073595a9b4cbee7783cc54b60f4f4b61538613a560e",
+    "kichThuoc": 1473471,
+    "ghiChu": "Sửa tự động mời và nhận nhóm (Mời PT, Nhận PT) trong Auto up",
+    "ngay": "2026-12-27 06:52",
+    "ky": "l10SYDZDLz+yJjiodY5BNAJfc4PqOUUPiCsX9mibKbRdvTgayIlNlbyPoU4Ra2OnlqP8m5Ohylsawp95MnxzvdibdPdwNZcLxNaBzUuPNyRBEENQdZ+e5W86wDzFN/46gNoxXBGHS6bQymJemgm7xWnt3yxdD3AqaoL3ByIUUxTM2dwYigc5xLT9U7A9Bge6LziniX4+Wthl7HRXo3I+iLxQsuvPVv9BDQ3RHYEIXMZ7m1ex1w2IrvjN/1hd2tO+lChXa8cwlx61kCWaNDu/tjUgt6r5RNT1LvDr8PgywnrJX5+vHftF+KPJeBgQ7vDGIaiR8WaMcdEKWkIN5DY6Vw=="
   },
   "android_pk": {
     "ban": 59,
