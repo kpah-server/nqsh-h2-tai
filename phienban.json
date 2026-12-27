@@ -18,13 +18,13 @@
     "ky": "rwCwx163UWuBaKgGvOcMsFp83QIAmj8e4tprXZI3nt0/xWqwHm+TX1ViQMaUdJ2anWOBNt497v7Yp2IgX8qdwTRUhKBlJ6xzMhfUn26F2K53NivbX8lhb5chZjevYd5NSI8wmCclVoWUFOgx+AYp9LsAGvGuXONYXVH6axyJaagURx5WlgRNFJnSgaqe+uAjQ005h+FFThTN53NlpHevfAxnSdRxvmI84QMQbWwKiLziZxjkWVtTGluq7bjDozHLyfC9wZeeICMWdFqrfcyQhJUNrY5BMkOtAYte+nvr23GCmnZQGG+EfZccFtZ/uPAciCbZ70S+QlH0DuZ514enqg=="
   },
   "jar_up": {
-    "ban": 10979,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v10979.jar",
-    "sha256": "09ee7400d9a7a18f556bb64fff08c96902432d74304319729198e46a0454a541",
-    "kichThuoc": 1327734,
-    "ghiChu": "Sửa tự động mời và nhận nhóm (Mời PT, Nhận PT) trong Auto up",
-    "ngay": "2026-12-27 06:52",
-    "ky": "JOEySKI9jwTKb/qRpyx0nsEx7V4VvqKQcgbpxJnziNB9T2zcR5d4yZcISIcdRtyhEfKN2kNHapOjUCYfSIUuza9ORmI+iW1L1IN4NZ9ogzLEGnIHwxIBbZYZtN0DBqk7g5SggiiG6jSYed5K2KNJptDztuKI7eljT5MlnHyUwuDLDvn/pBAQhyKrF4nrL/lXi0HOPNlZwTDyCfqwpwfVEsLKKwkKU9p8zA/l0RlH09+LJpgKdpUm2yTyliTF3Jzu3JrH8Fm2LswyR7Q4ogryfaT3A1ruY0K7B8sLi3ebcOQHVfT4KZrHqiHFeQzBgtdAZPC9Bz70WvntO2WhKfjsEg=="
+    "ban": 10980,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v10980.jar",
+    "sha256": "03f3e2b70f97e0de70bb1e3fd8b08cc855a50ca695801f6a73bd988ecd564421",
+    "kichThuoc": 1327760,
+    "ghiChu": "Thêm dòng Tấn công trên màn hình",
+    "ngay": "2026-12-27 10:29",
+    "ky": "KT4Td52VSMZ3C6sWz2F1wbRGospWDUSKjUXHHV4YNoDdL7ysYoVs/fMSoBEljT0ijibbday7Pv9DCgp2Kn1uTA6EkC39AVnbWBqTBA28WlhFS/yrIBqt7EkDij/HaZ6ojkxoATHh4OiNg65s6bRZy0b8UMAmQmVo3cTeZ6p+uz9wgsAMR1kRR1+qOpfmOxp2nEwyEyOjo3GiG7VDlKD4CvUik+Jm1puiT/4vrMpFLX4w9P/kY5UeZOQnDxaOhaVn6lA0Gmot39z3jZ/eJ3+Jx3Yxv4IUJERq1v9B4v7vVzMBtrDdrNLKKpc7Xv7sh7qJCK3poC81M4rtt1ukSiWZtA=="
   },
   "jar_pk": {
     "ban": 10978,
