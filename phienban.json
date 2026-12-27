@@ -1,21 +1,21 @@
 {
   "jar_chedo": {
-    "ban": 10976,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10976.jar",
-    "sha256": "36b9aaa64bc1a0cc0f8d77489afe4f2e38cda79e7693a164fa4ea8173b1aaaea",
-    "kichThuoc": 1327386,
-    "ghiChu": "Sửa lỗi ô phím còn giữ skill của phái khác làm bấm skill không ra.",
-    "ngay": "2026-12-25 18:04",
-    "ky": "O6RXZl38d57qxx3vH8eDA/vKw0r+w5nj7yhSUdQjKncnx2h9I/yI556bHf16NIPFSBR2u65Ipefn0UVfI8nr0jcAT1tm/H5CtiD4D+h87bj3DyYrMkTHG0/pUYjDX6oxcKH9PY2GcR5czCy58Y4rfzQ6MSq3cuILKzqUpyYZD5Ezd9K7dxZvoADcDHmQYhtoRZa+Au7SOm80OpZo90PeooA4sHQvWzQvXFzfD2airfrMDkPMuXNEBYayh8DXxF/idQ695D/nDAHEVLmSqBWKhlitMb7jH45MLHSwAJEBwnoQlCWWi3p+Rl3IYETomsOnDRpQydPjkDrIONRLdpiQIA=="
+    "ban": 10980,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10980.jar",
+    "sha256": "4fc7e64f5ec0be911c09bd839182fda6a39aecbda63a615581ba3c86460c22f0",
+    "kichThuoc": 1327761,
+    "ghiChu": "Thêm dòng Tấn công trên màn hình",
+    "ngay": "2026-12-27 10:29",
+    "ky": "lBEG2m2yBrGzUs0g09+blRjoxSKytovLy2GUM6ApaL0WLtG1C9trP4/EYX4EXLJCEOi/TO8DmIFd9LOiYGHmOQqPSZtda2ag9ircIwRsbgVwAo5hb6HFrEPGSwB9Y6mWWwtcPbRo3MztuWpKzWdqp5n6X/aMp2/9ay3eKgzGyId/XuSdv6w8RewcfZuMOlMMkHcD02sKcj62+vWzh9atsdKxLZ6yl2AuzCojEoOCo9V/Tv8OYUfl7sHlY5LbYsYOa8iLBgxIT9Tpo+DgOMeXMUjmou2vJ1S95/42UxWe5D7f+3oXXghDm+6vjLHRqRh7jxECTiLoOIi/de4ufZ6CyA=="
   },
   "jar": {
-    "ban": 10979,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v10979.jar",
-    "sha256": "09ee7400d9a7a18f556bb64fff08c96902432d74304319729198e46a0454a541",
-    "kichThuoc": 1327734,
-    "ghiChu": "Sửa tự động mời và nhận nhóm (Mời PT, Nhận PT) trong Auto up",
-    "ngay": "2026-12-27 06:52",
-    "ky": "id6zTCZVZtJ8u2skSxRW6qQ7o/ZwEyCUdtghNQV63AlQSiAi2bEvqhgboJ/srRxGgt14IC3vQVlvyx6pCqfiwCZ9AS1IE33UIf7s0IwHXpbZo33rhp7MydXj3PsUaQ93vQUsm9ty7trgktuBIhfV6bfulGmv1Z7IKDNWHLkbTOAASuwJo6MF9u69LxsC85ZCLSISxZAJUFT2I1FtU1oJ/cPbyMO/tvxJHwIW80Co6tKz0RVJQKsvgw8A0iH7rqOpzZslufqZ3sbmBRffHmSscMMtqedvEIChqtyrN0QLkxOvWSpZxsDBhClZzNEu0OSPKTju+B9TwgZZF+GI82IMBA=="
+    "ban": 10980,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10980.jar",
+    "sha256": "4fc7e64f5ec0be911c09bd839182fda6a39aecbda63a615581ba3c86460c22f0",
+    "kichThuoc": 1327761,
+    "ghiChu": "Thêm dòng Tấn công trên màn hình",
+    "ngay": "2026-12-27 10:29",
+    "ky": "rwCwx163UWuBaKgGvOcMsFp83QIAmj8e4tprXZI3nt0/xWqwHm+TX1ViQMaUdJ2anWOBNt497v7Yp2IgX8qdwTRUhKBlJ6xzMhfUn26F2K53NivbX8lhb5chZjevYd5NSI8wmCclVoWUFOgx+AYp9LsAGvGuXONYXVH6axyJaagURx5WlgRNFJnSgaqe+uAjQ005h+FFThTN53NlpHevfAxnSdRxvmI84QMQbWwKiLziZxjkWVtTGluq7bjDozHLyfC9wZeeICMWdFqrfcyQhJUNrY5BMkOtAYte+nvr23GCmnZQGG+EfZccFtZ/uPAciCbZ70S+QlH0DuZ514enqg=="
   },
   "jar_up": {
     "ban": 10979,
