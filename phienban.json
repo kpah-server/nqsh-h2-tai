@@ -45,13 +45,13 @@
     "ky": "1GrfvfkOQM7MwXdAwrZfv0rvniY+a4/Nr0oc/NZ2smfXaIce6wfh3IGU4eelXvPhrfIPYHBF2WFKsaOc+hi/Tu/9a8UksjSf3jfGwj5yjMs2sbsfM03gZiKQlgrJ5HWoaIZUuAHtQLYNd01NKcvuFRdBYQcbJU3DiBAJaIk5/C0BarSzXbvO00Aw8hPwPaZ+i4d1dk02E4LS2TOVonIVP+VzVWzHbEtlSuZA0Qm85S1detdm2q6BxjppblVrPM3EWT0OXvtOx1p/6g0oh0Wy7sUZAMZ+sNlAYlclra+1Q7v9bPK8eP57ONJ7MMHVCGqcNuHAiTxZep/PkGOyq93aEg=="
   },
   "android_up": {
-    "ban": 60,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-60.apk",
-    "sha256": "1dd8c87c82359510a4ded073595a9b4cbee7783cc54b60f4f4b61538613a560e",
-    "kichThuoc": 1473471,
-    "ghiChu": "Sửa tự động mời và nhận nhóm (Mời PT, Nhận PT) trong Auto up",
-    "ngay": "2026-12-27 06:52",
-    "ky": "l10SYDZDLz+yJjiodY5BNAJfc4PqOUUPiCsX9mibKbRdvTgayIlNlbyPoU4Ra2OnlqP8m5Ohylsawp95MnxzvdibdPdwNZcLxNaBzUuPNyRBEENQdZ+e5W86wDzFN/46gNoxXBGHS6bQymJemgm7xWnt3yxdD3AqaoL3ByIUUxTM2dwYigc5xLT9U7A9Bge6LziniX4+Wthl7HRXo3I+iLxQsuvPVv9BDQ3RHYEIXMZ7m1ex1w2IrvjN/1hd2tO+lChXa8cwlx61kCWaNDu/tjUgt6r5RNT1LvDr8PgywnrJX5+vHftF+KPJeBgQ7vDGIaiR8WaMcdEKWkIN5DY6Vw=="
+    "ban": 61,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-61.apk",
+    "sha256": "7018f9596d46249bf4445c408c5b8650a368fc70d4f6c6450f1138451d6e7cf2",
+    "kichThuoc": 1473503,
+    "ghiChu": "Thêm dòng Tấn công trên màn hình",
+    "ngay": "2026-12-27 10:31",
+    "ky": "Ae37tyJsMrhjbDOoRxuapmlE6Vczvd1dhJF+0eojwfCeJLq4cs4B9iCxEH5eNvuFE82Wfrc8ylNZcvOpo8GCLA05sqS+T89VlKVIrH0zBdJAAg9X0C5kFOb+ybgDc4yvAAy9qhy3qGkssRqIKVl26h8izNaNXF6BjmWckqcrmhoKYGH/ppKXlXlaNFgEU48og2KhQp6lN2SEfc+U4hi30WfcM+5EghPAVgH6rzerfSx/eLL//ENUzxgqcwZeuA/UqoQ/eoA1aEg2aGdWgvUmiJptG3gzkuCsarVFcqZeESS/15L0Bubpv/k9h7Scq70GIS81vATqVfS/iFXu9SMvEQ=="
   },
   "android_pk": {
     "ban": 59,
