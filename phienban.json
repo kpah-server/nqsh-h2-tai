@@ -72,13 +72,13 @@
     "ky": "UGnCqR8PrZ2pHfy9FfG+I49SVWi1whw9GSvITfell1eANjLESFVRxjq9M6c/zPzEIcawhX7aKy6m5gVnNN8KI5KoivWLvAU3UF+8aWdvzXd3d9kNZSHMxfJy2Ez13Xz16zAFIKCMhzDA25p/Inipp+CbBX1rn7zWEwVcwr+H2q/PAy4h3jA84vEGMP2eiGOJVUmf+84+nGg29vmxSSd3eksD8TS5Z+MiiJSaKVAAHTg9Y49FIrX+piKtW9/ejjDcAP0rxNnkpXyUR7q8B+y+Kf0wuOlY0Mok3rF05S+vtAryZ2gFhQLIDBQ392vtlFtHhZgLQMp31vsC8OxQxR2xfQ=="
   },
   "pc_up": {
-    "ban": 53,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-Up-PC-53.zip",
-    "sha256": "0ca0f4cae891f619c99fb80a01b918c3a222464dadcb4e51f732c9dc035285ac",
-    "kichThuoc": 37673281,
-    "ghiChu": "Sửa lỗi ô phím còn giữ skill của phái khác làm bấm skill không ra.",
-    "ngay": "2026-12-25 18:37",
-    "ky": "k80Cctl+oGwDtWwPb16+5Nm2h7umySV6NVfHIeGqEK3+LpvXK/V3MujOgzA/yzMiuoHgnhQe/6nxNlJeVQJ8JmgepoN8GTrmBFygwOcc3iHu5UBnJ9iBchztnkAnnw8hUVLgztA5YzlA19yiepxcgeq0NJHCfC2Vaio/o4pb2F+b2ZxnumBwPTOYIkZQjDNOHCBuddfteQCjmKWMqMMLyKn5GWhkXW+t+XUcNyMf7TqPCC+4GF6GpZlXrkC9IV/EWqlF+SkVB2m4uc3Lc0jWzGDT1L0VTXho1lee5hRTO/UAJAIjMw8jG11vHJUkQ35Ek1pBUuvQx9ETLoRVqhzpLw=="
+    "ban": 56,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-Up-PC-56.zip",
+    "sha256": "030f5491d86b088396d4973ac90c828ed8cd8c1659e48aa48de0a20589b48bd3",
+    "kichThuoc": 37673409,
+    "ghiChu": "Sửa tự động mời và nhận nhóm (Mời PT, Nhận PT) trong Auto up",
+    "ngay": "2026-12-27 06:53",
+    "ky": "608vTjOEFErrG6hGqJEo8XMCIQWQd+uXC6NOdNT0r7gWIPeogpMYeuag4mWH7GpbheDFYjnXosFm1eJZ2mD5p59JaeatGjJ2iepPkkfG6fUGI5BZuksu2YKS8M9ccNi/IkHGjn79i7w4g939/bXwuBm5BRj9XFcGMIENJOac/ixIrRP27bvi1FU+Ob28Gyuj7ddsomCnOEYDzQ4iKvjy+h/aW/CDeDI6npfEpMgsU/2q1SAc04cd8PRuSBBjNn+VaICliBBjO1nFbA57+NzMcwl/HRTeaPTBsteMC4J+twrYlcFoGz+jrt1cr//w0LYKnFdUBs73k7Txf1TGU9uOZg=="
   },
   "pc_pk": {
     "ban": 55,
