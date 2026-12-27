@@ -54,13 +54,13 @@
     "ky": "xAceHWC3vwIpy5kHTAMuUUlrEhQPMMMekdxz1yTH0xhssayO2XycZwuJQlGTQX/A0gX4X3qu9dBNKydMK8Rcw2QULBTKbEdnlW9DZvD8TY7CprppwjJV9L6pV2TvSGtcwdzh28fdIEHZliy9XCW1ynYNnxIoSIy/SNgyKL6kCtod2VdjTiXykvQO9N4u0Qa6JrdAUfJjN6GHJlS1z6IIE1wMIKqs3fPTCk8+7sMHqcVIzyjXof63ywnDxNRUsR5KfF5tC6KNcxn2h6p87Jqbq7k53uknypLfJWVsv0hf9sbvLGutpfxFvm7MsM5wYL0eSugS2uIrVTxcq2GNh/7e6Q=="
   },
   "android_pk": {
-    "ban": 58,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-PK-58.apk",
-    "sha256": "8d8de5fe663c0b81613d475355b8010c7fd00038b27bac330495fac647bdf0f5",
-    "kichThuoc": 1478523,
-    "ghiChu": "Chiếm thành: bỏ hiện tên người giao thẻ",
-    "ngay": "2026-12-26 14:52",
-    "ky": "WnYIEtKz9DJw0yPvLaiiI3i0Eoa1g7I5KJLe0Ce7Z9e8A13tTIxK4EgcPa31i5WIZzKgnkN0f9f+pHF08K0aURbDkyX5Rj9PSJ2fz+SZGUbletpWuGpPwZIvDb9vFk/sA+v7JAZtcjILWkGjrT48Ud3MMVPimKh4cPKXr7LIFTIkMfLKZz13pixxEXVMkaCawk/VA7BIIm32x+JZuchcr80s5ao8H2UttEGpBs11TUBs5OOA2VMuK2bVsc9SCBMucGUxeyx+AtWcnMChJrKM4+BS0A/42DeBhaGpMtn5eqIto59PyMEdusonEiuN/LHXQB/FMn8ENbTBDjfE/acPHg=="
+    "ban": 59,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-PK-59.apk",
+    "sha256": "43fa042955ec79d2128ddc9da7b3b7d6bbf276c0309daeb037f437530351117d",
+    "kichThuoc": 1478591,
+    "ghiChu": "Tự chọn người không còn nhắm nhầm vào Hỏa Kỳ Lân",
+    "ngay": "2026-12-27 06:26",
+    "ky": "HIUFW1vFAFDbAvNQVljhNPMxy9FEhbuJ0hVDm8Rt/4PPADkl9Mh4etFChNz/kvLTWv0IZusdvW0ImDMwW0qor0XVK2yluPDhWdGOdPtK30HkEta4sNCpn100NCOy6bfM2QfO5WJisMJHX8d5YFT7jT8XSrYnRSteaJ9RZ/FD3QY0vY+dEsYhutUSgYetrT/kwbLqgMyXwR9iM+QeR204aPoSwL7Ol4n9X18X7ZY7yLyBzEvIdcLiX/3pxa53X35TEXjCMjwYFrHtc/IZNf+Wfck3HA+CvZxfJ7Hvlxcqu0kU3u3HAo3HAhskndZ8HgqeCMQ9kLT7RHQq5XvZDU7meA=="
   },
   "pc_chedo": {
     "ban": 53,
