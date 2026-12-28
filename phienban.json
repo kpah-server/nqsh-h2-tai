@@ -27,13 +27,13 @@
     "ky": "GW/IEKdmytzhgw9vPropkVvP/0t3lsFix/c0bdYZY9Tre1OTuQiR6VrbLovpij7yTuSKi3RR/cl6Jx9Sbp2K/muBJICJ8fuRxI1X6xsca+/m6uo90UPoEXlaPXTlpDwNpFc8gi0MLwh/69IdZEb7EGebOQcCnCY5HEymZJFv9pvRmumqGgOnmkfqZnn/mjjGKZnIhwLhLsk91vSba8csdzEt3mrYIYlj/3JIv18IwfDLdO29racsGMDfBaqNJhqOsWK0QCF7CaJ8HJ5sn4XuOYehzTesuZtn6QAlt7ktV14+LlDbqe0ue2wzKgj73sh7DU5DN+46+j06yIDXYi56ew=="
   },
   "jar_pk": {
-    "ban": 10982,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-PK-v10982.jar",
-    "sha256": "3f70204ec8d57d88eabe903a16c23e856124ec1311860b5a52271f9a87529b85",
-    "kichThuoc": 1328190,
-    "ghiChu": "Chọn trụ: chọn thẳng trụ gần nhất khi chiếm thành, máu trụ hiện nhanh hơn",
-    "ngay": "2026-12-27 16:55",
-    "ky": "li0yrR8oF6MAqHUz0O9bTcR2o6/S2RMEMdW61wah2FLDSV8TThuCdjAcs2L91IBW+5TUnkdyLzWag7yks4jZjvYvPQT3i0h1i2c4SUvlPCYX55TDTLR4WK8iL7S6+tX7WoRf7TAcCusmm1x6lnE1UNQulKt7jUxTAznY+KXRmZ/5/jMaMMmSsKvUPI4Qtm9FCtzwTUmGq93H0pMAUxYUZNRfALp+jevv8WwPPSQVfpF2QY0zpav1Y3yahX2pFDkIkgRlsAYZIdbBgEKgumvZvNDPq8LJ+cnYywlrnOZ1b9xZb2LwpzgQByiRyFlSdx0MzGA/6IM97D6M6XjqUaTd9g=="
+    "ban": 10984,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-PK-v10984.jar",
+    "sha256": "aee5dc43e94a73fa0517613db8b3cf7054882013de365eb8c27fff968e9cabc6",
+    "kichThuoc": 1329035,
+    "ghiChu": "Đếm đúng số ô hành trang, luôn báo kết quả khi mua đồ. Sửa bảng Lỗi client thỉnh thoảng hiện sau khi bấm Có",
+    "ngay": "2026-12-28 19:09",
+    "ky": "3i6JWnZBzyfylEJNMHRc+r5VIOKHCsXG6LB/O4Ixqy8njp9Hip5D1TOAw6EH7/D+xVYCUx5sndyxevfvIlr+cDmTufdk179ymmpjEPBXKOD7akrOJzb0nyy+xdsanvkOp/8TDeEw0/oKaQk2Z0PXLfJOPs80YqLeT9BCLB1GE4f3L3kVSg08/hzvaJBK6JuUUeguCSxsVcF9Z0Xeapd5plmcwRSTa5iVMAqvLIY4oPqBbuDSKwf2hepQD5h6/7vxuMEjoXKbHnBza97pVrXKbPJYM2iMnpRVLxyjwJN9gPoJrtih8kCdPCcepF6YxfaFj/D3btQFqAnLy0GEMvrGGg=="
   },
   "android_chedo": {
     "ban": 61,
