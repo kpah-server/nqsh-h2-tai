@@ -1,21 +1,21 @@
 {
   "jar_chedo": {
-    "ban": 10984,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10984.jar",
-    "sha256": "0257aa2c194ec2d253ed45876d45a2f48e7e8968105e12b05e157bb089bc69fb",
-    "kichThuoc": 1329034,
-    "ghiChu": "Đếm đúng số ô hành trang, luôn báo kết quả khi mua đồ. Sửa bảng Lỗi client thỉnh thoảng hiện sau khi bấm Có",
-    "ngay": "2026-12-28 19:04",
-    "ky": "SHMVaZJYiDORzxJjjHxyEsLfHxssZ+HGQoJX13nMkAIGo4C7rJHlUQWojl4EgaMMcdVUp3W7zAw8fNeU19tLNnJR4ZYXKZYGipJUqVPTO0fpDCWLeVCITjTWDAmUtGupJuYap0qdKTx84+ChQsZ1UwweNPJgDMQK9MqvcKq1tx6s1D57ri7/jPhXgDhDZeD2vg44g85BUo8MTaRLEUOvQzzKAbZNPlLb258heR4Q4lYzmwjcBfIOkEzoSIGr28U47kV5ReSHEYEFAg+K7NQPl/yDVZBxz5RTToEYK7abR8/wnIelvKggsMDd63HhRwRf0HsICdvaksByXNjlzj0ZKw=="
+    "ban": 10985,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10985.jar",
+    "sha256": "b497cb5636c4f196143140a45855dbff7bc6803fe7030eb56f6f84142aeae6bd",
+    "kichThuoc": 1329067,
+    "ghiChu": "Mạng chập chờn lâu không còn bị ngắt hẳn khỏi game",
+    "ngay": "2026-12-29 00:19",
+    "ky": "xl0mGzMsRa0seUr3ztgQfNWINS01oMVIPHe5JqhAGTzBV4WETXDemLjRYQf9xqwm4Zl0CQyYUWobyN9zaMJI9o3L8IW4zJ3ZZCh93ze4VjKwa/fAvvPWQJ5R9i8JmaRtPNPl2Bid3KYS4FZ6cDHfuM0ifkP/Z8TkX6wwdkfEntZ7c22SmXXIsTH5eUWXpr7YNSDSqUgaAmEPAbnBL9PIoB/WguaMPcfdyl/vtrG6+RnwDWx9HzCR2I2MD/5qEtlZKj2zbamt+ygjXHQFMDgg5QGEW6ruNcJdy7m4u3XUqzlvzkY49Jg2BGiZADCz9ayXrEQ+/CKOMJoRmLwUmO1aIw=="
   },
   "jar": {
-    "ban": 10984,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10984.jar",
-    "sha256": "0257aa2c194ec2d253ed45876d45a2f48e7e8968105e12b05e157bb089bc69fb",
-    "kichThuoc": 1329034,
-    "ghiChu": "Đếm đúng số ô hành trang, luôn báo kết quả khi mua đồ. Sửa bảng Lỗi client thỉnh thoảng hiện sau khi bấm Có",
-    "ngay": "2026-12-28 19:04",
-    "ky": "6A9irXUxfj8WE0wVUwl0KlxsqNQOxcws96/TwecvlY+9NYkLqd0G4moZi+RnGJPKPzhojT7vwltcjefGo1q3yGQdLYov/gpGTQhVAlJGknrvt2/pDX+OexyxhuwYf1KoCkwkjKOvDdBGyaVN610LAz6jRDxAwXpvmNjINmszfV0bAOvTp+tByhIPJMLtjWCzu6G/LP7mwdiJ0cLBujvfJbitHVV6JWBILWzeZqpCvZNraP1CPhXzDhRe4c7ctKbubufhnKaRsvSqJsvil0Zht9OhpqlTWO5j0TaOd+RN6jG0IvuhJu8LXvXw2zEAZyTwu2lybTRDPXzVHqoM43nF6g=="
+    "ban": 10985,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10985.jar",
+    "sha256": "b497cb5636c4f196143140a45855dbff7bc6803fe7030eb56f6f84142aeae6bd",
+    "kichThuoc": 1329067,
+    "ghiChu": "Mạng chập chờn lâu không còn bị ngắt hẳn khỏi game",
+    "ngay": "2026-12-29 00:19",
+    "ky": "UsrUhVROg1aTQ2WxKiGQrAb3CLWWOunsdFdRxVEC81LRv3M86OKnJqYhju9wCZreK4bg6iepfUYzVwV4NMAr0fP//JnhsNbjy5X19lxOACCqtY/IhswX0uitjQ+FUF/dHL4t/AbfqrZ+hxK4RKlRob9WzmwRmVd7oeif1R/jq+ZpT6iS8JhP/ee1XLzVVkO00I4RTh+4EhSGl/86SYeZWNFC/SCfJlMAmhXvUIJpa2/Se+OLcd4iue3Pd4rEVc4HrVv8bP0cDGZ47HyLa+xOgChhneI29It3Kl+aCgUiNyqR4W7ceiJD6fC0577XHRyhSX6S+s6tB+OLvGfYI6+S8A=="
   },
   "jar_up": {
     "ban": 10984,
