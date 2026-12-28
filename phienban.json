@@ -1,21 +1,21 @@
 {
   "jar_chedo": {
-    "ban": 10980,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10980.jar",
-    "sha256": "4fc7e64f5ec0be911c09bd839182fda6a39aecbda63a615581ba3c86460c22f0",
-    "kichThuoc": 1327761,
-    "ghiChu": "Thêm dòng Tấn công trên màn hình",
-    "ngay": "2026-12-27 10:29",
-    "ky": "lBEG2m2yBrGzUs0g09+blRjoxSKytovLy2GUM6ApaL0WLtG1C9trP4/EYX4EXLJCEOi/TO8DmIFd9LOiYGHmOQqPSZtda2ag9ircIwRsbgVwAo5hb6HFrEPGSwB9Y6mWWwtcPbRo3MztuWpKzWdqp5n6X/aMp2/9ay3eKgzGyId/XuSdv6w8RewcfZuMOlMMkHcD02sKcj62+vWzh9atsdKxLZ6yl2AuzCojEoOCo9V/Tv8OYUfl7sHlY5LbYsYOa8iLBgxIT9Tpo+DgOMeXMUjmou2vJ1S95/42UxWe5D7f+3oXXghDm+6vjLHRqRh7jxECTiLoOIi/de4ufZ6CyA=="
+    "ban": 10984,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10984.jar",
+    "sha256": "0257aa2c194ec2d253ed45876d45a2f48e7e8968105e12b05e157bb089bc69fb",
+    "kichThuoc": 1329034,
+    "ghiChu": "Đếm đúng số ô hành trang, luôn báo kết quả khi mua đồ. Sửa bảng Lỗi client thỉnh thoảng hiện sau khi bấm Có",
+    "ngay": "2026-12-28 19:04",
+    "ky": "SHMVaZJYiDORzxJjjHxyEsLfHxssZ+HGQoJX13nMkAIGo4C7rJHlUQWojl4EgaMMcdVUp3W7zAw8fNeU19tLNnJR4ZYXKZYGipJUqVPTO0fpDCWLeVCITjTWDAmUtGupJuYap0qdKTx84+ChQsZ1UwweNPJgDMQK9MqvcKq1tx6s1D57ri7/jPhXgDhDZeD2vg44g85BUo8MTaRLEUOvQzzKAbZNPlLb258heR4Q4lYzmwjcBfIOkEzoSIGr28U47kV5ReSHEYEFAg+K7NQPl/yDVZBxz5RTToEYK7abR8/wnIelvKggsMDd63HhRwRf0HsICdvaksByXNjlzj0ZKw=="
   },
   "jar": {
-    "ban": 10982,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-PK-v10982.jar",
-    "sha256": "3f70204ec8d57d88eabe903a16c23e856124ec1311860b5a52271f9a87529b85",
-    "kichThuoc": 1328190,
-    "ghiChu": "Chọn trụ: chọn thẳng trụ gần nhất khi chiếm thành, máu trụ hiện nhanh hơn",
-    "ngay": "2026-12-27 16:55",
-    "ky": "mT6bWJzC7lqijnSIifyse3nQUI2Wz6cRwWCv37HspwffD+r5kx6emT6IQhTJG/tRX7bLZonG96VEBtYX/hO6HdL+FAfpFKlRo0Wzfk15hi0Hr7+cc47HoA39G41nMxKHnVT5g2rV9F4nC2IhAHeLxVC8rBAKeTvpe12ZOAWKXxNyZPg368jRH/D8UZwH1+m2IZjXxWVH/00dkR4c8K5Zr2jQ2OaaFaF5C1MTft3rb7D5bb2mWRQvOL2Kb4y+vvXYlRLgF9VWdLtvHOmSmO2jDPaTlC4GihsdYZmVebuSAJWcSroSnU++5giKdFL5Aa9gUyrd3e9Cb16XhrXRd+NO9g=="
+    "ban": 10984,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-CheDo-v10984.jar",
+    "sha256": "0257aa2c194ec2d253ed45876d45a2f48e7e8968105e12b05e157bb089bc69fb",
+    "kichThuoc": 1329034,
+    "ghiChu": "Đếm đúng số ô hành trang, luôn báo kết quả khi mua đồ. Sửa bảng Lỗi client thỉnh thoảng hiện sau khi bấm Có",
+    "ngay": "2026-12-28 19:04",
+    "ky": "6A9irXUxfj8WE0wVUwl0KlxsqNQOxcws96/TwecvlY+9NYkLqd0G4moZi+RnGJPKPzhojT7vwltcjefGo1q3yGQdLYov/gpGTQhVAlJGknrvt2/pDX+OexyxhuwYf1KoCkwkjKOvDdBGyaVN610LAz6jRDxAwXpvmNjINmszfV0bAOvTp+tByhIPJMLtjWCzu6G/LP7mwdiJ0cLBujvfJbitHVV6JWBILWzeZqpCvZNraP1CPhXzDhRe4c7ctKbubufhnKaRsvSqJsvil0Zht9OhpqlTWO5j0TaOd+RN6jG0IvuhJu8LXvXw2zEAZyTwu2lybTRDPXzVHqoM43nF6g=="
   },
   "jar_up": {
     "ban": 10980,
