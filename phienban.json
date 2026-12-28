@@ -72,13 +72,13 @@
     "ky": "VgcT1ZfBPrZoxikwiicamE+5DSa556peEJDX1cWKw/9hJrk2qX7UtdQYM4yeTKOd0HKwAnX0FWK1jzb58AZYIEMvHQikU3BX/1WlPuzQXqEMvApMq/yRLDovOe4z1hrOdNg0bs6DNcdZaKroz2r40fKGK+AVwhUJXCqpcmw48prd0//ZJo/zyy1JzSljgcCUrY6M+5dEJ2yeAKNtWTFhUqEm5Pes4FT/XtGQoqZG16R5fpsbUpfQ92hSAEag93M73ng3ePnlVw7H9ymy3LKvql2ImYEtCJE/i6Rf9bcXxnQjvBZHPh0aAIuhKBFg3SA/7Z4Kscg6vlrqbbNz8xLr6A=="
   },
   "pc_up": {
-    "ban": 57,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-Up-PC-57.zip",
-    "sha256": "3fb7d0e57c13fea2187b9b1a37a2dfcffbc74d69c89a9a1c6e4ccda46e8246fa",
-    "kichThuoc": 37673401,
-    "ghiChu": "Thêm dòng Tấn công trên màn hình",
-    "ngay": "2026-12-27 10:32",
-    "ky": "7EOCFUqICHzSAs5EjvcziFZm/q/aqI7q+tWCU93UfCzZBuvEzkErNGuk5YkgzzmfVXQo0toUz0DhJz6maF1a/rLTA5+OI2ENRoq4mdXqazHxxGDSmH3hYTahAHerFE/6FU6J318da4sS5QjyyxqK4uYGXFxLqrSZimdz9qQSHbuBiON1ORMBgnV5NVcvc5IV61g/lLt4K+ReP0fHD2lIjEl81TgaEh0pbVPip1JYTkKRMc26iaMDM1/odRnuozPKXtsozHsY8WLuIcI2Bk2wAX9nk9EfDCIKimYH5twGBazG8V5Bo27iJfhhFleG18EQBWCOjo4wghQOFcjdXSDicQ=="
+    "ban": 60,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-Up-PC-60.zip",
+    "sha256": "8056dff8c8a7897da76bd8ae19b519aae8b0e3deda39110538cd84ad0adfb827",
+    "kichThuoc": 37674268,
+    "ghiChu": "Đếm đúng số ô hành trang, luôn báo kết quả khi mua đồ. Sửa bảng Lỗi client thỉnh thoảng hiện sau khi bấm Có",
+    "ngay": "2026-12-28 19:21",
+    "ky": "HhGpZ+nqPYxay/qK+Bo9/Lqbj2RZMSwjH5i+n69N/GnbuE9evZCVdABvNBHzT40mkFaBqtybKsPDQ9CZhKVKBrhcMoFPxKt88AdsGdO4UTVeKselnq77HtS32GSqQv7FVIJz3CI1A1ldufPac6xeZwz8A10Qiqb1F9kylg2ckfgcU0vxv9kRMh27spALhPxQ1dyn4uhsF/IXDvNMPjzpi/tqP7lytha9TcCjy5XSAJxdeyulYt2O9Ee0QYdmDNGAlQLfmqvH3L5RAk4Wj9l5jBSb9e5jEr1SfiYFcR1b4TRlvois6C5clgtjMrieiEUXh2JyEEHixKfmCv7tlwUTeQ=="
   },
   "pc_pk": {
     "ban": 59,
