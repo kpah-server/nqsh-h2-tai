@@ -45,13 +45,13 @@
     "ky": "Hn0vvAd5hkHjqlqIsLvXC3pOaZ41oI5SABk4ccNV4zu+nbC7ko+L9NSZe66kV1VV3xuOhJmXnIrGMzYg/FAHoJFFjiLOQclIQJlZRNJStWi2Cq987T0IdLMh5dfGsY6ThmZdzIbhCs+U6csIfg6FM20DI9HVM0R42r0DVoQNiRr3BxX3ZbktjCK8ZjBGK9fdx90oxtAH3yQM+vthIkvqxhhZ9pd2jMnArQaJa93LJam/bIay6ONn36DmckPD5cZ4eXHtAprmsyx/86XHbRArWfp9dqqsBw5ZszCQ3zVh+t2Unbxqv+E4LsHUrb4kqv14rm9gQsY0ASDY3+g5BY/Qag=="
   },
   "android_up": {
-    "ban": 61,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-61.apk",
-    "sha256": "7018f9596d46249bf4445c408c5b8650a368fc70d4f6c6450f1138451d6e7cf2",
-    "kichThuoc": 1473503,
-    "ghiChu": "Thêm dòng Tấn công trên màn hình",
-    "ngay": "2026-12-27 10:31",
-    "ky": "Ae37tyJsMrhjbDOoRxuapmlE6Vczvd1dhJF+0eojwfCeJLq4cs4B9iCxEH5eNvuFE82Wfrc8ylNZcvOpo8GCLA05sqS+T89VlKVIrH0zBdJAAg9X0C5kFOb+ybgDc4yvAAy9qhy3qGkssRqIKVl26h8izNaNXF6BjmWckqcrmhoKYGH/ppKXlXlaNFgEU48og2KhQp6lN2SEfc+U4hi30WfcM+5EghPAVgH6rzerfSx/eLL//ENUzxgqcwZeuA/UqoQ/eoA1aEg2aGdWgvUmiJptG3gzkuCsarVFcqZeESS/15L0Bubpv/k9h7Scq70GIS81vATqVfS/iFXu9SMvEQ=="
+    "ban": 64,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-64.apk",
+    "sha256": "bdce1a9a7f70fabbe00999a0e17bc6f9900be155abdaf15fa63710cd527e9798",
+    "kichThuoc": 1473923,
+    "ghiChu": "Đếm đúng số ô hành trang, luôn báo kết quả khi mua đồ. Sửa bảng Lỗi client thỉnh thoảng hiện sau khi bấm Có",
+    "ngay": "2026-12-28 19:13",
+    "ky": "MyoYTDlp2dTx6Cc7clOpg3XJ3AP9OQpER32YgSoT4KGXSzkrqs9G3HzbQfyIbNX5iPYLrE+gYFGSXTkAI7tXgk0h1oPXfaUl9SxOR2k+R2/YOMRjR4AlXMdJKq7ftePiM7bVIgi+4cUFx360sNlhWLIRe+8iKkcZRSSW2ROLqFVQkzov6WsiZpA1vWfvTV4lZ3yvweThAQA/L7abObXmDR7our0qXZCQfiylTPqb+u3tTpilx8ERSF1K3ONkZrgD7hAIrddazvnMLiJut7P7TKzNa8n5NYGM14iJCO9KQrqIuy4y7gxlZt0jcM1+XqIM8jIjGC8VETc62nt1IB8pUQ=="
   },
   "android_pk": {
     "ban": 63,
