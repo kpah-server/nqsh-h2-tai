@@ -45,13 +45,13 @@
     "ky": "p4zDHA92t+Nte21xrrd39aQyzH7pZ3t3aF+lUkAwVpnxZIfWs/6FslG3gmYt4uxo6RzE97gXuvf6m9pNATKgO9FIPOlQJzCB8K0FOKqw8VYg1hMNRsQjULENM1Y3JabA+58cSTpf5JOr+mPYoJtqSvsTTMV7gMTP0OyYoMFydEm6fiXa0Cc3W5mSaTbxj04ln2PGZRJxkN0KtOn7uCukOdt8D9H+Zw4I5J/nwoUlEfgKCzxFO43UlNhKj4kMWCssGHVwkW5dyCQy3D0LJw53ASG5j5KuhbG5MFDudGVsHCBamkGAemsTAUbw9noqgijOqEc4XGst15x+2GhqYxQ5Jw=="
   },
   "android_up": {
-    "ban": 65,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-65.apk",
-    "sha256": "25dabbdfdd11408c9921ec8410e8f23f5191540c30871d01004a2bc5c5fe82fc",
-    "kichThuoc": 1473907,
-    "ghiChu": "Mạng chập chờn lâu không còn bị ngắt hẳn khỏi game",
-    "ngay": "2026-12-29 00:28",
-    "ky": "6EtWRiicWdVPuc4lYvH5lTydGb0eaZtLwMz0r/SO1rpcCnduM/VDDedbYzfjzkC3apAWM+laW2M2IoADJhA34C8zirnVvMpohoxftHiTJVMlSyW+l+WfnWGQi/JlAA3XH4e3IpFNPpuG6OkClW8HQtVnjgjyuZhuK0+rTz90VNT6hls55kwZ0Oenjb2E4UnlDIt8CJF4fs2kfToLcUKEC9MI2BzixvlsBH3+tHaHdizNhp+0/FN+HQfVLj0wUj+bcNdeWOLOKAfB7lwFbA+yjTD+Tm12gJZooE+IihxVYkL5ZTlw1T30EV62CL6p31DCBU8PmBAYMngnF8Vll2i1VQ=="
+    "ban": 66,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-66.apk",
+    "sha256": "667c9327bd6db7320e4edd06c61fbc9f83492075ed4907ced2613288d2961c84",
+    "kichThuoc": 1473935,
+    "ghiChu": "Sửa bảng Auto up đếm đúng số quái đã giết",
+    "ngay": "2026-12-29 09:25",
+    "ky": "HTHCVvPQN+ZS5GJFEhYsdIhhm2CzXXsVYVzUuDhmy0jSxO5GWq8CzgZF02udGsIl6F+tjAtEH+bG7m9+oIrSYGa8JuNPoRqccLNyzZKCtI1eDIXJwjAm7TULM3GrdVSAamCOYpy+wWXLHcnr7cGhKU8uzCENNekF0AbHCYkY+muwOozM4tDEE9pMQMQ0ra5ox4XYtczxkk/mQNIDApp2AXxWZktzTK7IcIqEH5pVIn6Nu0YQUMPZFN+mY7lPd/jVIdPkMz+hXbZ/jAYuqrjtFBG6nk9FC/FpFNJN7tEsp6TnAUJh6hOXMv7ShFV8cok1m1THwe08A1CioQEp2JhsLQ=="
   },
   "android_pk": {
     "ban": 65,
