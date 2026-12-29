@@ -72,13 +72,13 @@
     "ky": "VgcT1ZfBPrZoxikwiicamE+5DSa556peEJDX1cWKw/9hJrk2qX7UtdQYM4yeTKOd0HKwAnX0FWK1jzb58AZYIEMvHQikU3BX/1WlPuzQXqEMvApMq/yRLDovOe4z1hrOdNg0bs6DNcdZaKroz2r40fKGK+AVwhUJXCqpcmw48prd0//ZJo/zyy1JzSljgcCUrY6M+5dEJ2yeAKNtWTFhUqEm5Pes4FT/XtGQoqZG16R5fpsbUpfQ92hSAEag93M73ng3ePnlVw7H9ymy3LKvql2ImYEtCJE/i6Rf9bcXxnQjvBZHPh0aAIuhKBFg3SA/7Z4Kscg6vlrqbbNz8xLr6A=="
   },
   "pc_up": {
-    "ban": 60,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-Up-PC-60.zip",
-    "sha256": "8056dff8c8a7897da76bd8ae19b519aae8b0e3deda39110538cd84ad0adfb827",
-    "kichThuoc": 37674268,
-    "ghiChu": "Đếm đúng số ô hành trang, luôn báo kết quả khi mua đồ. Sửa bảng Lỗi client thỉnh thoảng hiện sau khi bấm Có",
-    "ngay": "2026-12-28 19:21",
-    "ky": "HhGpZ+nqPYxay/qK+Bo9/Lqbj2RZMSwjH5i+n69N/GnbuE9evZCVdABvNBHzT40mkFaBqtybKsPDQ9CZhKVKBrhcMoFPxKt88AdsGdO4UTVeKselnq77HtS32GSqQv7FVIJz3CI1A1ldufPac6xeZwz8A10Qiqb1F9kylg2ckfgcU0vxv9kRMh27spALhPxQ1dyn4uhsF/IXDvNMPjzpi/tqP7lytha9TcCjy5XSAJxdeyulYt2O9Ee0QYdmDNGAlQLfmqvH3L5RAk4Wj9l5jBSb9e5jEr1SfiYFcR1b4TRlvois6C5clgtjMrieiEUXh2JyEEHixKfmCv7tlwUTeQ=="
+    "ban": 61,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-Up-PC-61.zip",
+    "sha256": "0aff0c6ab4e4a9719588d6f41a29f570766bbb2e1de30315b910ab5e9f92077e",
+    "kichThuoc": 37674276,
+    "ghiChu": "Sửa bảng Auto up đếm đúng số quái đã giết",
+    "ngay": "2026-12-29 09:25",
+    "ky": "aQ7Z63ol97tbUD+X9cv5e3Gn1O4DbC4wwrent/Eu5xJTSTRU6NmzHsA/a1w3uBcAOdi2YzjdltWjE9ec+z42/j+S1myqJ48HCmLqd20Ts084PQz1/Xzn5cxzCNt+NZwruWuo1zCrJJEiY9JsQv9RrKTodHcHwOVim6QetKRQs/46WAN0ZGWm1W3n+dG1g+i9Vg6myLxsjgtNbOJxsmVEeM9ZTMmCw1lT44IbDMOSM9WvAB8mpBZWiQ8VJbcy96o4Xgvqp9UOyBhHTwjENPoePD5exePNle1zpBfdSDS6B9LiWpTA4kjHR5WCIBUo69DyRUyZp/xqrgytgTIK0TUi7A=="
   },
   "pc_pk": {
     "ban": 60,
