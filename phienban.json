@@ -72,13 +72,13 @@
     "ky": "VgcT1ZfBPrZoxikwiicamE+5DSa556peEJDX1cWKw/9hJrk2qX7UtdQYM4yeTKOd0HKwAnX0FWK1jzb58AZYIEMvHQikU3BX/1WlPuzQXqEMvApMq/yRLDovOe4z1hrOdNg0bs6DNcdZaKroz2r40fKGK+AVwhUJXCqpcmw48prd0//ZJo/zyy1JzSljgcCUrY6M+5dEJ2yeAKNtWTFhUqEm5Pes4FT/XtGQoqZG16R5fpsbUpfQ92hSAEag93M73ng3ePnlVw7H9ymy3LKvql2ImYEtCJE/i6Rf9bcXxnQjvBZHPh0aAIuhKBFg3SA/7Z4Kscg6vlrqbbNz8xLr6A=="
   },
   "pc_up": {
-    "ban": 62,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-Up-PC-62.zip",
-    "sha256": "75b7c4c7b6ec17874ce354ef074e96af9b883ea11b0175be4f7ce27fc275f43d",
-    "kichThuoc": 37674371,
-    "ghiChu": "Sửa bảng Auto up: đếm đúng số quái đã giết và số xu up",
-    "ngay": "2026-12-29 09:34",
-    "ky": "aUJHamgAtjaZh5Yt6mwEyV7/NJrLxqjwySCnetAbzq8BtOGWw3vTVsiB2GbsCoFkPprNZJGFAKM67eGgWiu0CIW+F4cN+DELYKtrz6GkRL2aUajujaj0UJ65at65xWVKfpqNzmxtQoAkPV4pKYBUnQRaLlTSlGSy560blZvbjv1ZKRr3w1lAHk/JjV3kjDMDcXwA3HCHvC5UxeE8M83sikKPclpSAAJsenJp8DmaZtSqHekYHCA6BqZsCsSLk99x7UNomv/P1aCR1hAnWL44XZhNeKXHI26fopyyqIeiw0SPaM0v8BGhQ1TqepF7uI1fUy0HEJMqDzd9AaI4X/2yVA=="
+    "ban": 63,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-Up-PC-63.zip",
+    "sha256": "7129896bf78f771a4dce821afebcf7ef17ea01ac833f01e6b32fa4ba4c75b138",
+    "kichThuoc": 37674586,
+    "ghiChu": "Auto up: hộp thông báo chỉ có nút OK tự tắt sau 2,5 giây",
+    "ngay": "2026-12-29 13:37",
+    "ky": "UjWEzxSbauLoUTjsqKkRoAu/av5lj6RhTz4UPrw3Y4P3oPuNEA2RFHkDWJRuO6oyd0jjvKWeSGAj8WfWZklIxwrNmTdOWTAdfTxxeJutUceYtPOz3n4GgQZlCdnXw8uLwgfs3U4cPTlaIukjb8WiFjdswJMIQ3ZyorqAHQR+G5yrmZ/MMP5HxLQFLrNDGmGr+pf+awU5qUIoPYSSdGGrsuMIxyfjX0kj8ogGlSleXG2kHCpY7XP2CUGxnggtanV9XmJZpEH8li1mvQF00J3XrXR/CDGtbzF5B2KGxewT6Jyfl/G9Zwf6yz+Bi1b1IVMS621cKLyvBHuwZY7yx0+nbw=="
   },
   "pc_pk": {
     "ban": 60,
