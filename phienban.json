@@ -9,22 +9,22 @@
     "ky": "xl0mGzMsRa0seUr3ztgQfNWINS01oMVIPHe5JqhAGTzBV4WETXDemLjRYQf9xqwm4Zl0CQyYUWobyN9zaMJI9o3L8IW4zJ3ZZCh93ze4VjKwa/fAvvPWQJ5R9i8JmaRtPNPl2Bid3KYS4FZ6cDHfuM0ifkP/Z8TkX6wwdkfEntZ7c22SmXXIsTH5eUWXpr7YNSDSqUgaAmEPAbnBL9PIoB/WguaMPcfdyl/vtrG6+RnwDWx9HzCR2I2MD/5qEtlZKj2zbamt+ygjXHQFMDgg5QGEW6ruNcJdy7m4u3XUqzlvzkY49Jg2BGiZADCz9ayXrEQ+/CKOMJoRmLwUmO1aIw=="
   },
   "jar": {
-    "ban": 10989,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v10989.jar",
-    "sha256": "824748e97eeb47722d45700f53845862b950c29954347fa55e46af42b7da8f9e",
-    "kichThuoc": 1329127,
-    "ghiChu": "Sửa bảng Auto up: đếm đúng số quái đã giết và số xu up",
-    "ngay": "2026-12-29 09:31",
-    "ky": "7H43k74F75y4gIrUbepdsWB5nSje+0tyaU883cg9pNse2q53l/xdb2xggBXCRasnrhnIVqJuPWOV0OosuHyFxGLJyihPZr98s+d2RJD/Li+Ehp3dUHPbkwEPfqsBHBtD7QOyNn1MvvX/Wk1Vys9R4m3ja04IaHOEKitPdav1MUvCp6nUZcwQGujSx3s02qdZmyMYHIHOa/H6Izvor7oaeL4FbUuh/Op7Evc7qUvYgC/hqvq0hAYZzJw8lV6tV7hCpAI/GwAFDUPvfdqv6r/+MkVcBTomcC3vrG8g8B+bFjZ/mc5jgLLiWlVzebOINiCj4q6h9aZ1qVrmRH6e/PnkzQ=="
+    "ban": 10991,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v10991.jar",
+    "sha256": "9988e9dcf1efd98e0a00ac452465bb35ef298533ce331c19d15669a71764cc50",
+    "kichThuoc": 1329383,
+    "ghiChu": "Auto up: hộp thông báo chỉ có nút OK tự tắt sau 2,5 giây",
+    "ngay": "2026-12-29 13:34",
+    "ky": "Xz8/uE+HDLyfCNjB+SdAj2rN0qTVxDLFrNwKCw+bGlDvIfMP0R+JzuYaFf6Z3ldqvz5hicyXNKYb/uQZjL860Nk9KNmST0ncxulKlGVhe2rhY/zfKrJ5Sr6Y+tk6CwHY/IQUw57CuutpA/YEsKTH1gYJK6+zqXJsPa5f2j49FK3vBeb9PX2EXqMepuEgUBYBu5Mf5KIw7bomPLm7fZcTRa9tO0jiZDkZjNONJlRzxhh7nEeH3uhZftgQocqV1cVTRP0KKbeYt+gRjsMtmk6dZP7bTYseeOX8Y6UaRxw01qWvWylP9ulrroP51Exz566eC4iEghCs8Xg9XfGLFXgIpA=="
   },
   "jar_up": {
-    "ban": 10989,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v10989.jar",
-    "sha256": "824748e97eeb47722d45700f53845862b950c29954347fa55e46af42b7da8f9e",
-    "kichThuoc": 1329127,
-    "ghiChu": "Sửa bảng Auto up: đếm đúng số quái đã giết và số xu up",
-    "ngay": "2026-12-29 09:31",
-    "ky": "I/cwDTGxATrbGHHdHOpOTHbJ6IZY1jdj5UvCgHhO+4gpKbr94HqwMd3Z4/Ttfbp4nNOIPmMi2m44nbvZIoFBzHZHulK+wQv9687xbOIT1WfmkXB/rxaEaOr7735RrUibDS1xWVsf73nGbep5DD3BVPIb0NkdekVIIWXQgI8JxK6/yQeHv3Dng8NIiPvCSzakgOuekfxe/AskaC/HltQDIJcFCYn+Mm67Av/w0y2SAz/ulRM14uiNa1RuWFMPo3MWbF7zI40PIt8icCQj9d8omV7Nq/dTkGHMAKzPU9hCwiCnBXgor1bK9k9SEhEXFbMr8ZjqzPbFEqC86QW0TYIx2w=="
+    "ban": 10991,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v10991.jar",
+    "sha256": "9988e9dcf1efd98e0a00ac452465bb35ef298533ce331c19d15669a71764cc50",
+    "kichThuoc": 1329383,
+    "ghiChu": "Auto up: hộp thông báo chỉ có nút OK tự tắt sau 2,5 giây",
+    "ngay": "2026-12-29 13:34",
+    "ky": "TVsoVFDGbFniLKeMqtFGOUkqF2AYMt1OXzl833p0HHFBzMYqzVN61+2CKZ8qqkPMCE66QJ7wtFsd5IP/oUaOQee/0Z0sQM2XY3QpeoeohqV9r+h3Odh5C3J6AD4UBjflz5g+mzT4eHwqDcuTKlO/1e3NVzEQ/6lmoMkabt4kLZ2A1HbHppE331hDL3cGSXTSQ7gVXE5WMXjZ4D6aai/s/wBtxe9RamvM/p5VejlGfZho7rS31BJEhHNdQDBh68sPKQeDKThTrDyOQ+fM3BUQb+h26wh0eB5VCP+9GVc9zLx2JADGeP/jgipqxQhVDkFoG0tT7S5drVxJnH6XOJD8YQ=="
   },
   "jar_pk": {
     "ban": 10985,
