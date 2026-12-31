@@ -45,13 +45,13 @@
     "ky": "p4zDHA92t+Nte21xrrd39aQyzH7pZ3t3aF+lUkAwVpnxZIfWs/6FslG3gmYt4uxo6RzE97gXuvf6m9pNATKgO9FIPOlQJzCB8K0FOKqw8VYg1hMNRsQjULENM1Y3JabA+58cSTpf5JOr+mPYoJtqSvsTTMV7gMTP0OyYoMFydEm6fiXa0Cc3W5mSaTbxj04ln2PGZRJxkN0KtOn7uCukOdt8D9H+Zw4I5J/nwoUlEfgKCzxFO43UlNhKj4kMWCssGHVwkW5dyCQy3D0LJw53ASG5j5KuhbG5MFDudGVsHCBamkGAemsTAUbw9noqgijOqEc4XGst15x+2GhqYxQ5Jw=="
   },
   "android_up": {
-    "ban": 68,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-68.apk",
-    "sha256": "a1f6dc9609088fd1eecccc2d2a48177ade7be07eadee0b36f9dfe2d431d0c40a",
-    "kichThuoc": 1474203,
-    "ghiChu": "Auto up: hộp thông báo chỉ có nút OK tự tắt sau 2,5 giây",
-    "ngay": "2026-12-29 13:36",
-    "ky": "dTgquSCNbBU4BthvBoFUUuYG38ETC0qZ3ofzbty093IkTZG8KRhJed0N2pSIlJyNTDyQIwnUn/Tm54DjJWrfRbQVo6kEzJZInwE/VQSJrIBJYiw2zFEP0tJ8CoCkvQDD7rsLB/SSUYtOuLypdsEGQIbN7E4SuiVmC06lieo83Rem2nfCGGzEj1nRhp0cre1LRAgPTUpBl/Kw2wCyV9ePARTzN9bB/N25llGlQsfUJ+Bn0IpxZgLVqb38BAa6nOJ4KAgemCIV96RPqIzNDddwMxDIS13JVo0+l+yJI5P9+G1PahZy/1PJiedt7F6fysD0nkZlN/bw4JC4Vww6psrpNg=="
+    "ban": 69,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-69.apk",
+    "sha256": "5abd092cfba843e5f5772d33f9516e6179df0ee14b41b55e1fcd684ef9ebdbba",
+    "kichThuoc": 1474275,
+    "ghiChu": "Auto up: dòng Bán đếm cả đồ server tự bán",
+    "ngay": "2026-12-31 20:24",
+    "ky": "09rUZlgiqQbMRm+VSfMFNaZcFWqiZF5OAd+QAjDBxiCJ/LDXzzoMM3Qk3WMvqa3NsaeqbfoKrj/dIhennO5cHzf+xPwA/u4Kj0jRHwvY9Eh9cpKgppd82ycSh/udnr/rvxacM5uUmzYpjJIz7F8DSQtFg3EqvpQ9eyaY/2NQrEk7jY+01Bhbq6KJYb+TyrbcEnGYjCQC0AyeBE/m7+3E2OEple7bnJ/wwIJfPt5HH54ugQOzrEoVCL+nRc39O5B84U/fXqtIdk6fKec/yHo6PvROn/htfNCAWahauTqd/jSqlIJLLPZQbgr6fnTBgR9bzsngofP0yKNjGHd69YXFrA=="
   },
   "android_pk": {
     "ban": 65,
