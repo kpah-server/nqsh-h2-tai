@@ -45,13 +45,13 @@
     "ky": "p4zDHA92t+Nte21xrrd39aQyzH7pZ3t3aF+lUkAwVpnxZIfWs/6FslG3gmYt4uxo6RzE97gXuvf6m9pNATKgO9FIPOlQJzCB8K0FOKqw8VYg1hMNRsQjULENM1Y3JabA+58cSTpf5JOr+mPYoJtqSvsTTMV7gMTP0OyYoMFydEm6fiXa0Cc3W5mSaTbxj04ln2PGZRJxkN0KtOn7uCukOdt8D9H+Zw4I5J/nwoUlEfgKCzxFO43UlNhKj4kMWCssGHVwkW5dyCQy3D0LJw53ASG5j5KuhbG5MFDudGVsHCBamkGAemsTAUbw9noqgijOqEc4XGst15x+2GhqYxQ5Jw=="
   },
   "android_up": {
-    "ban": 69,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-69.apk",
-    "sha256": "5abd092cfba843e5f5772d33f9516e6179df0ee14b41b55e1fcd684ef9ebdbba",
-    "kichThuoc": 1474275,
-    "ghiChu": "Auto up: dòng Bán đếm cả đồ server tự bán",
-    "ngay": "2026-12-31 20:24",
-    "ky": "09rUZlgiqQbMRm+VSfMFNaZcFWqiZF5OAd+QAjDBxiCJ/LDXzzoMM3Qk3WMvqa3NsaeqbfoKrj/dIhennO5cHzf+xPwA/u4Kj0jRHwvY9Eh9cpKgppd82ycSh/udnr/rvxacM5uUmzYpjJIz7F8DSQtFg3EqvpQ9eyaY/2NQrEk7jY+01Bhbq6KJYb+TyrbcEnGYjCQC0AyeBE/m7+3E2OEple7bnJ/wwIJfPt5HH54ugQOzrEoVCL+nRc39O5B84U/fXqtIdk6fKec/yHo6PvROn/htfNCAWahauTqd/jSqlIJLLPZQbgr6fnTBgR9bzsngofP0yKNjGHd69YXFrA=="
+    "ban": 70,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-70.apk",
+    "sha256": "642d879e7006644b517a712f777bf52ce6d089a896ecece412d637da25dbd380",
+    "kichThuoc": 1474335,
+    "ghiChu": "Khoá vị trí: đứng xa vẫn tự về đúng chỗ, không kẹt tường",
+    "ngay": "2026-12-31 20:57",
+    "ky": "usetUTDWzLPnIZRJzzq93SH0RA2W+0KDx9Zk1admK4pV2+teE1jNVvE1/tfu+C7P+NS0gLQ3HtBB0oI5PCOUeDRWMbmo5GVBRyxCrrJK+kVCDQrHujzxp+MkCW8g19sJ8IGBb4ZTBsjrZCdPlWyZfxzqdf1EApx/MT/bintdNW3NOsIfi/vw80/DWbVxGUIvbTAUWlLsTAJ7WKtyIfYlraJ2vu1A92oYCJwO7Mc2y3ZRgLZx4+PXutdtfDMU18IJVwsbYIU7QqVR+/1KqTANznZqS1CbJx+7GuCUOik9Pf1H68fWdVPPB08Wc5FF3h7E57gxqflD8jr9TLh1PnqXAQ=="
   },
   "android_pk": {
     "ban": 65,
