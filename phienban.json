@@ -9,22 +9,22 @@
     "ky": "xl0mGzMsRa0seUr3ztgQfNWINS01oMVIPHe5JqhAGTzBV4WETXDemLjRYQf9xqwm4Zl0CQyYUWobyN9zaMJI9o3L8IW4zJ3ZZCh93ze4VjKwa/fAvvPWQJ5R9i8JmaRtPNPl2Bid3KYS4FZ6cDHfuM0ifkP/Z8TkX6wwdkfEntZ7c22SmXXIsTH5eUWXpr7YNSDSqUgaAmEPAbnBL9PIoB/WguaMPcfdyl/vtrG6+RnwDWx9HzCR2I2MD/5qEtlZKj2zbamt+ygjXHQFMDgg5QGEW6ruNcJdy7m4u3XUqzlvzkY49Jg2BGiZADCz9ayXrEQ+/CKOMJoRmLwUmO1aIw=="
   },
   "jar": {
-    "ban": 10992,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v10992.jar",
-    "sha256": "fea68b0c780c7826b2d220cefe898bb60e1688cdcd90f19b5f3cb886c9b37904",
-    "kichThuoc": 1329468,
-    "ghiChu": "Auto up: dòng Bán đếm cả đồ server tự bán",
-    "ngay": "2026-12-31 20:22",
-    "ky": "DpxAKuGcAnsQLpYeZGlshjRZnJ9UV3R04mepcpD0C2c1R1OMX4T4g1govakQ/zsUV+RHdekGnSK1MNQWueB6SWy2P8+ApcxpMCxHPlBXBFwfmhT+x61Gx86WbSigvt0iAfGPuIdoWbYQBOogxMiLZzjaC+UGwVE11IWauO7+0PzmAkGGsw69PFRAXvW+GCNUCCnYTWHCyvFE9aFq3l1rLEWteo/HrYOAZtYG3jM7gRviFcSIM29JJImTE1So5AjhxmSSknNB7ZyRqLCNsd9OxA4Vsf39XeDCrSGanNDD4LDvisjTeVDV5HmS5aWO/3KnTBkLk21tr8ur6P39+nRfCw=="
+    "ban": 10994,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v10994.jar",
+    "sha256": "e37f772b7258b48c12e3e00e61a8f64a7a991155f02e405ba8b8494bb4338de6",
+    "kichThuoc": 1329572,
+    "ghiChu": "Khoá vị trí: đứng xa vẫn tự về đúng chỗ, không kẹt tường",
+    "ngay": "2026-12-31 20:55",
+    "ky": "FyBHD0cDNhJoSBRSQnAGKbWBYVpSSu/jL7gbhWfSUWpWghAx9HkK6+nGOiB1zZCpcY938ZeoWm+C/dKSi5WeGUrEP/hbZnByiDWMv/1m24tRHLZwPUFXu+0y1ulr50k8HCTR9YODMGCBz8qRkcQOOqo6abHvpLllWIJTE7M7Nd6HK+fUdohqprWOGcqTIK/bwIjlLMft0gu8GwrGYmhMxp4zr1gaEZid50EJhZLYE9vrvBOB9aZYry7hWx0gTX0fqTpjKMkn0mViJ5lwMgc4FoL1ENdorsqiGqEPOmlRlplNkC7pqAOZYIqvJfCse9ADVn78287KgC57uWSEbEfUTQ=="
   },
   "jar_up": {
-    "ban": 10992,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v10992.jar",
-    "sha256": "fea68b0c780c7826b2d220cefe898bb60e1688cdcd90f19b5f3cb886c9b37904",
-    "kichThuoc": 1329468,
-    "ghiChu": "Auto up: dòng Bán đếm cả đồ server tự bán",
-    "ngay": "2026-12-31 20:22",
-    "ky": "6tuJa6gzSoZilsk02Jhzm8q0BSYXIw80mKF5OkOWH8T12yVv27wbxF72eE27rBjLUYJOsA1bqT7IbqkqKS74yfRzLf/GiL1ccWaV1xsX9QQl285tO5gZAOHx7S82vt15JiWwJj6nBW27XEiDHJXDmiFAFA2XnoAHMifwP6ESGp6HYDhxnxn9TIkANsqti/iSw4ENSTks1UNfJUTq6V8CWzH3wcXu1uB0oSNAP9ueMdRubRFKrLaocLKi7ezizIScDFHcoIYQwinOfA123emMRZNKi1g3oPLvfPqw+8C+AOgRo2+7LqzESXZeI55CFAQuu0JOwhdlxfY5Ad0gfQFs2w=="
+    "ban": 10994,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v10994.jar",
+    "sha256": "e37f772b7258b48c12e3e00e61a8f64a7a991155f02e405ba8b8494bb4338de6",
+    "kichThuoc": 1329572,
+    "ghiChu": "Khoá vị trí: đứng xa vẫn tự về đúng chỗ, không kẹt tường",
+    "ngay": "2026-12-31 20:55",
+    "ky": "QMcNHyv2hRsQgXdyMFmfYPEAYzwyWFprvRXon5+Cw7NMr5EBX6ay/81RFTNAsXfixGGi9Z904eCKf8O1FRwMx4CXqrYO0zbchYQyY9Vcp/9b7zrRWLCiLEdnU50nUMTOGV7wOWjCKJFsYHGhEQPuyy5D+kWVL4BxaMEtxmDi8mDM//emBbcLdLAfcSnmfbj8mhaBVNfSgzEn7xrNZvbOyOQ/P6frvWClDAtNSNmzA5vAe2aPFrdqD3i0bRXJT7J0DbTTgYvt4SRscf1owIPiw0nTH+xRAzgR1l61PUMf5pKIQVK/pICMvhmn/1u2Fmcgpth+WUMGGbkz87HFKr691Q=="
   },
   "jar_pk": {
     "ban": 10985,
