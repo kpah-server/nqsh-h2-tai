@@ -72,13 +72,13 @@
     "ky": "VgcT1ZfBPrZoxikwiicamE+5DSa556peEJDX1cWKw/9hJrk2qX7UtdQYM4yeTKOd0HKwAnX0FWK1jzb58AZYIEMvHQikU3BX/1WlPuzQXqEMvApMq/yRLDovOe4z1hrOdNg0bs6DNcdZaKroz2r40fKGK+AVwhUJXCqpcmw48prd0//ZJo/zyy1JzSljgcCUrY6M+5dEJ2yeAKNtWTFhUqEm5Pes4FT/XtGQoqZG16R5fpsbUpfQ92hSAEag93M73ng3ePnlVw7H9ymy3LKvql2ImYEtCJE/i6Rf9bcXxnQjvBZHPh0aAIuhKBFg3SA/7Z4Kscg6vlrqbbNz8xLr6A=="
   },
   "pc_up": {
-    "ban": 64,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-Up-PC-64.zip",
-    "sha256": "c324f428fe2cd0b648ce31ad4ee0631b47aa6b0100b0a8072aa8dc7729bcd0b7",
-    "kichThuoc": 37674680,
-    "ghiChu": "Auto up: dòng Bán đếm cả đồ server tự bán",
-    "ngay": "2026-12-31 20:24",
-    "ky": "HvvCLIBcsmwidlpjwrxn60++WZng2ETMmURto7dpa/ap9nKwDLNby7L9/BC/Idkq2I32pmeLR+f1FWO6HsvdaJNaBjIWAmniZ/Jlzb2nS/yIBVA0S4BFIrcdU1nZjDCBz8xxSJ9ERrYy0EmyLSr1ukaOEolXJmv/BlRyvouL/xtbJ0OsNs4eQg6gkV9NYRst1LR2szi+ZdlXNkx8ZMc99YDIUCdzH//W6FgKY3zUayUQp4QSW5cTzL+tausWSr86spuy+/eqQaFCt+EgS3i0SFUlgN8hJX1NTkV2Y0mPFj0fJM8IV9xSvOvTWoubr5pTUYcaddQ/oisdF4b8Z3e4iw=="
+    "ban": 65,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-Up-PC-65.zip",
+    "sha256": "20c3c642f9892b797cad0baf8cbc0c4eac809fa3324dd59b352c0f78a97481fa",
+    "kichThuoc": 37674780,
+    "ghiChu": "Khoá vị trí: đứng xa vẫn tự về đúng chỗ, không kẹt tường",
+    "ngay": "2026-12-31 20:58",
+    "ky": "z2UIFXjUFyQGiMtRmRFl+I0XlJ3YiRH2dXxYFbl/tGiBf2keENKr3pVy5vCrXXKsWMA4TIv1a6kKHP2KQvVQeFcX1IRyAgJPwOUw5n+NmX+akvs7s2LtdCj1TxPL0Ab8Xw54R8GFAxXuCVpGf9+rKk9NvSQezhWzp32PGgUUJXSsBewQTVrRQUBP4znm8k7LRGljXPQgkCg4Lf5u7gwqUW0yZ1Dd+OYdn+FcYLe8WIW3JCqTzort+2bozE9V8FhelRR14ibqMaR4BtzE1/F094vtAJ+9p65jdTmbdL5id6Pa8WAGNwgyTKllskR2nQoD0CUN+FZcFzgK2sG45sYnUw=="
   },
   "pc_pk": {
     "ban": 60,
