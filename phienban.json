@@ -9,22 +9,22 @@
     "ky": "xl0mGzMsRa0seUr3ztgQfNWINS01oMVIPHe5JqhAGTzBV4WETXDemLjRYQf9xqwm4Zl0CQyYUWobyN9zaMJI9o3L8IW4zJ3ZZCh93ze4VjKwa/fAvvPWQJ5R9i8JmaRtPNPl2Bid3KYS4FZ6cDHfuM0ifkP/Z8TkX6wwdkfEntZ7c22SmXXIsTH5eUWXpr7YNSDSqUgaAmEPAbnBL9PIoB/WguaMPcfdyl/vtrG6+RnwDWx9HzCR2I2MD/5qEtlZKj2zbamt+ygjXHQFMDgg5QGEW6ruNcJdy7m4u3XUqzlvzkY49Jg2BGiZADCz9ayXrEQ+/CKOMJoRmLwUmO1aIw=="
   },
   "jar": {
-    "ban": 10991,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v10991.jar",
-    "sha256": "9988e9dcf1efd98e0a00ac452465bb35ef298533ce331c19d15669a71764cc50",
-    "kichThuoc": 1329383,
-    "ghiChu": "Auto up: hộp thông báo chỉ có nút OK tự tắt sau 2,5 giây",
-    "ngay": "2026-12-29 13:34",
-    "ky": "Xz8/uE+HDLyfCNjB+SdAj2rN0qTVxDLFrNwKCw+bGlDvIfMP0R+JzuYaFf6Z3ldqvz5hicyXNKYb/uQZjL860Nk9KNmST0ncxulKlGVhe2rhY/zfKrJ5Sr6Y+tk6CwHY/IQUw57CuutpA/YEsKTH1gYJK6+zqXJsPa5f2j49FK3vBeb9PX2EXqMepuEgUBYBu5Mf5KIw7bomPLm7fZcTRa9tO0jiZDkZjNONJlRzxhh7nEeH3uhZftgQocqV1cVTRP0KKbeYt+gRjsMtmk6dZP7bTYseeOX8Y6UaRxw01qWvWylP9ulrroP51Exz566eC4iEghCs8Xg9XfGLFXgIpA=="
+    "ban": 10992,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v10992.jar",
+    "sha256": "fea68b0c780c7826b2d220cefe898bb60e1688cdcd90f19b5f3cb886c9b37904",
+    "kichThuoc": 1329468,
+    "ghiChu": "Auto up: dòng Bán đếm cả đồ server tự bán",
+    "ngay": "2026-12-31 20:22",
+    "ky": "DpxAKuGcAnsQLpYeZGlshjRZnJ9UV3R04mepcpD0C2c1R1OMX4T4g1govakQ/zsUV+RHdekGnSK1MNQWueB6SWy2P8+ApcxpMCxHPlBXBFwfmhT+x61Gx86WbSigvt0iAfGPuIdoWbYQBOogxMiLZzjaC+UGwVE11IWauO7+0PzmAkGGsw69PFRAXvW+GCNUCCnYTWHCyvFE9aFq3l1rLEWteo/HrYOAZtYG3jM7gRviFcSIM29JJImTE1So5AjhxmSSknNB7ZyRqLCNsd9OxA4Vsf39XeDCrSGanNDD4LDvisjTeVDV5HmS5aWO/3KnTBkLk21tr8ur6P39+nRfCw=="
   },
   "jar_up": {
-    "ban": 10991,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v10991.jar",
-    "sha256": "9988e9dcf1efd98e0a00ac452465bb35ef298533ce331c19d15669a71764cc50",
-    "kichThuoc": 1329383,
-    "ghiChu": "Auto up: hộp thông báo chỉ có nút OK tự tắt sau 2,5 giây",
-    "ngay": "2026-12-29 13:34",
-    "ky": "TVsoVFDGbFniLKeMqtFGOUkqF2AYMt1OXzl833p0HHFBzMYqzVN61+2CKZ8qqkPMCE66QJ7wtFsd5IP/oUaOQee/0Z0sQM2XY3QpeoeohqV9r+h3Odh5C3J6AD4UBjflz5g+mzT4eHwqDcuTKlO/1e3NVzEQ/6lmoMkabt4kLZ2A1HbHppE331hDL3cGSXTSQ7gVXE5WMXjZ4D6aai/s/wBtxe9RamvM/p5VejlGfZho7rS31BJEhHNdQDBh68sPKQeDKThTrDyOQ+fM3BUQb+h26wh0eB5VCP+9GVc9zLx2JADGeP/jgipqxQhVDkFoG0tT7S5drVxJnH6XOJD8YQ=="
+    "ban": 10992,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v10992.jar",
+    "sha256": "fea68b0c780c7826b2d220cefe898bb60e1688cdcd90f19b5f3cb886c9b37904",
+    "kichThuoc": 1329468,
+    "ghiChu": "Auto up: dòng Bán đếm cả đồ server tự bán",
+    "ngay": "2026-12-31 20:22",
+    "ky": "6tuJa6gzSoZilsk02Jhzm8q0BSYXIw80mKF5OkOWH8T12yVv27wbxF72eE27rBjLUYJOsA1bqT7IbqkqKS74yfRzLf/GiL1ccWaV1xsX9QQl285tO5gZAOHx7S82vt15JiWwJj6nBW27XEiDHJXDmiFAFA2XnoAHMifwP6ESGp6HYDhxnxn9TIkANsqti/iSw4ENSTks1UNfJUTq6V8CWzH3wcXu1uB0oSNAP9ueMdRubRFKrLaocLKi7ezizIScDFHcoIYQwinOfA123emMRZNKi1g3oPLvfPqw+8C+AOgRo2+7LqzESXZeI55CFAQuu0JOwhdlxfY5Ad0gfQFs2w=="
   },
   "jar_pk": {
     "ban": 10985,
