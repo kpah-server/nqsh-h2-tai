@@ -9,22 +9,22 @@
     "ky": "xl0mGzMsRa0seUr3ztgQfNWINS01oMVIPHe5JqhAGTzBV4WETXDemLjRYQf9xqwm4Zl0CQyYUWobyN9zaMJI9o3L8IW4zJ3ZZCh93ze4VjKwa/fAvvPWQJ5R9i8JmaRtPNPl2Bid3KYS4FZ6cDHfuM0ifkP/Z8TkX6wwdkfEntZ7c22SmXXIsTH5eUWXpr7YNSDSqUgaAmEPAbnBL9PIoB/WguaMPcfdyl/vtrG6+RnwDWx9HzCR2I2MD/5qEtlZKj2zbamt+ygjXHQFMDgg5QGEW6ruNcJdy7m4u3XUqzlvzkY49Jg2BGiZADCz9ayXrEQ+/CKOMJoRmLwUmO1aIw=="
   },
   "jar": {
-    "ban": 10994,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v10994.jar",
-    "sha256": "e37f772b7258b48c12e3e00e61a8f64a7a991155f02e405ba8b8494bb4338de6",
-    "kichThuoc": 1329572,
-    "ghiChu": "Khoá vị trí: đứng xa vẫn tự về đúng chỗ, không kẹt tường",
-    "ngay": "2026-12-31 20:55",
-    "ky": "FyBHD0cDNhJoSBRSQnAGKbWBYVpSSu/jL7gbhWfSUWpWghAx9HkK6+nGOiB1zZCpcY938ZeoWm+C/dKSi5WeGUrEP/hbZnByiDWMv/1m24tRHLZwPUFXu+0y1ulr50k8HCTR9YODMGCBz8qRkcQOOqo6abHvpLllWIJTE7M7Nd6HK+fUdohqprWOGcqTIK/bwIjlLMft0gu8GwrGYmhMxp4zr1gaEZid50EJhZLYE9vrvBOB9aZYry7hWx0gTX0fqTpjKMkn0mViJ5lwMgc4FoL1ENdorsqiGqEPOmlRlplNkC7pqAOZYIqvJfCse9ADVn78287KgC57uWSEbEfUTQ=="
+    "ban": 10995,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v10995.jar",
+    "sha256": "0b7bc9f92c023af3f6f7f649f53de759767a091050419fa22c3f1d07142d57c7",
+    "kichThuoc": 1339528,
+    "ghiChu": "Thêm Tự đào mỏ trong menu Auto up: tự mua cuốc, mua vé, chọn nguyên liệu rồi tự đào",
+    "ngay": "2027-01-02 07:15",
+    "ky": "3DXUH/nT+4U8cMylyXoj/cjC0uwqqp++X5ogfOoxXJuvYYnQ+xxFdzBE8ODm5/JQdlW8lncxCk1EjpiG2b3jWRwwGPAkUIDnB8C0N7QjE8gudH4KjXSpYUfYaH0LU9bQd2OcjiUlWQhy2etbtLjQPpG9Qy3gakJuWlLDfVVpmspceo6ECX12naQ0o4HJRZjv5LwMSOhRpsdhnGy+njppz4Pc71/4tDLuXqXBWwT2XMtAsIKX2CMypPUCP/AkZN4ckBSp4EwKwORVLd8og8AtJYMg+G0HM68sMzglQC0Aa1nXiIn90M9r5jw07WDmqMAKmv9JlaFn5gVvt1v4ktj/Jg=="
   },
   "jar_up": {
-    "ban": 10994,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v10994.jar",
-    "sha256": "e37f772b7258b48c12e3e00e61a8f64a7a991155f02e405ba8b8494bb4338de6",
-    "kichThuoc": 1329572,
-    "ghiChu": "Khoá vị trí: đứng xa vẫn tự về đúng chỗ, không kẹt tường",
-    "ngay": "2026-12-31 20:55",
-    "ky": "QMcNHyv2hRsQgXdyMFmfYPEAYzwyWFprvRXon5+Cw7NMr5EBX6ay/81RFTNAsXfixGGi9Z904eCKf8O1FRwMx4CXqrYO0zbchYQyY9Vcp/9b7zrRWLCiLEdnU50nUMTOGV7wOWjCKJFsYHGhEQPuyy5D+kWVL4BxaMEtxmDi8mDM//emBbcLdLAfcSnmfbj8mhaBVNfSgzEn7xrNZvbOyOQ/P6frvWClDAtNSNmzA5vAe2aPFrdqD3i0bRXJT7J0DbTTgYvt4SRscf1owIPiw0nTH+xRAzgR1l61PUMf5pKIQVK/pICMvhmn/1u2Fmcgpth+WUMGGbkz87HFKr691Q=="
+    "ban": 10995,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/jar/KhiPhach-Up-v10995.jar",
+    "sha256": "0b7bc9f92c023af3f6f7f649f53de759767a091050419fa22c3f1d07142d57c7",
+    "kichThuoc": 1339528,
+    "ghiChu": "Thêm Tự đào mỏ trong menu Auto up: tự mua cuốc, mua vé, chọn nguyên liệu rồi tự đào",
+    "ngay": "2027-01-02 07:15",
+    "ky": "QFy3/Mf69cND83TwoQ3YX0TdUcpkOy+KJ4Lko/bjf3+Nis80Wr6eXL2lPN3iM1/73X/9JtN9X8y8bHZKPOt1YtdaV/RxXvDWTSgAuZQd0iHtD2xP7Hl9Pzoe6iajGlBb0yVyyFIxToJhVgb83S9fn7pvn9fxo05/UU4m/94eKvCYtPfOErcH16BCq1CPJq3sWHWJnKXv6iXBCPTRIv+hKNbtROcSRK8xK4w68Hj+EB6uCvXLoD2ylKcipLmWU54S2EwuEhgC3n2OlkrYFkPyfb9VT3PyBQFJwJ1/cxDDgZZBMkcrxw2YJWU8QLiMTdmpklBS0Me7X+GjkP7himkpBA=="
   },
   "jar_pk": {
     "ban": 10985,
