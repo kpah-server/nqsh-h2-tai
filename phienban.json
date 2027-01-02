@@ -63,13 +63,13 @@
     "ky": "l0H++PBEI5PEMkNOfWi/8Tk53U+XLaBUoc9oj6Rxq63Q0n6C0wr8OuuNTWY11jzQA6Vsx1kUTJm41HkZvquWw4EmalVFEKXuIRPCF4MWOMHGXtmFE75uDyurDEuQLdN6YNPIS+KxbQ6qOo/mAeo2zFi05r7neNnbUvw8r5Vj37HSjcBW5aRt2D+Qbc5DgoEcwZrFLRjryHjfp6H8fj5QVDIL20csIZfOGFrUpjJrc/vOWn0Y3eULsMfNDnuGUAQ6qRAQZCpqOv8Vr4nC/PEKQKgmC24z1V1redizdEjq5dF6q16mZPC5wOeR1pK+eSl6DkuxnIdryJ81+tymTdOabA=="
   },
   "pc_chedo": {
-    "ban": 60,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-CheDo-PC-60.zip",
-    "sha256": "5967e9ccfab116fbd76a09c76785b130e6452e68ff17320d0ea8f268fd3526c3",
-    "kichThuoc": 37675057,
-    "ghiChu": "Đếm đúng số ô hành trang, luôn báo kết quả khi mua đồ. Sửa bảng Lỗi client thỉnh thoảng hiện sau khi bấm Có",
-    "ngay": "2026-12-28 19:19",
-    "ky": "VgcT1ZfBPrZoxikwiicamE+5DSa556peEJDX1cWKw/9hJrk2qX7UtdQYM4yeTKOd0HKwAnX0FWK1jzb58AZYIEMvHQikU3BX/1WlPuzQXqEMvApMq/yRLDovOe4z1hrOdNg0bs6DNcdZaKroz2r40fKGK+AVwhUJXCqpcmw48prd0//ZJo/zyy1JzSljgcCUrY6M+5dEJ2yeAKNtWTFhUqEm5Pes4FT/XtGQoqZG16R5fpsbUpfQ92hSAEag93M73ng3ePnlVw7H9ymy3LKvql2ImYEtCJE/i6Rf9bcXxnQjvBZHPh0aAIuhKBFg3SA/7Z4Kscg6vlrqbbNz8xLr6A=="
+    "ban": 67,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/pc/KhiPhach-CheDo-PC-67.zip",
+    "sha256": "3c7b2c0e7bc6d3c15261d8bc5706e0ee860e8753b1ccdc4f6f215473ad0c8d11",
+    "kichThuoc": 37682434,
+    "ghiChu": "File game đổi tên thành KhiPhach, tự dọn file tên cũ",
+    "ngay": "2027-01-02 18:01",
+    "ky": "5oycSVFxJ3XW9j/BYizxj0dM1MwtefnZdCp2xWeGRHBzvfQ4XM+jGz0WA1PZClUwwRW8mvYIev9ktr5aCR65+EbyNOtOoygRVkhPKFx46al47QRPGLclqiVo/H87x8Ak9C9Blf4NG+UGfG1Yu5hOxu0XeaaNHloPTe6IAxJhNuScB4oqdMoyo5EznPcwQ2onfEsNdQWdAuTLhoYB5JPkpBa+xN3Cx79tp9bhtzVdknwCVvD2ttq4mV9o2BO5nOU8oDS6Pil22AVt3rt1xtEzzuD03pziXlH4PPNI7ssvJzDH9uLoFJ5hEc11SDg2ruWlawT5UzsP2PxW7jWtsk/J1g=="
   },
   "pc_up": {
     "ban": 66,
