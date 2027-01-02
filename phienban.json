@@ -45,13 +45,13 @@
     "ky": "p4zDHA92t+Nte21xrrd39aQyzH7pZ3t3aF+lUkAwVpnxZIfWs/6FslG3gmYt4uxo6RzE97gXuvf6m9pNATKgO9FIPOlQJzCB8K0FOKqw8VYg1hMNRsQjULENM1Y3JabA+58cSTpf5JOr+mPYoJtqSvsTTMV7gMTP0OyYoMFydEm6fiXa0Cc3W5mSaTbxj04ln2PGZRJxkN0KtOn7uCukOdt8D9H+Zw4I5J/nwoUlEfgKCzxFO43UlNhKj4kMWCssGHVwkW5dyCQy3D0LJw53ASG5j5KuhbG5MFDudGVsHCBamkGAemsTAUbw9noqgijOqEc4XGst15x+2GhqYxQ5Jw=="
   },
   "android_up": {
-    "ban": 70,
-    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-70.apk",
-    "sha256": "642d879e7006644b517a712f777bf52ce6d089a896ecece412d637da25dbd380",
-    "kichThuoc": 1474335,
-    "ghiChu": "Khoá vị trí: đứng xa vẫn tự về đúng chỗ, không kẹt tường",
-    "ngay": "2026-12-31 20:57",
-    "ky": "usetUTDWzLPnIZRJzzq93SH0RA2W+0KDx9Zk1admK4pV2+teE1jNVvE1/tfu+C7P+NS0gLQ3HtBB0oI5PCOUeDRWMbmo5GVBRyxCrrJK+kVCDQrHujzxp+MkCW8g19sJ8IGBb4ZTBsjrZCdPlWyZfxzqdf1EApx/MT/bintdNW3NOsIfi/vw80/DWbVxGUIvbTAUWlLsTAJ7WKtyIfYlraJ2vu1A92oYCJwO7Mc2y3ZRgLZx4+PXutdtfDMU18IJVwsbYIU7QqVR+/1KqTANznZqS1CbJx+7GuCUOik9Pf1H68fWdVPPB08Wc5FF3h7E57gxqflD8jr9TLh1PnqXAQ=="
+    "ban": 71,
+    "link": "https://github.com/kpah-server/nqsh-h2-tai/releases/download/android/KhiPhach-Up-71.apk",
+    "sha256": "848dd04f1708c8a1ee7307efeb9ed11e8b2bc40275ecb746efd71d076e8480ab",
+    "kichThuoc": 1479379,
+    "ghiChu": "Thêm Tự đào mỏ trong menu Auto up: tự mua cuốc, mua vé, chọn nguyên liệu rồi tự đào",
+    "ngay": "2027-01-02 07:15",
+    "ky": "X7OwQJVH9VdIgf+tvjRYYl/0oU3hvLFYMkkm98G9jf1AzfPBuY0h2c4hfvqSzzReJvEwFAd/fdtqQcMgpC6JsYMmq8KbkBhoSgNdZwo466A3GZt9OymNCkgwcC1Cs5rD9RDBSn/KMNYgvshietTOCfHq8VoLelakRPNsQ9l2vqjapV4LSVzr1OtTCXMz5FiCR5jNec3ZuzppszT2HbwpmctBkaxh91SmRfEtOezR0EWcnXPcBRctPyXA+kN/vDb6JLbVVyicmGaA5PoYEZf1uTJqGkmpQe7l5U+70UwvgOhYIk4PWwAo4ReVFuALRSRhVIgjj+R+WflgeMMNBX1+bg=="
   },
   "android_pk": {
     "ban": 65,
